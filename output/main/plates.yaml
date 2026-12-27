@@ -1,0 +1,4391 @@
+project: OOBB screw-down U plates
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 196
+files:
+- file: working.3mf
+  sha256: b5c108f4ddc4505beeeb1364c551ec508f44fca352749e87f55cb2312ac9f9be
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 2 x 2 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - bd1c5d49a69ad3ebb526da7b9b1cc09a325e83caeff5588037dd1e31d882ef99
+    objects:
+    - name: Screw-down U 2 x 2 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 2 x 2 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 235b6e267d0a967a33003ca7f836b290a7b5f4f6309184d6f52e4f0a2ef00ef3
+    objects:
+    - name: Screw-down U 2 x 2 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 2 x 2 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 1f638744cc940013d650d528968f1dc9a08b8337fe488f64049ae99e2c80070b
+    objects:
+    - name: Screw-down U 2 x 2 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 2 x 2 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - eb156f02dc1ee758ba21369dab23a97c438a6f88280842f16786aabccb7083dd
+    objects:
+    - name: Screw-down U 2 x 2 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 2 x 3 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 97dc51fcd2a6772621899cda4ae2a9f471ee9c285e64dcf85e526dc1deccbb6f
+    objects:
+    - name: Screw-down U 2 x 3 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 2 x 3 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 550b9f2d3a93695896ebfe49c50f95c6fca633b5dc7400dda845e3bebe6ad71c
+    objects:
+    - name: Screw-down U 2 x 3 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 2 x 3 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - fbb8a655077ec29cf274a7b0ce02d94576338fc97e7e9b015012dcd7be0cbb0a
+    objects:
+    - name: Screw-down U 2 x 3 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 2 x 3 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 51897efd5928f72e808b7224aa0db075c2072267cac0a0aa5b9ec38961f62ce4
+    objects:
+    - name: Screw-down U 2 x 3 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 2 x 4 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 87dea322af47dc19feb86416ae09b51aa3b1356a57fd98f65b14ab25a7a93021
+    objects:
+    - name: Screw-down U 2 x 4 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_2.3mf
+  sha256: 455d306fd69639027fdb429eecc45fa2897d86bdee4875a0568f4a53b3d51473
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 2 x 4 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 2e38a35c85b61e14c6f623a6c7b56efc241851a0e6cb7d850a7bcca2882246a0
+    objects:
+    - name: Screw-down U 2 x 4 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 2 x 4 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - e3ee4a522fe8c16395af881a0453327a74f4977ed96cda7660dfb942ae7c1766
+    objects:
+    - name: Screw-down U 2 x 4 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 2 x 4 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 291999eb120a1d541f77d2268a78c3463ff74107d089599fb8d70dbfd69717f9
+    objects:
+    - name: Screw-down U 2 x 4 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 2 x 5 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 5bafd15c8b091eba78a636c1c849213e3e025ccb90542f1f023c759168f660d1
+    objects:
+    - name: Screw-down U 2 x 5 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 2 x 5 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - e16cca11c79bb68db883c8a02830bc2f1fc5a3ff6678bef743c55af780c688c5
+    objects:
+    - name: Screw-down U 2 x 5 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 2 x 5 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 289edfc6f9361976a8b349ee623b2287552aded269befbf3d70ab1206f8a6585
+    objects:
+    - name: Screw-down U 2 x 5 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 2 x 5 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - bdad0db8d8fe3d95ca7fd71adca7e7f082c4fa7eaf368c851d9424deefb19b54
+    objects:
+    - name: Screw-down U 2 x 5 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 2 x 6 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - b4c7741baf21971f36e8b9396348cc549a9b1a3414d10a5e97292bbd781c08fd
+    objects:
+    - name: Screw-down U 2 x 6 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 2 x 6 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 21cd89e3ac1094476fc31752bcfe11ae22e050f1155a63a03bc1f9126a8c0254
+    objects:
+    - name: Screw-down U 2 x 6 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_3.3mf
+  sha256: ad4e90ec0b384d78811f74f8595b54412d4ca089fa2bd9330754f76f6ce114bd
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 2 x 6 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 566f2382eaba1e4087c82fb482bedddad687575d95985165956ac864c7de69b0
+    objects:
+    - name: Screw-down U 2 x 6 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 2 x 6 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 4d9f71b2ff42cdf4a320a8449eadf5c5a9c663c17f11b4e20280deed59d2a993
+    objects:
+    - name: Screw-down U 2 x 6 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 2 x 7 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 03fc8952112ec2df4cbb4344cfc40113d26ee49c01f96224d0aeeb4d0e0d1f13
+    objects:
+    - name: Screw-down U 2 x 7 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 2 x 7 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4e9a9a522fba57fb3a001ecf96c1f3e9957c4eb34d526660b8a381cc1525d0f1
+    objects:
+    - name: Screw-down U 2 x 7 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 2 x 7 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - a30503a2b5bfb3d88d4a02af0da144f8be46e04897c787fd29fc6de5e224dd0d
+    objects:
+    - name: Screw-down U 2 x 7 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 2 x 7 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - dba3e762f58263985151e5390f3db8ddc03a38cbcf5966df97773c70fdc5325e
+    objects:
+    - name: Screw-down U 2 x 7 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 2 x 8 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 9848f5d618ffddef4882009b9f003c07046d5f399d4ee5aeb7f2b94213c55ca7
+    objects:
+    - name: Screw-down U 2 x 8 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 2 x 8 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - a43af6be9b6e62f77326369e8f5cbd58fab8d677b3168dd04c5214b55b5c65ab
+    objects:
+    - name: Screw-down U 2 x 8 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 2 x 8 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f5afb8a1cac1086633b44d037e97f44456d64cd7002f84ae0ec6c702cc8e57d1
+    objects:
+    - name: Screw-down U 2 x 8 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_4.3mf
+  sha256: d78fc473d11e76442aa5f6646968fe09687ad93e5c35468386002e6fbda0ffff
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 2 x 8 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 6076b5a9d3f710785b06b473e936be2a279b3c8c5cd22e1ce504915eee4c88d0
+    objects:
+    - name: Screw-down U 2 x 8 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 3 x 2 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - be6f4aada977d7b4826a13fd5a8c77fa8a7b5912bc72107f30e0ff1328c12c11
+    objects:
+    - name: Screw-down U 3 x 2 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 3 x 2 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 68f78d31499d1f473d00aac336afa45f69328b25c615f385a138bab029aae60d
+    objects:
+    - name: Screw-down U 3 x 2 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 3 x 2 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - bd0d1c7f70b7479893c31d1eb68e97b906c99c38f63c976088c208c1dafd613b
+    objects:
+    - name: Screw-down U 3 x 2 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 3 x 2 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 3c7292b487dc3db1e7a0d5e84c9c91bf63fb4c9063c9599608661444da7381d8
+    objects:
+    - name: Screw-down U 3 x 2 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 3 x 3 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 914730c32a679b775e3f6a80b2812980167389a44db9a9cd2678de82110f6f2b
+    objects:
+    - name: Screw-down U 3 x 3 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 3 x 3 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 19a661c122c0b9e608ba73fb3423fc5c595a17168682e7b312cb4c710e51f23f
+    objects:
+    - name: Screw-down U 3 x 3 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 3 x 3 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 7918bee546529fe1e1ac7f9a236a8b1f076e80fc51bca02d01d82d7232e67509
+    objects:
+    - name: Screw-down U 3 x 3 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 3 x 3 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 4cfa1a91db7e1f3b22ecca829769e232b066aa51c15e094b95287246a438d183
+    objects:
+    - name: Screw-down U 3 x 3 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_5.3mf
+  sha256: 85b8d34eb0674b2fa83bb03d06fade10760072547cab2107272dcf5d5ccd8f77
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 3 x 4 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 953fd2bb2cdc2729612e3c376003b504da604fcea3f190c9aa39455c5c0b85f2
+    objects:
+    - name: Screw-down U 3 x 4 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 3 x 4 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - b559fc387783f0c992cdc2c7a449f89234ccdd4fd86160857cfe19d45df81600
+    objects:
+    - name: Screw-down U 3 x 4 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 3 x 4 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 8de56c46219bb1def2412b6f338364672c83c88f3d19de4572996347ac91491f
+    objects:
+    - name: Screw-down U 3 x 4 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 3 x 4 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - a2e233822fbd9381ef711ce8843ec010a023925dd6052934d579df53f4a39d9e
+    objects:
+    - name: Screw-down U 3 x 4 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 3 x 5 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - a546844ff2402c341602324d12fb5fc5b0d3f462f05a024a0be7b1b5b585caf2
+    objects:
+    - name: Screw-down U 3 x 5 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 3 x 5 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - a9446b7b42d8b8aa82f3c69a5246757a59650a50776b7fcc47ae827199d1f417
+    objects:
+    - name: Screw-down U 3 x 5 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 3 x 5 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 38eb60b54088a0c0f4aad7e2a97503ec9efbfb15d009f068f38893a81ea64ba6
+    objects:
+    - name: Screw-down U 3 x 5 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 3 x 5 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 6ecb5131ad68924deedbd0926c4f623c0ad807bf98f52553ff2eabdc0ea34664
+    objects:
+    - name: Screw-down U 3 x 5 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 3 x 6 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - cbd29917ec4c9d8207a120493436907a563d3128b9b1b9fcddcc9e948733eb21
+    objects:
+    - name: Screw-down U 3 x 6 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_6.3mf
+  sha256: 1f103eabdf67d4bd4fed45bcde9e9fa2eab91586b3c2ddc6afbb941cb1b9f7f8
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 3 x 6 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 70b94c6dfedc99532ef7cba79419359d66645845e5b60500caa7a5f9867b4133
+    objects:
+    - name: Screw-down U 3 x 6 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 3 x 6 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - e60fef8f0ae253aa484218e8a0bd451651b7a4a317d347d16f8521ce123807d6
+    objects:
+    - name: Screw-down U 3 x 6 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 3 x 6 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 15355ed9e7113c27976a84269d5c1d2c3287a5d52f0cd000dc51f880f186408f
+    objects:
+    - name: Screw-down U 3 x 6 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 3 x 7 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 0505c4934d1295896cd6dcbf24e00a9600fb04b395e3a9c9b3d7fe5348c9cd7e
+    objects:
+    - name: Screw-down U 3 x 7 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 3 x 7 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f03eb3d10154a983b3bd909107afa4ca079a5c520cd5c92db366b3ab48e613c6
+    objects:
+    - name: Screw-down U 3 x 7 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 3 x 7 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - a181a58b7ffb1714cc751a0a4ca8792ae1712922b9841a07b5b05a9b04336d7c
+    objects:
+    - name: Screw-down U 3 x 7 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 3 x 7 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 0ffccedc52185b452eb5c9eca06faab96f3860039504413f74ee8ce93110eb4a
+    objects:
+    - name: Screw-down U 3 x 7 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 3 x 8 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 59482eb48bbd7a758deb7039a6a01343083e11f036bf3630a8a947def10f8036
+    objects:
+    - name: Screw-down U 3 x 8 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 3 x 8 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 3c1b56e58fe42bcbe4d30c33b3786cc5e2490b2c46c5631f7af9d25592490aab
+    objects:
+    - name: Screw-down U 3 x 8 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_7.3mf
+  sha256: f02b871c7b53c8d58700da43d6185dacc212f1f587de2df3068d33f159a53367
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 3 x 8 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - bc0444220de232c6f00ff70bc303f29663c38a865dee601b4f1092ed9ca81b6b
+    objects:
+    - name: Screw-down U 3 x 8 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 3 x 8 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 76fdb3db0a128a94d43aa2b844678656a54898ffe9ac67f76508bd0ff8dadb9b
+    objects:
+    - name: Screw-down U 3 x 8 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 4 x 2 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - b87113afca37941e33e43e3afaefc5c9711f554776e85e03b4e5a6ea49279cac
+    objects:
+    - name: Screw-down U 4 x 2 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 58
+    part_id: oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 4 x 2 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 891a66ec64d0940e1c0c6df2c0b2f42f8ad7de728c0554e672482f6a06aa300d
+    objects:
+    - name: Screw-down U 4 x 2 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 59
+    part_id: oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 4 x 2 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f5ccdf705633ea73419099cb289653dafc831c9ff808a3e7f3425073bdf445b6
+    objects:
+    - name: Screw-down U 4 x 2 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 60
+    part_id: oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 4 x 2 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 4667c7de1fa01269b95606674b0b33e91837ff96b03560c371cfd869f320ce50
+    objects:
+    - name: Screw-down U 4 x 2 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 61
+    part_id: oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 4 x 3 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 744c0003ff7511a4ad7c904d4ea3579d7acb26f76be937c6d6b69c699c8680ed
+    objects:
+    - name: Screw-down U 4 x 3 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 62
+    part_id: oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 4 x 3 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 82f60b2866f2c6995091866c9b3664a8e84c1c78e93ce2bda1e634e859627198
+    objects:
+    - name: Screw-down U 4 x 3 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 63
+    part_id: oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 4 x 3 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4cbd015637c3c038bfefa5132faf0f4ce177e260314b919d429e0ce97c887cb8
+    objects:
+    - name: Screw-down U 4 x 3 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_8.3mf
+  sha256: 2c70fe460711d254da2651eba491741b49549cdf146dca50a3fa9dbb9a8a7797
+  plates:
+  - plate: 1
+    catalogue_plate: 64
+    part_id: oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 4 x 3 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 962c4d8c9800ccd67a14352767801edfe87b84d5a8b2080759b7261359c27f16
+    objects:
+    - name: Screw-down U 4 x 3 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 65
+    part_id: oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 4 x 4 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 8ba7f2b88f95b988fac96189274fff14aeb3c3c8b432786988cecfb95ccd5542
+    objects:
+    - name: Screw-down U 4 x 4 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 66
+    part_id: oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 4 x 4 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 9a4c493b6479c5dba68297379152fc6c05245da90827eb2b125aea396f850f41
+    objects:
+    - name: Screw-down U 4 x 4 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 67
+    part_id: oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 4 x 4 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 8b51584cd5ca5252f159a6f57359c11fd4eb9ccfba9ba1ff83f6f7d8436c4d5c
+    objects:
+    - name: Screw-down U 4 x 4 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 68
+    part_id: oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 4 x 4 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - ea7b71e44daa25d9415826bf0daf7b8abf87867965ccca4c17f082a6b851d0c6
+    objects:
+    - name: Screw-down U 4 x 4 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 69
+    part_id: oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 4 x 5 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 002fa980dc16519e5d69d3b7c509b9a2b5056f30b979b7c8f2b1197f1f324022
+    objects:
+    - name: Screw-down U 4 x 5 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 70
+    part_id: oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 4 x 5 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 8147e1c2c1e65f91ae90194d0055c374160de486d0276b95504229a2be7ca0f0
+    objects:
+    - name: Screw-down U 4 x 5 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 71
+    part_id: oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 4 x 5 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - d42b0265347eab5f4bea0c4c5f95e00e1e47d9d2377b619ff5a0e82989dad54b
+    objects:
+    - name: Screw-down U 4 x 5 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 72
+    part_id: oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 4 x 5 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 22186d6c6b09c5a198c7a694baaf9f1ac005c4fce1546d3e411b781478cb5731
+    objects:
+    - name: Screw-down U 4 x 5 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_9.3mf
+  sha256: 303c9e9b02a7c4eba262f9b5d479c3e081f5080e4b740e8e9f31427833f290fc
+  plates:
+  - plate: 1
+    catalogue_plate: 73
+    part_id: oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 4 x 6 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - a98c2bf3723aedd9ff22b989d42f69974358b8bbfd096d9546ee5623926bdd37
+    objects:
+    - name: Screw-down U 4 x 6 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 74
+    part_id: oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 4 x 6 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 037b8e3122129b71d4bd516436b583e4f78b615dd038ff0498e3acb936aa9ad2
+    objects:
+    - name: Screw-down U 4 x 6 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 75
+    part_id: oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 4 x 6 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 8073aa057f6a481cc6b448a585931047faee12633a1827cba740829311e925d5
+    objects:
+    - name: Screw-down U 4 x 6 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 76
+    part_id: oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 4 x 6 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 65ed68edab44c6d535333dc4e8249809996c1da354e1bdd7db2eb5ac383e47f7
+    objects:
+    - name: Screw-down U 4 x 6 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 77
+    part_id: oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 4 x 7 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4924dd7c301cf8bc417bda9dd76565de269c54d8c055c79aea8efc5a9566c0a6
+    objects:
+    - name: Screw-down U 4 x 7 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 78
+    part_id: oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 4 x 7 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 8c142ca9c5631400170d991b5c3dd090e58312f8b13573a4419713dab012bf5f
+    objects:
+    - name: Screw-down U 4 x 7 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 79
+    part_id: oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 4 x 7 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 17322522650ebce99e79dfe43b543a098742ed4026eb8997972bdc8d87dbde7a
+    objects:
+    - name: Screw-down U 4 x 7 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 80
+    part_id: oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 4 x 7 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - abeda05ee8f6f315dffb9b8b90e1f23d88c9ed7eb35a54304fa3d4b83d6a4177
+    objects:
+    - name: Screw-down U 4 x 7 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 81
+    part_id: oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 4 x 8 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - d66e52441ab8b4959b2a3e25b43cb0c8b788cb44fdc85172d00f5eb9b40f7352
+    objects:
+    - name: Screw-down U 4 x 8 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_10.3mf
+  sha256: b8899454ef7e11e9b8bc1c7a360f6dcca9c36a28792fc7db5fee56ac89ea2d23
+  plates:
+  - plate: 1
+    catalogue_plate: 82
+    part_id: oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 4 x 8 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 73941b70ef724faea6d647f198aaeb59133604d85a6af61ff3be27495d34bf8b
+    objects:
+    - name: Screw-down U 4 x 8 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 83
+    part_id: oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 4 x 8 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f9a35ef47b06918eb45e4570d64ad5189690ac21ca1f0038b80d8dcc76a6bcc6
+    objects:
+    - name: Screw-down U 4 x 8 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 84
+    part_id: oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 4 x 8 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - d2bcaf5e6adbfe82ff0e88fd32d8b1d5138b0a1fdd3411420021cfea47cd7513
+    objects:
+    - name: Screw-down U 4 x 8 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 85
+    part_id: oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 5 x 2 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 1c4669e32033361d6f6673d17e4de77970592fc221420527ae7ba1fa2e0ecf35
+    objects:
+    - name: Screw-down U 5 x 2 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 86
+    part_id: oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 5 x 2 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 28fd47b450ac4013d931c8a4f1ea646decb19d7153f15f9cc5aaee65f57cb68f
+    objects:
+    - name: Screw-down U 5 x 2 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 87
+    part_id: oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 5 x 2 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 2e1c9c41d6bf69bdadfd0483922fb45b1ca91811222af6ac93ad89b369e8ed6a
+    objects:
+    - name: Screw-down U 5 x 2 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 88
+    part_id: oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 5 x 2 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - a8af80c51e234d53aeb2f3c7d987d383bc9acb72119fe6ee639e2663506cb4e8
+    objects:
+    - name: Screw-down U 5 x 2 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 89
+    part_id: oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 5 x 3 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - c56df88d972202b6e6ab8a2fd938a7a159d17d779ed2c275d41c7203c44f69dd
+    objects:
+    - name: Screw-down U 5 x 3 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 90
+    part_id: oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 5 x 3 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f971d52ad47e81e8d472cbe158bcc480bf72711f94eadf725a6f196f6faa4a40
+    objects:
+    - name: Screw-down U 5 x 3 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_11.3mf
+  sha256: 47060e056816ce8be9dd59b652228ccca49c862fc780e3ac6a8da66b68d7f797
+  plates:
+  - plate: 1
+    catalogue_plate: 91
+    part_id: oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 5 x 3 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 20f7756c78e49b08993b3c47486604311d18d8f09900b77e233984f9de0ca718
+    objects:
+    - name: Screw-down U 5 x 3 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 92
+    part_id: oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 5 x 3 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 3eaf84fbd4f62af3aa8714869519b05f0f1ca09b477fd474c5ab8043fb9cca70
+    objects:
+    - name: Screw-down U 5 x 3 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 93
+    part_id: oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 5 x 4 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - d863a51fff929da3c7f65c67bb0653aa3936e68a6ea91cc021ce1ccd2a471db3
+    objects:
+    - name: Screw-down U 5 x 4 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 94
+    part_id: oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 5 x 4 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - d6b0df9ae0702e9bde49a92bb5109bf01a374dfe093568126255a4be60798ad9
+    objects:
+    - name: Screw-down U 5 x 4 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 95
+    part_id: oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 5 x 4 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 1269003212f2c5b97fcb7e6882e8acd7b3b1b188be8e211045dbe1c24c57a0f4
+    objects:
+    - name: Screw-down U 5 x 4 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 96
+    part_id: oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 5 x 4 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 9220d353d995822fd965196cb04ad73921a9b0e015b97fd5dfb0351e12eb7d71
+    objects:
+    - name: Screw-down U 5 x 4 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 97
+    part_id: oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 5 x 5 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 5b27a07ea7543d290ca793bc2c691dec46dd594106b4b611aae6c8d9803d03aa
+    objects:
+    - name: Screw-down U 5 x 5 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 98
+    part_id: oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 5 x 5 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 14a58e51572813de4ccf0b6a322631eaf14b230a1e9fcd807459d2ebe1e6e857
+    objects:
+    - name: Screw-down U 5 x 5 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 99
+    part_id: oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 5 x 5 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 5ed7eb61752d9490b5a974c15ef5fa22035b3790dfbf327c46b28d472f789f84
+    objects:
+    - name: Screw-down U 5 x 5 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_12.3mf
+  sha256: 2dd0533a54a78b2f7d7939eb1ef179e67431440fc3c8e856d4bc0977a3a9c504
+  plates:
+  - plate: 1
+    catalogue_plate: 100
+    part_id: oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 5 x 5 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 420ea9b0f4e7aed4539ccf276583cfc35c7b13cc0e5e3b9c7aaa379300859069
+    objects:
+    - name: Screw-down U 5 x 5 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 101
+    part_id: oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 5 x 6 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 24b02e7575c8741c55c8e7a6e4fa96f42472510fa484fb722c6fe30ff0bbf792
+    objects:
+    - name: Screw-down U 5 x 6 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 102
+    part_id: oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 5 x 6 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 9960bba6aca2bbced33f7e2bc4e05cdb65ea5e9cc5d2c898d07730cf25a62906
+    objects:
+    - name: Screw-down U 5 x 6 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 103
+    part_id: oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 5 x 6 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 546eb82af63faa3112b23555f2dadc8afac77e45972fe45a014a1ca35bfbfb66
+    objects:
+    - name: Screw-down U 5 x 6 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 104
+    part_id: oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 5 x 6 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - e7ee8cd469d4e2e7a8bcead779f2d646ae55c85cbcc0f4c0536f594c8560125c
+    objects:
+    - name: Screw-down U 5 x 6 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 105
+    part_id: oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 5 x 7 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f37f012f8358eda700230711efb408e85aeb51a551398e6bfd3fd7ca5f975bae
+    objects:
+    - name: Screw-down U 5 x 7 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 106
+    part_id: oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 5 x 7 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - b561821a91a6089ff3151c46e1aaac8cad0450075ec9c2510e66d92992487c73
+    objects:
+    - name: Screw-down U 5 x 7 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 107
+    part_id: oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 5 x 7 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - c1d500a712ab2e1275e5015eac6c4ac826461ae504400a49d8cf20e64bd07327
+    objects:
+    - name: Screw-down U 5 x 7 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 108
+    part_id: oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 5 x 7 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - a929b20f3ac4af7f8459c670c2303fd6c81ac34c824ed98aaa2a723e61c675ad
+    objects:
+    - name: Screw-down U 5 x 7 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_13.3mf
+  sha256: 100ced49b95462368f8015032744125f03908c5ea5d2a2ea6712ebbdeeafa4a6
+  plates:
+  - plate: 1
+    catalogue_plate: 109
+    part_id: oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 5 x 8 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 79941c1212f8c26e77886aefe0250d9ad552cc674fa9ed3b4142ffac0638e55c
+    objects:
+    - name: Screw-down U 5 x 8 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 110
+    part_id: oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 5 x 8 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 1462ac1c7f06bdd40b8d2047589dfcd6bab2a0a1abc42f7ff0d150fd6f667788
+    objects:
+    - name: Screw-down U 5 x 8 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 111
+    part_id: oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 5 x 8 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 0c03c82fefc8539e202af2c1a60f67b387b2677a148529fbc4f310ebd19c9a08
+    objects:
+    - name: Screw-down U 5 x 8 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 112
+    part_id: oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 5 x 8 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - baa54703259ebd6d5283a8f84460e0a3d799fbf74c5101ad825d318b1c476ba1
+    objects:
+    - name: Screw-down U 5 x 8 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 113
+    part_id: oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 6 x 2 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - fc91af0aa57176eaffc85a45b0d5b76d925e245c83ad867b6216228fdbf0e604
+    objects:
+    - name: Screw-down U 6 x 2 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 114
+    part_id: oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 6 x 2 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f2d048540fc72a663840100f701dbe6585df5b7e2939742768cbe8f5b815f493
+    objects:
+    - name: Screw-down U 6 x 2 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 115
+    part_id: oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 6 x 2 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - fd7ece3f11ac3ebb64f70f9c48cdbb6991ced8af058592b4b3cd931f24e7b7e5
+    objects:
+    - name: Screw-down U 6 x 2 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 116
+    part_id: oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 6 x 2 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 0d641415e6f9c0328c26454ade2228c8a267bb522916b9a231d6cf54300e935d
+    objects:
+    - name: Screw-down U 6 x 2 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 117
+    part_id: oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 6 x 3 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 7347620c18f80f88a9ba4d8785081218053085985f278e4ae4caebf15bafc677
+    objects:
+    - name: Screw-down U 6 x 3 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_14.3mf
+  sha256: 06d81f101a82e54c47b36708101d1f3e2e5b7605afd9509d19507134219b4292
+  plates:
+  - plate: 1
+    catalogue_plate: 118
+    part_id: oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 6 x 3 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 019caf80db7cfc8db2402e64065aa57370be888feb857284e09c4141f2aba3df
+    objects:
+    - name: Screw-down U 6 x 3 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 119
+    part_id: oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 6 x 3 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 7223de8e8a0ed4dd2de27cc1dbb4e415688c8fe09245225147d8a8fa26196bcd
+    objects:
+    - name: Screw-down U 6 x 3 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 120
+    part_id: oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 6 x 3 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 338cac495f20f811ad61b6da659704a5bebc9c25654e629fd85c48aceb690a52
+    objects:
+    - name: Screw-down U 6 x 3 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 121
+    part_id: oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 6 x 4 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 37881e8cb4a370a82c1d628b483f9d747fb703e93530e6be0f4c3c3291cdc830
+    objects:
+    - name: Screw-down U 6 x 4 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 122
+    part_id: oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 6 x 4 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4970ccc536dd316227fd3b1d37b76353289ccdef3644fc8a33403ecd641d8be2
+    objects:
+    - name: Screw-down U 6 x 4 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 123
+    part_id: oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 6 x 4 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 199f40d05458b8b220ddd51a08187512acca599048d8899d169c1284d0fb628c
+    objects:
+    - name: Screw-down U 6 x 4 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 124
+    part_id: oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 6 x 4 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - b2ce3348aef65f2d477b5a38046f00e5842989e2f376aa59cb98fe3dc8d0625b
+    objects:
+    - name: Screw-down U 6 x 4 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 125
+    part_id: oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 6 x 5 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 7f56b673bd3440f67da76b3ece06dd93601955501453ddad4a1751e68578af80
+    objects:
+    - name: Screw-down U 6 x 5 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 126
+    part_id: oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 6 x 5 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 5ada8224976e52ecfb8bc3a67684a1a1971e50f24bd6b3d2df8a16d58d956df9
+    objects:
+    - name: Screw-down U 6 x 5 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_15.3mf
+  sha256: 5218cebabd562426ee64c1519d650cdf1833acd8303eeeb7b624a1266745567b
+  plates:
+  - plate: 1
+    catalogue_plate: 127
+    part_id: oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 6 x 5 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - fa9a3d85d14576754021da496c1cd9aaf7139fc32baa441bb4140767e5525290
+    objects:
+    - name: Screw-down U 6 x 5 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 128
+    part_id: oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 6 x 5 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 5676e119168fc71b48711f6d97e0016f7e5a034cc4561fd830b11df750f54dca
+    objects:
+    - name: Screw-down U 6 x 5 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 129
+    part_id: oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 6 x 6 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 58d1d1a60a49cfc2dea05bbc8f6942c1980f93dca7ea86c06dd5582c38602dc6
+    objects:
+    - name: Screw-down U 6 x 6 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 130
+    part_id: oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 6 x 6 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 765c5f1714e3b987e3add72531af7fd11fe0c0459f01d4ae2740d0b0bdf03672
+    objects:
+    - name: Screw-down U 6 x 6 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 131
+    part_id: oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 6 x 6 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 18c687ee681bc8259c3fd4af92de8de4d401e0eeadb02f442d1d8bbb9b85212a
+    objects:
+    - name: Screw-down U 6 x 6 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 132
+    part_id: oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 6 x 6 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - c3fd2f557bf73f44967b79ba655feb52071650352686d72940a33deeda7267b3
+    objects:
+    - name: Screw-down U 6 x 6 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 133
+    part_id: oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 6 x 7 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 447c8b840195affd1e27a99caae558598a442f6b3836e58c14df24cff6f965bb
+    objects:
+    - name: Screw-down U 6 x 7 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 134
+    part_id: oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 6 x 7 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - d00b339f6e19ae6e9a5fed38ee03cffefbcbe8f8b7910f17a5acab2836589351
+    objects:
+    - name: Screw-down U 6 x 7 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 135
+    part_id: oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 6 x 7 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - aa4eac829271f9f43994633f86f8b8a387a0ec51087bf238ecaf9c8a050990a3
+    objects:
+    - name: Screw-down U 6 x 7 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_16.3mf
+  sha256: e584ce318c474c11f510aa13a0f966952c65da5d0ab58f1ea0a050dded96c3ca
+  plates:
+  - plate: 1
+    catalogue_plate: 136
+    part_id: oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 6 x 7 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 17f51de51bd092bfb10f7007e7bcd63e2d31217c8d3a7fe57b9f4b9c77a58da0
+    objects:
+    - name: Screw-down U 6 x 7 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 137
+    part_id: oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 6 x 8 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - d5d2cc10f3ee3d93e853a32dc1a198b1996d27b0b0f66345b5d65bff997eb691
+    objects:
+    - name: Screw-down U 6 x 8 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 138
+    part_id: oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 6 x 8 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 9bd614f0bcc03148cbfe56be9ff449b6dc4daedba5b456464673a6c27866316c
+    objects:
+    - name: Screw-down U 6 x 8 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 139
+    part_id: oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 6 x 8 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 59e125270619d59ac2dfd1a6891575ae04081dd411d58cca0baeac8e033899bc
+    objects:
+    - name: Screw-down U 6 x 8 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 140
+    part_id: oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 6 x 8 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 2f5fe65773fde874bcf7c4d1e03d0bce86c5e212efc4b6e138e563dc22924db7
+    objects:
+    - name: Screw-down U 6 x 8 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 141
+    part_id: oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 7 x 2 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - a20d31addcca67d862e56b779b7a82f69465f1337ae8f4d6f679414dc0829921
+    objects:
+    - name: Screw-down U 7 x 2 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 142
+    part_id: oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 7 x 2 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 6cfb274c09b0a991d2a20f5029666c8ee4a855f2ac3163fbc0b59c13a9eed5e5
+    objects:
+    - name: Screw-down U 7 x 2 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 143
+    part_id: oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 7 x 2 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f3d9c1fabf030ed0a70ca93ef95d3da6f85520f16807d2dc97a3e1b9e19ceaae
+    objects:
+    - name: Screw-down U 7 x 2 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 144
+    part_id: oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 7 x 2 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - af34f623493e9630d43ad4044217f040ec55733307b02a2a4cbbc3186e37e6b6
+    objects:
+    - name: Screw-down U 7 x 2 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_17.3mf
+  sha256: 985f28371c58a3a2cd53bda746390e2fd0c4c9629d7315db0148b040948f0191
+  plates:
+  - plate: 1
+    catalogue_plate: 145
+    part_id: oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 7 x 3 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - dfd4ee0ea2258931f5a2dc4171d60397b34d1b9561f1ce6dddfafa2ebcfea700
+    objects:
+    - name: Screw-down U 7 x 3 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 146
+    part_id: oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 7 x 3 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - b3c8de7fbdfd19cb066ca606c4c71f8ff0f41a23736b1d5ff074c2e45d90a346
+    objects:
+    - name: Screw-down U 7 x 3 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 147
+    part_id: oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 7 x 3 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 6b6dea5e94420ca0bcc6496a58a19fd74fa4004ceda6fb5a0fe9fe75e678773d
+    objects:
+    - name: Screw-down U 7 x 3 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 148
+    part_id: oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 7 x 3 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 545fade5be76b3b329c7bbc4e67379637cd90fbf9664a577fe3fecef256956b6
+    objects:
+    - name: Screw-down U 7 x 3 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 149
+    part_id: oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 7 x 4 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 48b80ecdfa4a82f8ac82e340900eed522010e9f750139f95497d9beb49512b7c
+    objects:
+    - name: Screw-down U 7 x 4 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 150
+    part_id: oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 7 x 4 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4936085fbbcbba993bf73d077e863fbf27147197fac709393fb34e674feef366
+    objects:
+    - name: Screw-down U 7 x 4 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 151
+    part_id: oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 7 x 4 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - bf782aa3417444274e04bb314a8f0c2a73a87e4ea29ceec424a0f2e70a9d5453
+    objects:
+    - name: Screw-down U 7 x 4 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 152
+    part_id: oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 7 x 4 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 3edcaea6608771abc8abf4351707cdfce7c1018549471a780880aa7fed3b1d49
+    objects:
+    - name: Screw-down U 7 x 4 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 153
+    part_id: oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 7 x 5 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f5aa178ddc694542690f91285d0c5a7ddade29dd924da51bfdd4ddf36a11eda5
+    objects:
+    - name: Screw-down U 7 x 5 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_18.3mf
+  sha256: 531df12fd6d2884474aebdbe1582aba618e7d507297cfa02c1725025abeba3fb
+  plates:
+  - plate: 1
+    catalogue_plate: 154
+    part_id: oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 7 x 5 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4e41a9cfdffd2f21464817f9e8692225f4dc5b31733dd3876de32e2453c42666
+    objects:
+    - name: Screw-down U 7 x 5 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 155
+    part_id: oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 7 x 5 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - d498ff31d0ef5febfdfa97423842d9479568a9b59a0816ec9b6b896c3a26c70d
+    objects:
+    - name: Screw-down U 7 x 5 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 156
+    part_id: oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 7 x 5 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 2e35f64fd5ad0ac065c21d887b723f8d89db2d33b992acb750555bd96d6ffd4b
+    objects:
+    - name: Screw-down U 7 x 5 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 157
+    part_id: oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 7 x 6 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - fd1516c21d7157e8ad2577a9445a1a30ae27830103772790bc54b002c49d2791
+    objects:
+    - name: Screw-down U 7 x 6 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 158
+    part_id: oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 7 x 6 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 1cd2ea0b06ec42ac26bd04695e01135887fba90a9018897af704bc7347ab501d
+    objects:
+    - name: Screw-down U 7 x 6 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 159
+    part_id: oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 7 x 6 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 2ed2b38276c5843b9e0b71401f2dc266f870b9ac437f9b9a2db1d572a0d6aa5c
+    objects:
+    - name: Screw-down U 7 x 6 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 160
+    part_id: oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 7 x 6 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 6d1b9a641b9325dd4c1ce12a8f7fbdf4bfdbd13eb8b045031a4b4ed63d099e6b
+    objects:
+    - name: Screw-down U 7 x 6 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 161
+    part_id: oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 7 x 7 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 5a4cc4f679dfaaf558ec29d450d86704a8b45459f38082861c8f5f9a5168ad3a
+    objects:
+    - name: Screw-down U 7 x 7 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 162
+    part_id: oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 7 x 7 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 158766e7a0e267ad5aaa177606cdfac69d3fbcb28dcb4a4420182fc48fa64fd2
+    objects:
+    - name: Screw-down U 7 x 7 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_19.3mf
+  sha256: caae2b1adc5a27721cbaa629b9fdbdae190c4be3d180053eb016f9947bd4d2f7
+  plates:
+  - plate: 1
+    catalogue_plate: 163
+    part_id: oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 7 x 7 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 5c0fd3cb5930fc9e8368451dec34a73fd9e76b0120c69f8e5221de80e3aebcfa
+    objects:
+    - name: Screw-down U 7 x 7 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 164
+    part_id: oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 7 x 7 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 918d9fe2ee129e9c9863126350655fcaa98b0c6b7adef81d1f72b28cae163b20
+    objects:
+    - name: Screw-down U 7 x 7 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 165
+    part_id: oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 7 x 8 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 07070e073e5f7d048f00debd754d8c2a82b97b770e4ae0650c1776eff6e76bb9
+    objects:
+    - name: Screw-down U 7 x 8 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 166
+    part_id: oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 7 x 8 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 79d14e13df4fab07c2f95dbc6254749b44daf112e72d461173ea07d14973bdb2
+    objects:
+    - name: Screw-down U 7 x 8 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 167
+    part_id: oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 7 x 8 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 40f16ca312d50ad19b128847b12f8791c2054ab9cd12a90a239ebc561d980d47
+    objects:
+    - name: Screw-down U 7 x 8 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 168
+    part_id: oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 7 x 8 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - bd96bb28120069d769a039430236a7cfb56409a4369eeac26b234c167c9b8ad0
+    objects:
+    - name: Screw-down U 7 x 8 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 169
+    part_id: oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 8 x 2 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4c77cd1e927118806a154c9efd34e42a14abb6e7b3f6777bcd44383ad6d7d078
+    objects:
+    - name: Screw-down U 8 x 2 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 170
+    part_id: oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 8 x 2 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4046cd180d4dda031fc98efe6da2081331b1d3e744460d63fb46ba402f2d719f
+    objects:
+    - name: Screw-down U 8 x 2 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 171
+    part_id: oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 8 x 2 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 00a043f5ac4c115e8bf847e3359a178e24adfc2ffefee385500a6616007acb3d
+    objects:
+    - name: Screw-down U 8 x 2 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_20.3mf
+  sha256: 1020ce2c0349a82ed4579e487e78a74f8713e2d4d8cd8e8bdafdd395fe1faed8
+  plates:
+  - plate: 1
+    catalogue_plate: 172
+    part_id: oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 8 x 2 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 96e047243ca9223ef039fb63cff8ffdaebbbe6eff315dbc2446a70eb49916ce1
+    objects:
+    - name: Screw-down U 8 x 2 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 173
+    part_id: oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 8 x 3 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - cf2f60fbe19b214c622ea17893298fa93186c1de270b2ed4f80a827cee9f3fa1
+    objects:
+    - name: Screw-down U 8 x 3 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 174
+    part_id: oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 8 x 3 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - d0f0f5d4c325b6e893a1aff7de531537d31a77386734d609a5f9b5153b928d94
+    objects:
+    - name: Screw-down U 8 x 3 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 175
+    part_id: oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 8 x 3 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - feaa4b5e3cabfe152c6a0b6bdf2709d4734cf0d97ee602a1ad01dc7fc4bce05a
+    objects:
+    - name: Screw-down U 8 x 3 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 176
+    part_id: oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 8 x 3 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 7aee97a28fbd59b1e113d83ce055b820548a136dab7cbeeae9c14e439f78ab31
+    objects:
+    - name: Screw-down U 8 x 3 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 177
+    part_id: oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 8 x 4 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - c49342ca5e7862de7329da4eec7de7f2ad0653f6dd4ccd89b6315a7c5b26548e
+    objects:
+    - name: Screw-down U 8 x 4 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 178
+    part_id: oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 8 x 4 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4447d9f12045900f42f12d5e15ead5ea4e84adb3c8c5d7b5083a06e68c7e8b0b
+    objects:
+    - name: Screw-down U 8 x 4 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 179
+    part_id: oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 8 x 4 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - a15d1d31adfff46c8005c9276b7b496e8f0f0df19cfabd220a093d5cb05ce29c
+    objects:
+    - name: Screw-down U 8 x 4 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 180
+    part_id: oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 8 x 4 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 9a38908668b89f4602c8c16ad31c579c31c9c454b39931aa186931b2488214e7
+    objects:
+    - name: Screw-down U 8 x 4 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_21.3mf
+  sha256: fc40313777f9644983d49b24b605a44780e248e960a0e51afe487c76a073878d
+  plates:
+  - plate: 1
+    catalogue_plate: 181
+    part_id: oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 8 x 5 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - bcb57e7ad69bf8e7040a4870f50128d9d8ade1c8d53732b06b2ef8f1e1cf43e2
+    objects:
+    - name: Screw-down U 8 x 5 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 182
+    part_id: oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 8 x 5 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - ed1b32f8686b01ad9ea4119c7ebe041e91be2cb52780a74a5305419e95531f65
+    objects:
+    - name: Screw-down U 8 x 5 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 183
+    part_id: oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 8 x 5 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 4aaa9eaf3fcfc75df1a9752bd5cce8a2b653232ce0d0bd7e519f994adb1b9c5f
+    objects:
+    - name: Screw-down U 8 x 5 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 184
+    part_id: oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 8 x 5 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - f3fd92a41a6a0e2455664381fa097385f7f3d835df08b87bf38d6a90f75b17e8
+    objects:
+    - name: Screw-down U 8 x 5 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 185
+    part_id: oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 8 x 6 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 231115ff9971d553837d2df7777bb9153689b29df8cefad762688d77830e801b
+    objects:
+    - name: Screw-down U 8 x 6 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 186
+    part_id: oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 8 x 6 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - e466f27fc5b52b18d46494f23e5001d4f581d23c1fc243796e061b8bd891f351
+    objects:
+    - name: Screw-down U 8 x 6 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 187
+    part_id: oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 8 x 6 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 53988f79520c24df43a54aeb929d6773e74db2c7bd1e91a6e56f838241bdc5a0
+    objects:
+    - name: Screw-down U 8 x 6 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 8
+    catalogue_plate: 188
+    part_id: oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 8 x 6 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 49d7b4b543cabecdd577483aba02a48cc1ed3022adf912e6632e710a6fbca934
+    objects:
+    - name: Screw-down U 8 x 6 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 9
+    catalogue_plate: 189
+    part_id: oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 8 x 7 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 539a078a10bb980d0a671db890ffd6548afd5f4644f92fd53491824005b92bec
+    objects:
+    - name: Screw-down U 8 x 7 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+- file: working_22.3mf
+  sha256: d2b1e881edcddde4fa97f6d89ad8391721dd33b2a52cbf643d08cbfca46bd451
+  plates:
+  - plate: 1
+    catalogue_plate: 190
+    part_id: oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 8 x 7 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 2b8272f9c580530ccf97e46e2420d67ecd1e142176e414ba20e91bb9d7e350b0
+    objects:
+    - name: Screw-down U 8 x 7 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 2
+    catalogue_plate: 191
+    part_id: oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 8 x 7 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 8970779ec4925c7eba5415dd35b5cf0a4d4e4b62eb0370c29d97b98ee0199792
+    objects:
+    - name: Screw-down U 8 x 7 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 3
+    catalogue_plate: 192
+    part_id: oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 8 x 7 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 23307e502d757ff594fe4ccea77a691200c729324dfac43472e3847b3bbc8295
+    objects:
+    - name: Screw-down U 8 x 7 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 4
+    catalogue_plate: 193
+    part_id: oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m3_screw_wood_extra
+    name: Screw-down U 8 x 8 - M3 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - f8dd6203ab4b6987e16fa44ad73648e5c47e0368a6974e5b532ba8a29e605a6a
+    objects:
+    - name: Screw-down U 8 x 8 - M3 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 5
+    catalogue_plate: 194
+    part_id: oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m4_screw_wood_extra
+    name: Screw-down U 8 x 8 - M4 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - ec3566aa77efbf5c9c70f7faf5d78ced3d4fac4bdd70de989213e69cd3ba2dc2
+    objects:
+    - name: Screw-down U 8 x 8 - M4 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 6
+    catalogue_plate: 195
+    part_id: oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m5_screw_wood_extra
+    name: Screw-down U 8 x 8 - M5 wood screw
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl
+    source_sha256:
+    - 1d5ee9b1abb2ac1a0d24f2ecd167e6a93e1ba662f7a1a01a2b988204cf9279e8
+    objects:
+    - name: Screw-down U 8 x 8 - M5 wood screw
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+  - plate: 7
+    catalogue_plate: 196
+    part_id: oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m6_bolt_extra
+    name: Screw-down U 8 x 8 - M6 bolt
+    source_stls:
+    - parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl
+    source_sha256:
+    - 9dedb05c53c70adba8a73af26911a878cddcec4d8c801f05d949447fc7804e5c
+    objects:
+    - name: Screw-down U 8 x 8 - M6 bolt
+      filament: 1
+    printed_pieces: 1
+    notes: Print flat. Check both horizontal holes in the long rail before mounting.
+makerworld:
+  design_type: Original
+  model_name: OOBB screw-down U plates
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB screw-down U plates · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB screw-down U plates · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB screw-down U plates · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB screw-down U plates · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB screw-down U plates · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB screw-down U plates · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_7.3mf
+    name: OOBB screw-down U plates · 55–63
+    description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_8.3mf
+    name: OOBB screw-down U plates · 64–72
+    description: Catalogue plates 64–72. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_9.3mf
+    name: OOBB screw-down U plates · 73–81
+    description: Catalogue plates 73–81. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_10.3mf
+    name: OOBB screw-down U plates · 82–90
+    description: Catalogue plates 82–90. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_11.3mf
+    name: OOBB screw-down U plates · 91–99
+    description: Catalogue plates 91–99. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_12.3mf
+    name: OOBB screw-down U plates · 100–108
+    description: Catalogue plates 100–108. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_13.3mf
+    name: OOBB screw-down U plates · 109–117
+    description: Catalogue plates 109–117. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_14.3mf
+    name: OOBB screw-down U plates · 118–126
+    description: Catalogue plates 118–126. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_15.3mf
+    name: OOBB screw-down U plates · 127–135
+    description: Catalogue plates 127–135. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_16.3mf
+    name: OOBB screw-down U plates · 136–144
+    description: Catalogue plates 136–144. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_17.3mf
+    name: OOBB screw-down U plates · 145–153
+    description: Catalogue plates 145–153. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_18.3mf
+    name: OOBB screw-down U plates · 154–162
+    description: Catalogue plates 154–162. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_19.3mf
+    name: OOBB screw-down U plates · 163–171
+    description: Catalogue plates 163–171. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_20.3mf
+    name: OOBB screw-down U plates · 172–180
+    description: Catalogue plates 172–180. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_21.3mf
+    name: OOBB screw-down U plates · 181–189
+    description: Catalogue plates 181–189. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_22.3mf
+    name: OOBB screw-down U plates · 190–196
+    description: Catalogue plates 190–196. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Single-piece U plates with two horizontal mounting holes in the extended
+  rail and a 15 mm grid on the broad face.
+slice_validation:
+- file: working.3mf
+  sha256: b5c108f4ddc4505beeeb1364c551ec508f44fca352749e87f55cb2312ac9f9be
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1221778
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1247376
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1258808
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1192257
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1561871
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1598499
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1608080
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1563099
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2010368
+    warnings: ''
+    pause_after_mm: []
+- file: working_2.3mf
+  sha256: 455d306fd69639027fdb429eecc45fa2897d86bdee4875a0568f4a53b3d51473
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2077534
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2060346
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2051668
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2517254
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2563321
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2570783
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2533314
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3011559
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3020405
+    warnings: ''
+    pause_after_mm: []
+- file: working_3.3mf
+  sha256: ad4e90ec0b384d78811f74f8595b54412d4ca089fa2bd9330754f76f6ce114bd
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3035505
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3003764
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3305176
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3337520
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3345752
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3288708
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3894305
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3906064
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3914987
+    warnings: ''
+    pause_after_mm: []
+- file: working_4.3mf
+  sha256: d78fc473d11e76442aa5f6646968fe09687ad93e5c35468386002e6fbda0ffff
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3880468
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1422477
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1452072
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1458235
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1423309
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1883681
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1900654
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1915621
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1871069
+    warnings: ''
+    pause_after_mm: []
+- file: working_5.3mf
+  sha256: 85b8d34eb0674b2fa83bb03d06fade10760072547cab2107272dcf5d5ccd8f77
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2294845
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2351455
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2350229
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2320508
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2690079
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2733574
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2721901
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2710199
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3142100
+    warnings: ''
+    pause_after_mm: []
+- file: working_6.3mf
+  sha256: 1f103eabdf67d4bd4fed45bcde9e9fa2eab91586b3c2ddc6afbb941cb1b9f7f8
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3187299
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3196036
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3122965
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3562857
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3602484
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3582591
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3543427
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4074259
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4095968
+    warnings: ''
+    pause_after_mm: []
+- file: working_7.3mf
+  sha256: f02b871c7b53c8d58700da43d6185dacc212f1f587de2df3068d33f159a53367
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4107924
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4064210
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1557412
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1592472
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1598636
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1552116
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1960647
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1989066
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1988154
+    warnings: ''
+    pause_after_mm: []
+- file: working_8.3mf
+  sha256: 2c70fe460711d254da2651eba491741b49549cdf146dca50a3fa9dbb9a8a7797
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1977843
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2605827
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2635896
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2652678
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2612249
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2881507
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2909761
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2904999
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2865739
+    warnings: ''
+    pause_after_mm: []
+- file: working_9.3mf
+  sha256: 303c9e9b02a7c4eba262f9b5d479c3e081f5080e4b740e8e9f31427833f290fc
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3533721
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3558983
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3560221
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3513757
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3680259
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3708231
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3706513
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3659051
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4354397
+    warnings: ''
+    pause_after_mm: []
+- file: working_10.3mf
+  sha256: b8899454ef7e11e9b8bc1c7a360f6dcca9c36a28792fc7db5fee56ac89ea2d23
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4385827
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4385866
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4339926
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1745055
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1779934
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1787956
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1752977
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2408485
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2437269
+    warnings: ''
+    pause_after_mm: []
+- file: working_11.3mf
+  sha256: 47060e056816ce8be9dd59b652228ccca49c862fc780e3ac6a8da66b68d7f797
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2438429
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2408198
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2629768
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2662721
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2667034
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2618850
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3231123
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3252719
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3233888
+    warnings: ''
+    pause_after_mm: []
+- file: working_12.3mf
+  sha256: 2dd0533a54a78b2f7d7939eb1ef179e67431440fc3c8e856d4bc0977a3a9c504
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3239602
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3430813
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3460787
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3463501
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3406363
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4134913
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4195817
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4209592
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4139138
+    warnings: ''
+    pause_after_mm: []
+- file: working_13.3mf
+  sha256: 100ced49b95462368f8015032744125f03908c5ea5d2a2ea6712ebbdeeafa4a6
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4428383
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4459608
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4453151
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4405697
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2074047
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2099041
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2116237
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2060395
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2454771
+    warnings: ''
+    pause_after_mm: []
+- file: working_14.3mf
+  sha256: 06d81f101a82e54c47b36708101d1f3e2e5b7605afd9509d19507134219b4292
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2492976
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2500478
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2458911
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2841205
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2863439
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2870948
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2834661
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3472639
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3507886
+    warnings: ''
+    pause_after_mm: []
+- file: working_15.3mf
+  sha256: 5218cebabd562426ee64c1519d650cdf1833acd8303eeeb7b624a1266745567b
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3516872
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3458716
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3768154
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3793685
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3806419
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3759410
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4251677
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4291276
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4286658
+    warnings: ''
+    pause_after_mm: []
+- file: working_16.3mf
+  sha256: e584ce318c474c11f510aa13a0f966952c65da5d0ab58f1ea0a050dded96c3ca
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4241543
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4501146
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4529406
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4529234
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4479672
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2273770
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2297936
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2305936
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2264314
+    warnings: ''
+    pause_after_mm: []
+- file: working_17.3mf
+  sha256: 985f28371c58a3a2cd53bda746390e2fd0c4c9629d7315db0148b040948f0191
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2749548
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2791434
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2792388
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2728508
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3177227
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3200310
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3210750
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3162015
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3511162
+    warnings: ''
+    pause_after_mm: []
+- file: working_18.3mf
+  sha256: 531df12fd6d2884474aebdbe1582aba618e7d507297cfa02c1725025abeba3fb
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3555686
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3554692
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3514876
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3932971
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3966072
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3960969
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3920639
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4419147
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4452636
+    warnings: ''
+    pause_after_mm: []
+- file: working_19.3mf
+  sha256: caae2b1adc5a27721cbaa629b9fdbdae190c4be3d180053eb016f9947bd4d2f7
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4457922
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4431879
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4986544
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5020240
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5028326
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4977578
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2586074
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2639334
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2625890
+    warnings: ''
+    pause_after_mm: []
+- file: working_20.3mf
+  sha256: 1020ce2c0349a82ed4579e487e78a74f8713e2d4d8cd8e8bdafdd395fe1faed8
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2578094
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2857902
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2897923
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2903059
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2862266
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3523394
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3552775
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3545906
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3504576
+    warnings: ''
+    pause_after_mm: []
+- file: working_21.3mf
+  sha256: fc40313777f9644983d49b24b605a44780e248e960a0e51afe487c76a073878d
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3736275
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3798610
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3796253
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3755732
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4399904
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4425147
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4432617
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4378843
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4430414
+    warnings: ''
+    pause_after_mm: []
+- file: working_22.3mf
+  sha256: d2b1e881edcddde4fa97f6d89ad8391721dd33b2a52cbf643d08cbfca46bd451
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4481387
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4492526
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4434146
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5170396
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5198499
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5209778
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5122652
+    warnings: ''
+    pause_after_mm: []

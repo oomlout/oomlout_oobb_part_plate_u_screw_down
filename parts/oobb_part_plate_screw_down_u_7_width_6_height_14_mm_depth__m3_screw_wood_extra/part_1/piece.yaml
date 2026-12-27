@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m3_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 7 x 6 - M3 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8n1ori_1
+  bip: https://oom.lt/bip/talent_liquid_snake_plate_1
+  md5: https://oom.lt/md5/dd704b_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m3_screw_wood_extra_1
+stl_sha256: fd1516c21d7157e8ad2577a9445a1a30ae27830103772790bc54b002c49d2791
+scad_sha256: d025c96a52526136fc356b53e43e653d1bb82cc64c52342e8e4b3d030b804f41
+filament: 1
+quantity: 1
+png_sha256: 2e787c5c19aea27e6364c36ea24d844b2247636a3f5f17d4f11ed8e19d29a875

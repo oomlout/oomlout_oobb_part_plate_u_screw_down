@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m5_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 3 x 3 - M5 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3v6zqw_1
+  bip: https://oom.lt/bip/glide_scorpion_post_injury_1
+  md5: https://oom.lt/md5/631826_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m5_screw_wood_extra_1
+stl_sha256: 7918bee546529fe1e1ac7f9a236a8b1f076e80fc51bca02d01d82d7232e67509
+scad_sha256: 41634ba87950ecc7c5e7840ff9ea2a4d2e4fd8161b7bd439cf62e3181fdcd9fb
+filament: 1
+quantity: 1
+png_sha256: 71edeb410fe47fab3b016faf97ec110ad7ebd431c3644877f4adeaf67ec9afda

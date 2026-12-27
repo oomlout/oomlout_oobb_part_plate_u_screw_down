@@ -1,0 +1,51 @@
+classification: oobb
+color: ''
+depth: 14
+description_extra: _m6_bolt_extra
+description_main: 3_width_2_height_14_mm_depth
+fastener: m6_bolt
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 2
+manufacturer: ''
+name: plate_screw_down_u
+oobb_details:
+  depth: 14
+  height: 2
+  oobb_name: plate_screw_down_u
+  printed_pieces:
+  - index: 1
+    name: Screw-down U 3 x 2 - M6 bolt
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
+  screw_radius: m6_bolt
+  width: 3
+part_number: ''
+size: plate_screw_down_u
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: plate_screw_down_u
+taxonomy_4: 3_width
+taxonomy_5: 2_height
+taxonomy_6: 14_mm_depth
+taxonomy_7: _m6_bolt_extra
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 14
+type: part
+width: 3

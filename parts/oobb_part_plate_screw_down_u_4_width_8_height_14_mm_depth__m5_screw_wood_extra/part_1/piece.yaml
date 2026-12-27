@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m5_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 4 x 8 - M5 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8uey8w_1
+  bip: https://oom.lt/bip/tired_kangaroo_correct_antenna_1
+  md5: https://oom.lt/md5/e2af30_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m5_screw_wood_extra_1
+stl_sha256: f9a35ef47b06918eb45e4570d64ad5189690ac21ca1f0038b80d8dcc76a6bcc6
+scad_sha256: 1b2dd3e41bca802d3d3fb3f171559f57e9464fab038678ce0716ec7a19fad015
+filament: 1
+quantity: 1
+png_sha256: f439bd04ee07082bd76dc3d66acdee0e13593aec27f63908c7602eabcab773f3

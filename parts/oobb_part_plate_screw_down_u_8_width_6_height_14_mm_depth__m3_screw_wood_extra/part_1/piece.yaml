@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m3_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 8 x 6 - M3 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3mussq_1
+  bip: https://oom.lt/bip/frog_drop_cross_clip_1
+  md5: https://oom.lt/md5/5d286c_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m3_screw_wood_extra_1
+stl_sha256: 231115ff9971d553837d2df7777bb9153689b29df8cefad762688d77830e801b
+scad_sha256: 6acdd30344c4c92beb347d746de99993b4753bf64519324caf72439d84734c17
+filament: 1
+quantity: 1
+png_sha256: 3ad2e4ef9a9ced5e8b979a787d70a5f2cda0d824a5684cc779d2169488d7a473

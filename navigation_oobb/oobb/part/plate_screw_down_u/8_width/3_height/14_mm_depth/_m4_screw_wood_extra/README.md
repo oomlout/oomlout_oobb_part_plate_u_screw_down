@@ -1,0 +1,3 @@
+# Screw-down U 8 x 3 - M4 wood screw
+
+[Guide and print project](../../../../../../../../parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m4_screw_wood_extra/) | [STL](3dpr.stl)

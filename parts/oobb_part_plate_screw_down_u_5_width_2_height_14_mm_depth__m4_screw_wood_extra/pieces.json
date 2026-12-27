@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m4_screw_wood_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 5 x 2 - M4 wood screw",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/47kkio_1",
+      "bip": "https://oom.lt/bip/hip_disease_question_shrimp_1",
+      "md5": "https://oom.lt/md5/6be7e2_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m4_screw_wood_extra_1"
+    },
+    "stl_sha256": "28fd47b450ac4013d931c8a4f1ea646decb19d7153f15f9cc5aaee65f57cb68f",
+    "scad_sha256": "01529eda0b793756ec0704dc739eb1bc0aaf35d27b343b6e363433928682cbeb",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "39c273f21ab6cb15f32d067ce40390d324a00cddb90935a82cfe692cdd809b20"
+  }
+]

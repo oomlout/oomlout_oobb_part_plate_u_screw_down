@@ -1,0 +1,786 @@
+{
+  "oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "bd1c5d49a69ad3ebb526da7b9b1cc09a325e83caeff5588037dd1e31d882ef99",
+    "scad": "eefd82db9e88a5daf7aef4f97a06c5125d70a4ecb3fa8031f69379cd903078ec"
+  },
+  "oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "235b6e267d0a967a33003ca7f836b290a7b5f4f6309184d6f52e4f0a2ef00ef3",
+    "scad": "a583ede1db463a9878bfafc61132be2b151649281fb96765b4f4435313833b55"
+  },
+  "oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "1f638744cc940013d650d528968f1dc9a08b8337fe488f64049ae99e2c80070b",
+    "scad": "9f1ae4a0def584687118c46160bb44d25287ad46903c7b6828314c7d0aa88232"
+  },
+  "oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "eb156f02dc1ee758ba21369dab23a97c438a6f88280842f16786aabccb7083dd",
+    "scad": "c508abcd19a6e3642903aef60ed610c839698ed3f13af6ae4b9a91475762e73d"
+  },
+  "oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "97dc51fcd2a6772621899cda4ae2a9f471ee9c285e64dcf85e526dc1deccbb6f",
+    "scad": "21b4b214f07f93443d16f3602bcc2d55c9beb67dd8b257f93e3a899382aebb54"
+  },
+  "oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "550b9f2d3a93695896ebfe49c50f95c6fca633b5dc7400dda845e3bebe6ad71c",
+    "scad": "197457d5e02a199b11e7aa700f53a63a89733c12b0990f7506b4920bd5ea9c4c"
+  },
+  "oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "fbb8a655077ec29cf274a7b0ce02d94576338fc97e7e9b015012dcd7be0cbb0a",
+    "scad": "77a588f8d6863955ac203f524fb925eb87ae42e6cbb0d0e39a222a2a6886783c"
+  },
+  "oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "51897efd5928f72e808b7224aa0db075c2072267cac0a0aa5b9ec38961f62ce4",
+    "scad": "216a25371a8b9c50c567b013412969bcd32576cf5f57ac72c9b48245a7eb13f4"
+  },
+  "oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "87dea322af47dc19feb86416ae09b51aa3b1356a57fd98f65b14ab25a7a93021",
+    "scad": "054eaffedb0b2e016aeb416d7b98052776d40d40dd584e79c0c3836be5b98d24"
+  },
+  "oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "2e38a35c85b61e14c6f623a6c7b56efc241851a0e6cb7d850a7bcca2882246a0",
+    "scad": "d53b09f5151c20e213e6f8651c38db5bc227f315443db9eb2639550a8f383a1a"
+  },
+  "oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "e3ee4a522fe8c16395af881a0453327a74f4977ed96cda7660dfb942ae7c1766",
+    "scad": "037e614726cb7c777602bf436061cb0e181dc29a789f5592739459365fd95d96"
+  },
+  "oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "291999eb120a1d541f77d2268a78c3463ff74107d089599fb8d70dbfd69717f9",
+    "scad": "12ca758f9153eb767b760a8c480e4fa5ac4aaec78c9b662dc4faba0bb5effbea"
+  },
+  "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "5bafd15c8b091eba78a636c1c849213e3e025ccb90542f1f023c759168f660d1",
+    "scad": "6b2f72f41ce04a937fb4e9526b936826b0a6120176de63fae5a62a0ea7bb1b1e"
+  },
+  "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "e16cca11c79bb68db883c8a02830bc2f1fc5a3ff6678bef743c55af780c688c5",
+    "scad": "9b56561614212e041df4d12c59c6831f7cd481c242e8c0e076c98f9762ae051a"
+  },
+  "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "289edfc6f9361976a8b349ee623b2287552aded269befbf3d70ab1206f8a6585",
+    "scad": "d6ef61f1604bc152c6a5aa028532ba6650818de6e4918e9edc6e94c413b4df18"
+  },
+  "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "bdad0db8d8fe3d95ca7fd71adca7e7f082c4fa7eaf368c851d9424deefb19b54",
+    "scad": "fbb71afd0a43d638fca13846c594bb071796e5e7b76756f3734f5e8bc105be79"
+  },
+  "oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "b4c7741baf21971f36e8b9396348cc549a9b1a3414d10a5e97292bbd781c08fd",
+    "scad": "d49dd21f9f841bded47939946a8d007a901715f93e9aa050534134c634bec924"
+  },
+  "oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "21cd89e3ac1094476fc31752bcfe11ae22e050f1155a63a03bc1f9126a8c0254",
+    "scad": "4f83bbea01d650d57a1620e4e166aef2b098b2b851460f9cb6343b962706ccbf"
+  },
+  "oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "566f2382eaba1e4087c82fb482bedddad687575d95985165956ac864c7de69b0",
+    "scad": "d8899d62490f99df7cc2f897facd52f8d3b74d53dd545cbdc907ceca765a0a01"
+  },
+  "oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "4d9f71b2ff42cdf4a320a8449eadf5c5a9c663c17f11b4e20280deed59d2a993",
+    "scad": "8a563bd9bbbbf9530b48965ba6c427c871d62b5a4fb6f4225504b4a5755e42b7"
+  },
+  "oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "03fc8952112ec2df4cbb4344cfc40113d26ee49c01f96224d0aeeb4d0e0d1f13",
+    "scad": "06523bfd96afc247fb245a08db8f5434f8196d98c2f238a3edd8638e089dc2d3"
+  },
+  "oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "4e9a9a522fba57fb3a001ecf96c1f3e9957c4eb34d526660b8a381cc1525d0f1",
+    "scad": "f2401134a0bd20caf6dfb33342d722a50e658636f5eb7b181c12d7c21a8f5b63"
+  },
+  "oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "a30503a2b5bfb3d88d4a02af0da144f8be46e04897c787fd29fc6de5e224dd0d",
+    "scad": "7fe9fd12bedae0b930c441525947dfbfb9bcee3b71b96441959d54bbf9192f71"
+  },
+  "oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "dba3e762f58263985151e5390f3db8ddc03a38cbcf5966df97773c70fdc5325e",
+    "scad": "864ed65b475dd1c83234eaaafb3d3659e7603f2f7a93cf8d77ed120f08b94e42"
+  },
+  "oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "9848f5d618ffddef4882009b9f003c07046d5f399d4ee5aeb7f2b94213c55ca7",
+    "scad": "baafa2b08148dd91f82095e942a452d41f1963dd71e5b950f80633408deb746c"
+  },
+  "oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "a43af6be9b6e62f77326369e8f5cbd58fab8d677b3168dd04c5214b55b5c65ab",
+    "scad": "bfa9a0f6974e5edba9d3c58532adcbb81c2ecd96c1326653a96ffe386551095d"
+  },
+  "oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "f5afb8a1cac1086633b44d037e97f44456d64cd7002f84ae0ec6c702cc8e57d1",
+    "scad": "7f71ba3a56fe96a6d76741d4b073213472429747211644732b5cc14a027751be"
+  },
+  "oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "6076b5a9d3f710785b06b473e936be2a279b3c8c5cd22e1ce504915eee4c88d0",
+    "scad": "261029f2468cc21ca8623ca671a5ecbcaad5afb2adea85e14ae3cf5f06ea238d"
+  },
+  "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "be6f4aada977d7b4826a13fd5a8c77fa8a7b5912bc72107f30e0ff1328c12c11",
+    "scad": "1a965122028732364cda6d9bf9b1ab77cc7e44aa3af6ff77db9ab847c553704d"
+  },
+  "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "68f78d31499d1f473d00aac336afa45f69328b25c615f385a138bab029aae60d",
+    "scad": "80ba2db15d93bc4bd43f49dfe10f4942b188f8d1428a726c01432f8ccf63d2a1"
+  },
+  "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "bd0d1c7f70b7479893c31d1eb68e97b906c99c38f63c976088c208c1dafd613b",
+    "scad": "08a0e0d07c946157184e392f0da43167ee92a870cfd4cbda32e30896a4600e97"
+  },
+  "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "3c7292b487dc3db1e7a0d5e84c9c91bf63fb4c9063c9599608661444da7381d8",
+    "scad": "abe82d4ae2727f9109a6ee3e1b2e185fe0cc34e85b34e21cef185a040f5f56ca"
+  },
+  "oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "914730c32a679b775e3f6a80b2812980167389a44db9a9cd2678de82110f6f2b",
+    "scad": "7336e3d67b7d94445cafe04acafb0acd0cbdd991c4e39d5bab4159611c1cb859"
+  },
+  "oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "19a661c122c0b9e608ba73fb3423fc5c595a17168682e7b312cb4c710e51f23f",
+    "scad": "146c3756cb9f3746f42a437bec1be5ea8d7512afb58b2c484e3af49ea3f1fd16"
+  },
+  "oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "7918bee546529fe1e1ac7f9a236a8b1f076e80fc51bca02d01d82d7232e67509",
+    "scad": "41634ba87950ecc7c5e7840ff9ea2a4d2e4fd8161b7bd439cf62e3181fdcd9fb"
+  },
+  "oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "4cfa1a91db7e1f3b22ecca829769e232b066aa51c15e094b95287246a438d183",
+    "scad": "9612bb9f5938fd6c99e81211f3521e13d466f3ddc4fbdb3134dc4c47b8f4548a"
+  },
+  "oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "953fd2bb2cdc2729612e3c376003b504da604fcea3f190c9aa39455c5c0b85f2",
+    "scad": "666343ccf004453f103c314ece818fcaa4f5f118c2805197b09d1b399bc787b2"
+  },
+  "oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "b559fc387783f0c992cdc2c7a449f89234ccdd4fd86160857cfe19d45df81600",
+    "scad": "e88d4cb4b9ad1b27b69362be72303acc2b5f681640bff85254041c153d429574"
+  },
+  "oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "8de56c46219bb1def2412b6f338364672c83c88f3d19de4572996347ac91491f",
+    "scad": "b4524b54bd2b22d72d4fb2cbcfb62708668e7782036ff4f33698c9642805c725"
+  },
+  "oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "a2e233822fbd9381ef711ce8843ec010a023925dd6052934d579df53f4a39d9e",
+    "scad": "b287ea3ef93891d0f6ed502ab3c8469e8eaf3f36d416075e9eaa99192b529c48"
+  },
+  "oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "a546844ff2402c341602324d12fb5fc5b0d3f462f05a024a0be7b1b5b585caf2",
+    "scad": "26c0ad29834690d2b18e0bca68cc09dc6ffe7a7e8fd51da08ebb04664569da99"
+  },
+  "oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "a9446b7b42d8b8aa82f3c69a5246757a59650a50776b7fcc47ae827199d1f417",
+    "scad": "9b76303708c5573e6dbc5e2ed4f09a39f84fdf3ccc43bbc48f586c59c5080f2a"
+  },
+  "oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "38eb60b54088a0c0f4aad7e2a97503ec9efbfb15d009f068f38893a81ea64ba6",
+    "scad": "f730f395306f3ada83149a2ddc3667944c757aa5eed7e71d507f12956a2ba30b"
+  },
+  "oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "6ecb5131ad68924deedbd0926c4f623c0ad807bf98f52553ff2eabdc0ea34664",
+    "scad": "c6519f99556addbc0538bd50ab04b1f29d48b693c4be5fb5462088013ce4ea1a"
+  },
+  "oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "cbd29917ec4c9d8207a120493436907a563d3128b9b1b9fcddcc9e948733eb21",
+    "scad": "10ec0587c3ac9328dbdf757a2bf2349439bc85d844823c7626d155403781eb3e"
+  },
+  "oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "70b94c6dfedc99532ef7cba79419359d66645845e5b60500caa7a5f9867b4133",
+    "scad": "508a49399b56d4fb9072c06ce385e7db62af2f67413afd6969a4ca977e6c2777"
+  },
+  "oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "e60fef8f0ae253aa484218e8a0bd451651b7a4a317d347d16f8521ce123807d6",
+    "scad": "cd4cd0ee027a970fac4deb5469d95eb5d3fa8fc430087766c7a5cd30d4f5f866"
+  },
+  "oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "15355ed9e7113c27976a84269d5c1d2c3287a5d52f0cd000dc51f880f186408f",
+    "scad": "6d87f9cd6c9d9cc02846c140eccfc8a9d41409602fff3f61278d120b3b351a3d"
+  },
+  "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "0505c4934d1295896cd6dcbf24e00a9600fb04b395e3a9c9b3d7fe5348c9cd7e",
+    "scad": "756540c1ebbf2262d8d3ec93fd3286b1700dc7245393185251b46c8af3279de6"
+  },
+  "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "f03eb3d10154a983b3bd909107afa4ca079a5c520cd5c92db366b3ab48e613c6",
+    "scad": "f417cede05bc4af2d09b207053ac839cfca5ed2997016c59ea3cac86b64f1b38"
+  },
+  "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "a181a58b7ffb1714cc751a0a4ca8792ae1712922b9841a07b5b05a9b04336d7c",
+    "scad": "1bd6cd1960cab21327606e060ef3bafab7e8c93f066acc6fa9bd5ebc2b0cbbcc"
+  },
+  "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "0ffccedc52185b452eb5c9eca06faab96f3860039504413f74ee8ce93110eb4a",
+    "scad": "1a881eab6d4712690d4db7fe7b7608d9ead631ad2a3f3ababa1c3be45adaa286"
+  },
+  "oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "59482eb48bbd7a758deb7039a6a01343083e11f036bf3630a8a947def10f8036",
+    "scad": "43f9899b1562bcd9fb93e7343722ec71a9cc68453aebba01274cb867188bb06b"
+  },
+  "oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "3c1b56e58fe42bcbe4d30c33b3786cc5e2490b2c46c5631f7af9d25592490aab",
+    "scad": "c72c029341e763a4583f94b38efc1e599753636e471debb33d1454e88c595fee"
+  },
+  "oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "bc0444220de232c6f00ff70bc303f29663c38a865dee601b4f1092ed9ca81b6b",
+    "scad": "e56639c199cea724f20347faad110737f99cfd077b3ec2ca5b3d94e433104e74"
+  },
+  "oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "76fdb3db0a128a94d43aa2b844678656a54898ffe9ac67f76508bd0ff8dadb9b",
+    "scad": "18f77c7acbdd4de69da8e54c97b49e696e5897c85bf95a6b4b60f5a53a7e6673"
+  },
+  "oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "b87113afca37941e33e43e3afaefc5c9711f554776e85e03b4e5a6ea49279cac",
+    "scad": "67a21ec56c1a94e2a398a141b1cc76e82008d32588b0bb9efd6d3f6b88d776c3"
+  },
+  "oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "891a66ec64d0940e1c0c6df2c0b2f42f8ad7de728c0554e672482f6a06aa300d",
+    "scad": "6629554dbe76e726b228f64e8a1fb88bfc5a59d36818d7f01f62d50141796786"
+  },
+  "oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "f5ccdf705633ea73419099cb289653dafc831c9ff808a3e7f3425073bdf445b6",
+    "scad": "5911df3671d0ed03c18f4699856266c515b40790430ceb89d0f30bea61cb648e"
+  },
+  "oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "4667c7de1fa01269b95606674b0b33e91837ff96b03560c371cfd869f320ce50",
+    "scad": "7bdb8cbe1a1630959578dafaa9e3b091cb033b9f0d95f69ce849961dc8382b83"
+  },
+  "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "744c0003ff7511a4ad7c904d4ea3579d7acb26f76be937c6d6b69c699c8680ed",
+    "scad": "747c8fa0e29a429e87ec7686b975a4ccafcde5d3e4f44b23888277e19c691417"
+  },
+  "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "82f60b2866f2c6995091866c9b3664a8e84c1c78e93ce2bda1e634e859627198",
+    "scad": "3083f1ddeef29eee6092666018f8bcc3f23c2f5cdded4951724a757858664c1e"
+  },
+  "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "4cbd015637c3c038bfefa5132faf0f4ce177e260314b919d429e0ce97c887cb8",
+    "scad": "d1521d38bac3e4d80eb0942bcb57643dc928f2c42e88436ba4d02784d3ccfef2"
+  },
+  "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "962c4d8c9800ccd67a14352767801edfe87b84d5a8b2080759b7261359c27f16",
+    "scad": "90bceb6e4238bbf9ecc4b5e2682764ccb2c7156686be907833e9bb217308502f"
+  },
+  "oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "8ba7f2b88f95b988fac96189274fff14aeb3c3c8b432786988cecfb95ccd5542",
+    "scad": "1412fce884d25b2b0f93197930245b45a7adfeffcbb84e94602971acd0444548"
+  },
+  "oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "9a4c493b6479c5dba68297379152fc6c05245da90827eb2b125aea396f850f41",
+    "scad": "b77bdd4bf4bac3c4b5666c9273daa28e512bc3295df4ab5e8f552c5f7b88164e"
+  },
+  "oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "8b51584cd5ca5252f159a6f57359c11fd4eb9ccfba9ba1ff83f6f7d8436c4d5c",
+    "scad": "3b3d31e435080bd14a8d4ddae2455e42666d8c4c2f96de010dd06a6e642b7a24"
+  },
+  "oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "ea7b71e44daa25d9415826bf0daf7b8abf87867965ccca4c17f082a6b851d0c6",
+    "scad": "f7f87feee7a1e2bb7d4862c83bd1ce7f54e2d607c08c3aa488a67c62a3699c20"
+  },
+  "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "002fa980dc16519e5d69d3b7c509b9a2b5056f30b979b7c8f2b1197f1f324022",
+    "scad": "19855ddfb810303774f05d52268734115b210c48e392f33cf8291deeacd3a6a0"
+  },
+  "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "8147e1c2c1e65f91ae90194d0055c374160de486d0276b95504229a2be7ca0f0",
+    "scad": "be5bec2badaf750f35068337ba0b05204e344aa2fb6a00178d35aa9b1e357cb5"
+  },
+  "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "d42b0265347eab5f4bea0c4c5f95e00e1e47d9d2377b619ff5a0e82989dad54b",
+    "scad": "d433b2275ac2c808252d039ce119006b88b241106ca46cea0d98d1caacd4752b"
+  },
+  "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "22186d6c6b09c5a198c7a694baaf9f1ac005c4fce1546d3e411b781478cb5731",
+    "scad": "0de7ccf7510016d1cdc1c9334ded56a261fd8ce2099952657ce5e6b3c6fd8c5c"
+  },
+  "oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "a98c2bf3723aedd9ff22b989d42f69974358b8bbfd096d9546ee5623926bdd37",
+    "scad": "415a62487b234401d4423b67ef1fe7e520e40c4133c57ba4b63c7ed08874c511"
+  },
+  "oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "037b8e3122129b71d4bd516436b583e4f78b615dd038ff0498e3acb936aa9ad2",
+    "scad": "c535b0a3d237dad25a2445070d845ef48b0d5f9448b024287f63fdbb8211cf18"
+  },
+  "oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "8073aa057f6a481cc6b448a585931047faee12633a1827cba740829311e925d5",
+    "scad": "432bc6dd54ace218f83574b300bda71af3ff0d1fcc92da710812a55a520ee77d"
+  },
+  "oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "65ed68edab44c6d535333dc4e8249809996c1da354e1bdd7db2eb5ac383e47f7",
+    "scad": "ee1d0456a72b496b3a8c1ac6b5a89f0c50179651ececde8e8c6bda4c2c4bf88c"
+  },
+  "oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "4924dd7c301cf8bc417bda9dd76565de269c54d8c055c79aea8efc5a9566c0a6",
+    "scad": "da0967a8ae45ae03f9a343f2e6aea13357694a02b0f8fd4e3ab1f627c6e0ac61"
+  },
+  "oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "8c142ca9c5631400170d991b5c3dd090e58312f8b13573a4419713dab012bf5f",
+    "scad": "3e73cb219ba73e6ac08c80e981f415446fef2e65da0fcd082838ae52fe064853"
+  },
+  "oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "17322522650ebce99e79dfe43b543a098742ed4026eb8997972bdc8d87dbde7a",
+    "scad": "83e9a49d457e43b98372430470eb05c65a67f632eed6e1802c8afe438b03355e"
+  },
+  "oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "abeda05ee8f6f315dffb9b8b90e1f23d88c9ed7eb35a54304fa3d4b83d6a4177",
+    "scad": "318296bf4cb2f53b689eae6e27aabf8711b36a78101267dfd2b7c0750fd46dd6"
+  },
+  "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "d66e52441ab8b4959b2a3e25b43cb0c8b788cb44fdc85172d00f5eb9b40f7352",
+    "scad": "3be9c2948a48aea22532bdb20f9707b361e69ef432b90fee53ed734a783e1292"
+  },
+  "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "73941b70ef724faea6d647f198aaeb59133604d85a6af61ff3be27495d34bf8b",
+    "scad": "90a5280fbfe724c95ed8d8cfbc1cdfe18a024a732dcea172f9d6f194184c3f35"
+  },
+  "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "f9a35ef47b06918eb45e4570d64ad5189690ac21ca1f0038b80d8dcc76a6bcc6",
+    "scad": "1b2dd3e41bca802d3d3fb3f171559f57e9464fab038678ce0716ec7a19fad015"
+  },
+  "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "d2bcaf5e6adbfe82ff0e88fd32d8b1d5138b0a1fdd3411420021cfea47cd7513",
+    "scad": "5917fd57b3f3236353cffef46706bfac22a66dc7a1c1d6916f51022c93eef8a4"
+  },
+  "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "1c4669e32033361d6f6673d17e4de77970592fc221420527ae7ba1fa2e0ecf35",
+    "scad": "3b5c1e5b2e779de4c028e8d163583a0f69ece230d84c38629f4c8492952758f4"
+  },
+  "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "28fd47b450ac4013d931c8a4f1ea646decb19d7153f15f9cc5aaee65f57cb68f",
+    "scad": "01529eda0b793756ec0704dc739eb1bc0aaf35d27b343b6e363433928682cbeb"
+  },
+  "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "2e1c9c41d6bf69bdadfd0483922fb45b1ca91811222af6ac93ad89b369e8ed6a",
+    "scad": "4f8c5030b232abfd80994afc55ba8130f1c940d8025010a8367443e371b91d6b"
+  },
+  "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "a8af80c51e234d53aeb2f3c7d987d383bc9acb72119fe6ee639e2663506cb4e8",
+    "scad": "e36595b3a11e63abb61921680d7fbd7584e9cae0ca7807b30762d636c249d28d"
+  },
+  "oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "c56df88d972202b6e6ab8a2fd938a7a159d17d779ed2c275d41c7203c44f69dd",
+    "scad": "c2cfb9bb4caf0df712b0d219f2d6bb938a5e52410700c9e32a1fbac82edc6eb4"
+  },
+  "oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "f971d52ad47e81e8d472cbe158bcc480bf72711f94eadf725a6f196f6faa4a40",
+    "scad": "66e335c0faeb9d1722090d7a15983463f90f1e89d424940d6d099575ff989c90"
+  },
+  "oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "20f7756c78e49b08993b3c47486604311d18d8f09900b77e233984f9de0ca718",
+    "scad": "ca806107091c5764b9d430b61f8219a3d2b3d3d6f84a43b2f7b9c75401d032ee"
+  },
+  "oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "3eaf84fbd4f62af3aa8714869519b05f0f1ca09b477fd474c5ab8043fb9cca70",
+    "scad": "9de0b3c96dfd18a164b5caa61713daddb810914923aa68dc9b0958a24a6939d0"
+  },
+  "oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "d863a51fff929da3c7f65c67bb0653aa3936e68a6ea91cc021ce1ccd2a471db3",
+    "scad": "b884660a5d16a81e5eaebe96196b143aa856a786ca503319dc97d7d09f843bf4"
+  },
+  "oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "d6b0df9ae0702e9bde49a92bb5109bf01a374dfe093568126255a4be60798ad9",
+    "scad": "87a41f81c0361a1db09088a48545d121796ee009cee758310742e14ea5718797"
+  },
+  "oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "1269003212f2c5b97fcb7e6882e8acd7b3b1b188be8e211045dbe1c24c57a0f4",
+    "scad": "327bc6474744af8030339e511d43b8198b33e0edf46954e82ce4bbfa9b5d1445"
+  },
+  "oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "9220d353d995822fd965196cb04ad73921a9b0e015b97fd5dfb0351e12eb7d71",
+    "scad": "3c0868b67c5ee1a54fb8d0da6d7f9cd92e1d4d993953260cd7ce5e3b7fe26f6f"
+  },
+  "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "5b27a07ea7543d290ca793bc2c691dec46dd594106b4b611aae6c8d9803d03aa",
+    "scad": "f72431218d63df6a501107ce73472eaa3b5535ec9e4605b47e692c2319fbc8c6"
+  },
+  "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "14a58e51572813de4ccf0b6a322631eaf14b230a1e9fcd807459d2ebe1e6e857",
+    "scad": "df2b590468726210896698cfbaff685f6e6603a29b5446d7a19880acf523b6fd"
+  },
+  "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "5ed7eb61752d9490b5a974c15ef5fa22035b3790dfbf327c46b28d472f789f84",
+    "scad": "eea0ace0a5aa9982fdada59a40c000c0cee36dc8286f0fb6b62b0629e694760c"
+  },
+  "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "420ea9b0f4e7aed4539ccf276583cfc35c7b13cc0e5e3b9c7aaa379300859069",
+    "scad": "0583c659e06f8db2666319160f98a25fc9b7755c40615eb02f41b602aa180f86"
+  },
+  "oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "24b02e7575c8741c55c8e7a6e4fa96f42472510fa484fb722c6fe30ff0bbf792",
+    "scad": "f3887085c95cd54691eec085ad58f2c4e68315564d14b4cf802e294338ce4ddf"
+  },
+  "oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "9960bba6aca2bbced33f7e2bc4e05cdb65ea5e9cc5d2c898d07730cf25a62906",
+    "scad": "1b669d9a8713b931a77d3224f221072c66d88d250677141b696c494ceb36c6d2"
+  },
+  "oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "546eb82af63faa3112b23555f2dadc8afac77e45972fe45a014a1ca35bfbfb66",
+    "scad": "c2b48ef2abdb4bfd24fb23e6fe99d9b16b90edde16cff239e5fd06190175bd82"
+  },
+  "oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "e7ee8cd469d4e2e7a8bcead779f2d646ae55c85cbcc0f4c0536f594c8560125c",
+    "scad": "06f03c7a669496c6b4f032a3db74767ab86d06dd03333063d8cc7b84552b0a08"
+  },
+  "oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "f37f012f8358eda700230711efb408e85aeb51a551398e6bfd3fd7ca5f975bae",
+    "scad": "ba52c0601898cc596004ddc6fffe170e8ed37ee097d88cfe64279b49f141f1b5"
+  },
+  "oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "b561821a91a6089ff3151c46e1aaac8cad0450075ec9c2510e66d92992487c73",
+    "scad": "62f815a2a19e1cd9dc420a7c52856b7f73e6f357e40168e7e67f7754438bfc97"
+  },
+  "oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "c1d500a712ab2e1275e5015eac6c4ac826461ae504400a49d8cf20e64bd07327",
+    "scad": "e1448fb9923dbbddd1eafae48ac4c9b9c6598d5ebd140c115c3e7cc3041bba65"
+  },
+  "oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "a929b20f3ac4af7f8459c670c2303fd6c81ac34c824ed98aaa2a723e61c675ad",
+    "scad": "fea703abe11c3c1e445ff67739373d86e46166c9abcd92908217cccdc7cf64a8"
+  },
+  "oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "79941c1212f8c26e77886aefe0250d9ad552cc674fa9ed3b4142ffac0638e55c",
+    "scad": "888d7a888ab4cf3071f847081bc314088eaabe233311793663a3351102a106af"
+  },
+  "oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "1462ac1c7f06bdd40b8d2047589dfcd6bab2a0a1abc42f7ff0d150fd6f667788",
+    "scad": "afc873a1730577247b01dff1cb4986886acf6518ea641bd184d3b13aa9b6d61c"
+  },
+  "oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "0c03c82fefc8539e202af2c1a60f67b387b2677a148529fbc4f310ebd19c9a08",
+    "scad": "95645ecfe68237cc1b73cc69dd26dec72bcc02c396c06d5c1b82fa443d2f53ef"
+  },
+  "oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "baa54703259ebd6d5283a8f84460e0a3d799fbf74c5101ad825d318b1c476ba1",
+    "scad": "1fb4a434cb3459b9ad37796b47b25a2427a22cc07444af4cbee0463e3a9462c2"
+  },
+  "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "fc91af0aa57176eaffc85a45b0d5b76d925e245c83ad867b6216228fdbf0e604",
+    "scad": "180f4bca9aec7e53bc5ec0d10a8e9bd3267d5d9edc1f41f15da9819e1de6fcf5"
+  },
+  "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "f2d048540fc72a663840100f701dbe6585df5b7e2939742768cbe8f5b815f493",
+    "scad": "5bc1b781b6aca67efefe91cf2494f719cfda56611783414490c92ea8fa46ef4b"
+  },
+  "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "fd7ece3f11ac3ebb64f70f9c48cdbb6991ced8af058592b4b3cd931f24e7b7e5",
+    "scad": "823cc80074d376b27184da01f307b1befe85ddb3dbd06ffe41180cf6c6874e2d"
+  },
+  "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "0d641415e6f9c0328c26454ade2228c8a267bb522916b9a231d6cf54300e935d",
+    "scad": "fa6faa516451feef9c5bcfc05361d41ceaa8a13f464c3afbf3caa94d2062c648"
+  },
+  "oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "7347620c18f80f88a9ba4d8785081218053085985f278e4ae4caebf15bafc677",
+    "scad": "6e7c34ddd3965d0c9f7e9b78238cafaec0f31f9b781d0b828a35982476ccda64"
+  },
+  "oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "019caf80db7cfc8db2402e64065aa57370be888feb857284e09c4141f2aba3df",
+    "scad": "7e370c48c0ec3884d3884cc556dccc206d0ff11b8118e82462093bc5010ce905"
+  },
+  "oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "7223de8e8a0ed4dd2de27cc1dbb4e415688c8fe09245225147d8a8fa26196bcd",
+    "scad": "5f9d31832e5464ab6485144983feb395e8b98fffb133ca768ff55215a859bd04"
+  },
+  "oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "338cac495f20f811ad61b6da659704a5bebc9c25654e629fd85c48aceb690a52",
+    "scad": "c7eba01e9bd9d382e4a125bdcfa78be58ea1f14ce894e8db1a6e5f7e65178398"
+  },
+  "oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "37881e8cb4a370a82c1d628b483f9d747fb703e93530e6be0f4c3c3291cdc830",
+    "scad": "8af33edbfaaadf9fa160c9f8911cc60e88fc28c88967b5919d2d421986de3e7b"
+  },
+  "oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "4970ccc536dd316227fd3b1d37b76353289ccdef3644fc8a33403ecd641d8be2",
+    "scad": "f6fee2c43b730044be70838a273cc4d0a3174365dfd45b64830465f3d8f22139"
+  },
+  "oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "199f40d05458b8b220ddd51a08187512acca599048d8899d169c1284d0fb628c",
+    "scad": "dacba48394daa156366171d434c2d584cd3c74df698e5e53f7d841e3f8b41b33"
+  },
+  "oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "b2ce3348aef65f2d477b5a38046f00e5842989e2f376aa59cb98fe3dc8d0625b",
+    "scad": "3aa68f76f59aa3c3d28a94b1662e8c932ab0d20ef961a9594be14a3d7ba75b1d"
+  },
+  "oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "7f56b673bd3440f67da76b3ece06dd93601955501453ddad4a1751e68578af80",
+    "scad": "cb8f0210f7115a80c7c7e9d3117e8ad4c3100c67220ad0d247bd47700d6b600c"
+  },
+  "oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "5ada8224976e52ecfb8bc3a67684a1a1971e50f24bd6b3d2df8a16d58d956df9",
+    "scad": "476c8a6480d8e3004af3c748236057b32632bf5f1fe905e6f61ef5e3e6adbc62"
+  },
+  "oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "fa9a3d85d14576754021da496c1cd9aaf7139fc32baa441bb4140767e5525290",
+    "scad": "47335b441e61ad724a8f4495fc9f90a79ca4d063802301cea7b439d278ed9d81"
+  },
+  "oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "5676e119168fc71b48711f6d97e0016f7e5a034cc4561fd830b11df750f54dca",
+    "scad": "3c134a033c5dcc95b7e3a4a39c613479a1defdbbce524aad3ae06cc144ece7d9"
+  },
+  "oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "58d1d1a60a49cfc2dea05bbc8f6942c1980f93dca7ea86c06dd5582c38602dc6",
+    "scad": "6438831bb3fe05af0da09fd5e242047def6e31a4b1e35f5e1f45cb6537fe41e0"
+  },
+  "oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "765c5f1714e3b987e3add72531af7fd11fe0c0459f01d4ae2740d0b0bdf03672",
+    "scad": "d6195cc59ae43451cd067243de5a82ebdd6bd6de91f41292d4eb365353fdd3d7"
+  },
+  "oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "18c687ee681bc8259c3fd4af92de8de4d401e0eeadb02f442d1d8bbb9b85212a",
+    "scad": "e0256e60ea2ba17e38398569a5af16e043247e788f4a42ae7d259c1911eb5478"
+  },
+  "oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "c3fd2f557bf73f44967b79ba655feb52071650352686d72940a33deeda7267b3",
+    "scad": "f29ef9b8d59d09a405a9bd970d97845e7e76522cb106db20d7576b022bcd0d4b"
+  },
+  "oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "447c8b840195affd1e27a99caae558598a442f6b3836e58c14df24cff6f965bb",
+    "scad": "9ef112635eb356c3d1a18aae3c31913f54e896469b2713a98d7a1f6d2154a6e9"
+  },
+  "oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "d00b339f6e19ae6e9a5fed38ee03cffefbcbe8f8b7910f17a5acab2836589351",
+    "scad": "54f2ea4a86c6a5ac381cad6dca7183ecdc434a600c40ad391f046d491b3f1296"
+  },
+  "oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "aa4eac829271f9f43994633f86f8b8a387a0ec51087bf238ecaf9c8a050990a3",
+    "scad": "15177f411d56b19cf26cf4eaf069d6643136f530ba3dda6758222cbc363df66f"
+  },
+  "oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "17f51de51bd092bfb10f7007e7bcd63e2d31217c8d3a7fe57b9f4b9c77a58da0",
+    "scad": "042c6f893249d7e33e7fb386e4a852bd9ed0350e97abe808e5aba28d0da88984"
+  },
+  "oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "d5d2cc10f3ee3d93e853a32dc1a198b1996d27b0b0f66345b5d65bff997eb691",
+    "scad": "b146ff0b1e215848521b0843c268b16df64fb7a563d2b1f216a5bae3d57ec3d8"
+  },
+  "oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "9bd614f0bcc03148cbfe56be9ff449b6dc4daedba5b456464673a6c27866316c",
+    "scad": "2c0cd0ee5c54e320ff74bb69b7e1bb8f07ad892c368c9257875042256bf9f7b5"
+  },
+  "oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "59e125270619d59ac2dfd1a6891575ae04081dd411d58cca0baeac8e033899bc",
+    "scad": "4b8594003d3b094d0582e90e7087300e7baf15c86f1cfc9a23d58e9442c355f3"
+  },
+  "oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "2f5fe65773fde874bcf7c4d1e03d0bce86c5e212efc4b6e138e563dc22924db7",
+    "scad": "6e28b69c0d323d3788d76e57738c3b42355f75873e463f0ed2ff8a9080f3f8d2"
+  },
+  "oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "a20d31addcca67d862e56b779b7a82f69465f1337ae8f4d6f679414dc0829921",
+    "scad": "b9b9ea90a385063c4474fe6d4b68b29c7d770c333ee96a8a680ffbce0125a46d"
+  },
+  "oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "6cfb274c09b0a991d2a20f5029666c8ee4a855f2ac3163fbc0b59c13a9eed5e5",
+    "scad": "8e8e007e1e290ab2d135327d396fb0ddb2e0e281a23381b6b5f720de883eb92f"
+  },
+  "oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "f3d9c1fabf030ed0a70ca93ef95d3da6f85520f16807d2dc97a3e1b9e19ceaae",
+    "scad": "b63de8ec3869f65b911288997ce7007569e72bd6b29e5538215b0993d5d5d8c8"
+  },
+  "oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "af34f623493e9630d43ad4044217f040ec55733307b02a2a4cbbc3186e37e6b6",
+    "scad": "dad90cdde42032ab576b62fba35fe6e41b4e49de67dc799cf0741a91c5c31b48"
+  },
+  "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "dfd4ee0ea2258931f5a2dc4171d60397b34d1b9561f1ce6dddfafa2ebcfea700",
+    "scad": "85919a109a160012f25de99692a17b71bcc3ba7a553b86dc5a6f2bea24701ecc"
+  },
+  "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "b3c8de7fbdfd19cb066ca606c4c71f8ff0f41a23736b1d5ff074c2e45d90a346",
+    "scad": "7ae67abf9d8ec9b710e6973c77733bfbe2702c4670be6d98834e70898519cf67"
+  },
+  "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "6b6dea5e94420ca0bcc6496a58a19fd74fa4004ceda6fb5a0fe9fe75e678773d",
+    "scad": "ab9dbb739cf0b22efd047da7a37b5060ac480a6d6440a4fee7d19979baec3a39"
+  },
+  "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "545fade5be76b3b329c7bbc4e67379637cd90fbf9664a577fe3fecef256956b6",
+    "scad": "30d876ecd9cfb5d3f693b4045d856c8576ec2fc24297dcdcf0a3abb90a4e08a6"
+  },
+  "oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "48b80ecdfa4a82f8ac82e340900eed522010e9f750139f95497d9beb49512b7c",
+    "scad": "72c3ca9737c775eddbbb5cdfd32dd493ed6396f480493dc01cfceb282a53f283"
+  },
+  "oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "4936085fbbcbba993bf73d077e863fbf27147197fac709393fb34e674feef366",
+    "scad": "b3c241fadbe347425e3799752fb44a94d534b87e7eb80fabecfca98714574468"
+  },
+  "oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "bf782aa3417444274e04bb314a8f0c2a73a87e4ea29ceec424a0f2e70a9d5453",
+    "scad": "89b707018d4d07382c2c3914d3a59bc327a9046c26e7636c67149b54eb4ca81c"
+  },
+  "oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "3edcaea6608771abc8abf4351707cdfce7c1018549471a780880aa7fed3b1d49",
+    "scad": "9cfdfbe5f81328e14b02632ebc29c2a2d8f276902a02d1d10edfc8c869b9e222"
+  },
+  "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "f5aa178ddc694542690f91285d0c5a7ddade29dd924da51bfdd4ddf36a11eda5",
+    "scad": "1d7784deb9b02eb20c35f5077047cfb22d33f5cf8e877fbeefb755d601a21d16"
+  },
+  "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "4e41a9cfdffd2f21464817f9e8692225f4dc5b31733dd3876de32e2453c42666",
+    "scad": "b5a7fbb75cba527c580f3146970c49d67b9e059662419c659516f61ad1ffa4e2"
+  },
+  "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "d498ff31d0ef5febfdfa97423842d9479568a9b59a0816ec9b6b896c3a26c70d",
+    "scad": "05f5238b1972efc259abac9fa632f171297dd143028f1453d2ffb20ba817de04"
+  },
+  "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "2e35f64fd5ad0ac065c21d887b723f8d89db2d33b992acb750555bd96d6ffd4b",
+    "scad": "69417d61f2057d3b7cb3f02cfd4dbd857c2a928f707a27548cb3ac4d2fcde83b"
+  },
+  "oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "fd1516c21d7157e8ad2577a9445a1a30ae27830103772790bc54b002c49d2791",
+    "scad": "d025c96a52526136fc356b53e43e653d1bb82cc64c52342e8e4b3d030b804f41"
+  },
+  "oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "1cd2ea0b06ec42ac26bd04695e01135887fba90a9018897af704bc7347ab501d",
+    "scad": "c8bb217c270dc5bdff9b048d87b54db266b75d8550bab9203b4a6e9172ed8def"
+  },
+  "oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "2ed2b38276c5843b9e0b71401f2dc266f870b9ac437f9b9a2db1d572a0d6aa5c",
+    "scad": "5d46d9db3df526ea6eabe635192ecb143b646eecd95a4eae5af9d6d1ac8cf31c"
+  },
+  "oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "6d1b9a641b9325dd4c1ce12a8f7fbdf4bfdbd13eb8b045031a4b4ed63d099e6b",
+    "scad": "331a33a2ffeae86fbc2277406458670b15907a8b661c1cde3acbb9730e2f95ed"
+  },
+  "oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "5a4cc4f679dfaaf558ec29d450d86704a8b45459f38082861c8f5f9a5168ad3a",
+    "scad": "23df7bc98ca13d95da23e027f2eb67c4d5aad6203fa8690e8c4bfa946868649a"
+  },
+  "oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "158766e7a0e267ad5aaa177606cdfac69d3fbcb28dcb4a4420182fc48fa64fd2",
+    "scad": "bff57c5d5d902b9eb5afc45db4959f1fb5d7215fcaec38fe563d9efbb523f9f8"
+  },
+  "oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "5c0fd3cb5930fc9e8368451dec34a73fd9e76b0120c69f8e5221de80e3aebcfa",
+    "scad": "8775a18bd6913d5b9f86464585ac5d82980ec732a2304216a3e181e283a425ee"
+  },
+  "oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "918d9fe2ee129e9c9863126350655fcaa98b0c6b7adef81d1f72b28cae163b20",
+    "scad": "92c2b26147c8644c4aaf246763506c1ffe33b1e1a33e4e15e3d625cd1ca01821"
+  },
+  "oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "07070e073e5f7d048f00debd754d8c2a82b97b770e4ae0650c1776eff6e76bb9",
+    "scad": "a9f5d9c788677b0184ad331a95736343578659d40f76d2455662303ace4fb856"
+  },
+  "oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "79d14e13df4fab07c2f95dbc6254749b44daf112e72d461173ea07d14973bdb2",
+    "scad": "ffe6d28abd909cefe0de4d6ec20b9c8d1cabc74ecd0b48103ef5b5e8d105b93e"
+  },
+  "oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "40f16ca312d50ad19b128847b12f8791c2054ab9cd12a90a239ebc561d980d47",
+    "scad": "5df77f869d5d2e02518271b993fd58cc75efc6365f698459f5bf7b4b9d0708e0"
+  },
+  "oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "bd96bb28120069d769a039430236a7cfb56409a4369eeac26b234c167c9b8ad0",
+    "scad": "bd26bd013220a081d15d9c5d7c5f3edd514e3b73ce8dfd7db18c078d89b84e77"
+  },
+  "oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "4c77cd1e927118806a154c9efd34e42a14abb6e7b3f6777bcd44383ad6d7d078",
+    "scad": "86d474d5f5b7ae3f2293caa949ea35c2c8fd31f30f4db6d6c6fb95da8b87474d"
+  },
+  "oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "4046cd180d4dda031fc98efe6da2081331b1d3e744460d63fb46ba402f2d719f",
+    "scad": "17c06bb96db6a67f090f77ac411a85b240a8db89cd68119e6afdd310b2fdd92c"
+  },
+  "oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "00a043f5ac4c115e8bf847e3359a178e24adfc2ffefee385500a6616007acb3d",
+    "scad": "241e0e96385058e0c6f29863d54890ac2500c11f66716bf91ba368863c704e00"
+  },
+  "oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "96e047243ca9223ef039fb63cff8ffdaebbbe6eff315dbc2446a70eb49916ce1",
+    "scad": "7f10f4febc9ea57754a6f67f601e81fedfee7611420f03b889c1331d308639dd"
+  },
+  "oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "cf2f60fbe19b214c622ea17893298fa93186c1de270b2ed4f80a827cee9f3fa1",
+    "scad": "a85e23241518136f7d90cb7a8a98bafc2760e496601e8be15a11350149e0c05f"
+  },
+  "oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "d0f0f5d4c325b6e893a1aff7de531537d31a77386734d609a5f9b5153b928d94",
+    "scad": "dc0ad4f1495c02cb1bf529d71817e5e92c88e3f5690a18bf4d2f6cead33c1457"
+  },
+  "oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "feaa4b5e3cabfe152c6a0b6bdf2709d4734cf0d97ee602a1ad01dc7fc4bce05a",
+    "scad": "c68a239cd04a9b29138e860a9327cbd507640df3d54607fc318c91d233e07cc3"
+  },
+  "oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "7aee97a28fbd59b1e113d83ce055b820548a136dab7cbeeae9c14e439f78ab31",
+    "scad": "84086893d9b02f9168de3f8c114412ef07e7dc37b7267c79f4cd3eff7741492f"
+  },
+  "oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "c49342ca5e7862de7329da4eec7de7f2ad0653f6dd4ccd89b6315a7c5b26548e",
+    "scad": "7a3d1234cae191d4fe6c38b5d6b1b37bdd07c6870b96754213c93eeedfb92e77"
+  },
+  "oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "4447d9f12045900f42f12d5e15ead5ea4e84adb3c8c5d7b5083a06e68c7e8b0b",
+    "scad": "aa7600dd1e9393b2438f2348547b179636e73cdd7b18373107fc86f3b8b2a347"
+  },
+  "oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "a15d1d31adfff46c8005c9276b7b496e8f0f0df19cfabd220a093d5cb05ce29c",
+    "scad": "83761a6cbe7fb11b880800be3c241634145fdfe5b7eb1bfe07e38ab333753b22"
+  },
+  "oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "9a38908668b89f4602c8c16ad31c579c31c9c454b39931aa186931b2488214e7",
+    "scad": "80d9a9c30a22b4dbe23cf7b276d3348dcabefea586f5a2f790374dd57f505fac"
+  },
+  "oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "bcb57e7ad69bf8e7040a4870f50128d9d8ade1c8d53732b06b2ef8f1e1cf43e2",
+    "scad": "ca1e51b0b92c1cc896aa5b82e7af35fb0bad3262795675f718f8cf9fa6f7019d"
+  },
+  "oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "ed1b32f8686b01ad9ea4119c7ebe041e91be2cb52780a74a5305419e95531f65",
+    "scad": "778307eea319557ef7d77fbb83ea3cf644a55c542cc83968a97d9970f27eee0d"
+  },
+  "oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "4aaa9eaf3fcfc75df1a9752bd5cce8a2b653232ce0d0bd7e519f994adb1b9c5f",
+    "scad": "57be45e0d826116c5887b0e94692512928ff00b90f853addbf580fc34eab03db"
+  },
+  "oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "f3fd92a41a6a0e2455664381fa097385f7f3d835df08b87bf38d6a90f75b17e8",
+    "scad": "c5ccd30f13869a07811b84d3fc064da5712b582d1ef225a972afe420ab85dce8"
+  },
+  "oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "231115ff9971d553837d2df7777bb9153689b29df8cefad762688d77830e801b",
+    "scad": "6acdd30344c4c92beb347d746de99993b4753bf64519324caf72439d84734c17"
+  },
+  "oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "e466f27fc5b52b18d46494f23e5001d4f581d23c1fc243796e061b8bd891f351",
+    "scad": "89699bfd32ef7dfb4b83cdb89da630ba764069065ae69077f86644f35d30caa0"
+  },
+  "oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "53988f79520c24df43a54aeb929d6773e74db2c7bd1e91a6e56f838241bdc5a0",
+    "scad": "ecfe2090a0e7c0b3e0fd4e2bce59a7961b565a5ccfd2cb4f93b367f7c3fe0c4c"
+  },
+  "oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "49d7b4b543cabecdd577483aba02a48cc1ed3022adf912e6632e710a6fbca934",
+    "scad": "7889b5eb5b43f85a895007c6c93988ed76476e1e8170c3c7cc1e4fc53829e2be"
+  },
+  "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "539a078a10bb980d0a671db890ffd6548afd5f4644f92fd53491824005b92bec",
+    "scad": "26f895fc1347cd648082cc22f6632972a498859da53fce5361480eb84738a1b4"
+  },
+  "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "2b8272f9c580530ccf97e46e2420d67ecd1e142176e414ba20e91bb9d7e350b0",
+    "scad": "879e2a90a2e78584d97d3dc817ba8529c88f6bed268624f6094a9a4420c0eef8"
+  },
+  "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "8970779ec4925c7eba5415dd35b5cf0a4d4e4b62eb0370c29d97b98ee0199792",
+    "scad": "eb15a08847fed0cb62781c602967e9dabbc24b0a73f5d4a32b5d2c1e7d083c21"
+  },
+  "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "23307e502d757ff594fe4ccea77a691200c729324dfac43472e3847b3bbc8295",
+    "scad": "76f17efc975ff622b0d711bf096a972e66e285f7d19c6a3f50a57a49a7ef483c"
+  },
+  "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m3_screw_wood_extra": {
+    "stl": "f8dd6203ab4b6987e16fa44ad73648e5c47e0368a6974e5b532ba8a29e605a6a",
+    "scad": "c5e018f5f3fd5f43deeabf6feeb81c19bd947f11eb56ed2d14471daa97481a59"
+  },
+  "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m4_screw_wood_extra": {
+    "stl": "ec3566aa77efbf5c9c70f7faf5d78ced3d4fac4bdd70de989213e69cd3ba2dc2",
+    "scad": "93eed780842bec556f20ca40626810e576762c490160b33ea1b8c1b3ed5e18b2"
+  },
+  "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m5_screw_wood_extra": {
+    "stl": "1d5ee9b1abb2ac1a0d24f2ecd167e6a93e1ba662f7a1a01a2b988204cf9279e8",
+    "scad": "0c2d91126b4e779c79aaf1340432e3ec4b3ed762e8195b586181aad691ca5ae4"
+  },
+  "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m6_bolt_extra": {
+    "stl": "9dedb05c53c70adba8a73af26911a878cddcec4d8c801f05d949447fc7804e5c",
+    "scad": "2bd6317bb3ef488f87fb0c45f50ac1cdb8cf712d79146bdac9bb5bf6daf6754b"
+  }
+}

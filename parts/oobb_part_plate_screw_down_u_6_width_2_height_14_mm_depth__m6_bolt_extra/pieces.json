@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m6_bolt_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 6 x 2 - M6 bolt",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5md16c_1",
+      "bip": "https://oom.lt/bip/mosquito_long_north_aisle_1",
+      "md5": "https://oom.lt/md5/90107a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m6_bolt_extra_1"
+    },
+    "stl_sha256": "0d641415e6f9c0328c26454ade2228c8a267bb522916b9a231d6cf54300e935d",
+    "scad_sha256": "fa6faa516451feef9c5bcfc05361d41ceaa8a13f464c3afbf3caa94d2062c648",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "8d48f5b3271fad2fe7804636f4eac7cdd1d353c1ebca19a1bde6dd963715f8de"
+  }
+]

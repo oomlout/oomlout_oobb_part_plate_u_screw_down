@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m6_bolt_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 4 x 3 - M6 bolt",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4idfrb_1",
+      "bip": "https://oom.lt/bip/inform_service_when_state_1",
+      "md5": "https://oom.lt/md5/739887_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m6_bolt_extra_1"
+    },
+    "stl_sha256": "962c4d8c9800ccd67a14352767801edfe87b84d5a8b2080759b7261359c27f16",
+    "scad_sha256": "90bceb6e4238bbf9ecc4b5e2682764ccb2c7156686be907833e9bb217308502f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "da7f174fd770f184f99cdb8d3d3b9bfec5fe22eaf6aa855118962839afac1328"
+  }
+]

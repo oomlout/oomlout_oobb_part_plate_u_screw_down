@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m3_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 8 x 2 - M3 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/qdbqyc_1
+  bip: https://oom.lt/bip/barrel_cook_parent_marble_1
+  md5: https://oom.lt/md5/12c5f6_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m3_screw_wood_extra_1
+stl_sha256: 4c77cd1e927118806a154c9efd34e42a14abb6e7b3f6777bcd44383ad6d7d078
+scad_sha256: 86d474d5f5b7ae3f2293caa949ea35c2c8fd31f30f4db6d6c6fb95da8b87474d
+filament: 1
+quantity: 1
+png_sha256: 991d53bd6e68cda294c52236569cea0cf8472c93a5b9e99425aa67f7a35e9621

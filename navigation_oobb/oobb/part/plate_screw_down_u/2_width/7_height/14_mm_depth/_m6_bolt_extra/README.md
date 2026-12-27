@@ -1,0 +1,3 @@
+# Screw-down U 2 x 7 - M6 bolt
+
+[Guide and print project](../../../../../../../../parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m6_bolt_extra/) | [STL](3dpr.stl)

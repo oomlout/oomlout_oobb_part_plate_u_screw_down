@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m6_bolt_extra
+index: 1
+role: plate
+name: Screw-down U 6 x 3 - M6 bolt
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1k79yb_1
+  bip: https://oom.lt/bip/chimney_birth_picnic_phrase_1
+  md5: https://oom.lt/md5/2802d6_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m6_bolt_extra_1
+stl_sha256: 338cac495f20f811ad61b6da659704a5bebc9c25654e629fd85c48aceb690a52
+scad_sha256: c7eba01e9bd9d382e4a125bdcfa78be58ea1f14ce894e8db1a6e5f7e65178398
+filament: 1
+quantity: 1
+png_sha256: c681abf14be6d7168a9c651d3ea5c4255e355e376e889d21eb4723e59278dc8a

@@ -1,0 +1,11 @@
+width: 4
+height: 5
+depth: 14
+fastener: m3_screw_wood
+printed_pieces:
+- index: 1
+  role: plate
+  quantity: 1
+  plate: 1
+  slot: 1
+  source: 3dpr

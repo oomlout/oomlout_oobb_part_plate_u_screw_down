@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m6_bolt_extra
+index: 1
+role: plate
+name: Screw-down U 6 x 5 - M6 bolt
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7tjn3f_1
+  bip: https://oom.lt/bip/silent_latin_worry_artwork_1
+  md5: https://oom.lt/md5/c86faf_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m6_bolt_extra_1
+stl_sha256: 5676e119168fc71b48711f6d97e0016f7e5a034cc4561fd830b11df750f54dca
+scad_sha256: 3c134a033c5dcc95b7e3a4a39c613479a1defdbbce524aad3ae06cc144ece7d9
+filament: 1
+quantity: 1
+png_sha256: cbb292a90e1c1a2744126d1a26ef59b981ca3880125cc4a8a7f6cfa14a59df6e

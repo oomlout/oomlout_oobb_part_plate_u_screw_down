@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m6_bolt_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 3 x 2 - M6 bolt",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1dpp5x_1",
+      "bip": "https://oom.lt/bip/casino_carpet_hub_shield_1",
+      "md5": "https://oom.lt/md5/236459_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m6_bolt_extra_1"
+    },
+    "stl_sha256": "3c7292b487dc3db1e7a0d5e84c9c91bf63fb4c9063c9599608661444da7381d8",
+    "scad_sha256": "abe82d4ae2727f9109a6ee3e1b2e185fe0cc34e85b34e21cef185a040f5f56ca",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "5519cef769e53fd745f78b852ca196e46ed1e9528fece3834454faf74de00f93"
+  }
+]

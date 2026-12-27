@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m6_bolt_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 4 x 8 - M6 bolt",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6lib1s_1",
+      "bip": "https://oom.lt/bip/poverty_quarter_hundred_idea_1",
+      "md5": "https://oom.lt/md5/a915ed_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m6_bolt_extra_1"
+    },
+    "stl_sha256": "d2bcaf5e6adbfe82ff0e88fd32d8b1d5138b0a1fdd3411420021cfea47cd7513",
+    "scad_sha256": "5917fd57b3f3236353cffef46706bfac22a66dc7a1c1d6916f51022c93eef8a4",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "ca97e54905fb3f23d6adb90943a683cafbff8f7c389239506047b1292166a183"
+  }
+]

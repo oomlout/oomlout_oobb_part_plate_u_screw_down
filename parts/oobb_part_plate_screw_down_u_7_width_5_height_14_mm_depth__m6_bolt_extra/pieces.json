@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m6_bolt_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 7 x 5 - M6 bolt",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3u5g2h_1",
+      "bip": "https://oom.lt/bip/girl_spatial_manual_boost_1",
+      "md5": "https://oom.lt/md5/625a12_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m6_bolt_extra_1"
+    },
+    "stl_sha256": "2e35f64fd5ad0ac065c21d887b723f8d89db2d33b992acb750555bd96d6ffd4b",
+    "scad_sha256": "69417d61f2057d3b7cb3f02cfd4dbd857c2a928f707a27548cb3ac4d2fcde83b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "0540c21510bc10c8572398162ea2706c257aa4fc0a8251ed994a0444ab95d4a9"
+  }
+]

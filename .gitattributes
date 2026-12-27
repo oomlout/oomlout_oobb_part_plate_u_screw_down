@@ -1,0 +1,12 @@
+# Preserve original LF source meshes and exact renderer / project hashes.
+/parts/oobb_part_plate_screw_down_u_*/3dpr.stl binary
+/parts/oobb_part_plate_screw_down_u_*/3dpr.scad text eol=lf
+/parts/oobb_part_plate_screw_down_u_*/part_1/3dpr.stl binary
+/parts/oobb_part_plate_screw_down_u_*/part_1/3dpr.scad text eol=lf
+/navigation_oobb/oobb/**/*.stl binary
+*.3mf binary
+*.png binary
+/render_parts.py text eol=lf
+/presentation/scripts/render_catalogue.py text eol=lf
+/sizes.csv text eol=lf
+/bip_39_wordlist.txt text eol=lf

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m6_bolt_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 2 x 5 - M6 bolt",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/ul1oep_1",
+      "bip": "https://oom.lt/bip/above_stove_drill_debate_1",
+      "md5": "https://oom.lt/md5/009ad5_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m6_bolt_extra_1"
+    },
+    "stl_sha256": "bdad0db8d8fe3d95ca7fd71adca7e7f082c4fa7eaf368c851d9424deefb19b54",
+    "scad_sha256": "fbb71afd0a43d638fca13846c594bb071796e5e7b76756f3734f5e8bc105be79",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "6985575a6124cde200ea7da831577254b2a569dbf1e2c10652e4664a4c007976"
+  }
+]

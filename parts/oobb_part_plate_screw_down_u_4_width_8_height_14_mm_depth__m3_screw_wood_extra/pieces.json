@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m3_screw_wood_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 4 x 8 - M3 wood screw",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5eqcjq_1",
+      "bip": "https://oom.lt/bip/melt_audit_worry_great_1",
+      "md5": "https://oom.lt/md5/8aa1e3_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m3_screw_wood_extra_1"
+    },
+    "stl_sha256": "d66e52441ab8b4959b2a3e25b43cb0c8b788cb44fdc85172d00f5eb9b40f7352",
+    "scad_sha256": "3be9c2948a48aea22532bdb20f9707b361e69ef432b90fee53ed734a783e1292",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "28d4ba4f1af9565d1c78a1dd885326fdc232dda0bee2e3950876a2a127b98a39"
+  }
+]

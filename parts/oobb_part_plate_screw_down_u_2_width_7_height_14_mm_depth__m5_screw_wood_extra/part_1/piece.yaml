@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m5_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 2 x 7 - M5 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5vbkyf_1
+  bip: https://oom.lt/bip/nose_mention_lonely_monster_1
+  md5: https://oom.lt/md5/967162_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m5_screw_wood_extra_1
+stl_sha256: a30503a2b5bfb3d88d4a02af0da144f8be46e04897c787fd29fc6de5e224dd0d
+scad_sha256: 7fe9fd12bedae0b930c441525947dfbfb9bcee3b71b96441959d54bbf9192f71
+filament: 1
+quantity: 1
+png_sha256: e88d26894dd6679558adfe790e399003ac5fd9c8f89cdca761dc68219696c738

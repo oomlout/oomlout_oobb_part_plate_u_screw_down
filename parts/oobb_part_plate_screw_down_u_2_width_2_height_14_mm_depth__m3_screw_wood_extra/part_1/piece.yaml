@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m3_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 2 x 2 - M3 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9o3w4f_1
+  bip: https://oom.lt/bip/water_noble_capable_firm_1
+  md5: https://oom.lt/md5/f7d2b4_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m3_screw_wood_extra_1
+stl_sha256: bd1c5d49a69ad3ebb526da7b9b1cc09a325e83caeff5588037dd1e31d882ef99
+scad_sha256: eefd82db9e88a5daf7aef4f97a06c5125d70a4ecb3fa8031f69379cd903078ec
+filament: 1
+quantity: 1
+png_sha256: 00e485a252985195f3f0a389320dd57bd0eb6b25a908bc5e8fde6776d563beb9

@@ -1,0 +1,3533 @@
+{
+  "schema": 1,
+  "renders": [
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "bd1c5d49a69ad3ebb526da7b9b1cc09a325e83caeff5588037dd1e31d882ef99",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        58.98,
+        14.0
+      ],
+      "key": "1f35b907ebd2ed768bf69797",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 2 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "99532aab716c331999540a78b1d099499fd6d910b3be3b3e09df108a16784bdf"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "235b6e267d0a967a33003ca7f836b290a7b5f4f6309184d6f52e4f0a2ef00ef3",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        58.98,
+        14.0
+      ],
+      "key": "2d1951f4011a21af298cfc24",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 2 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "51cb243f3ee6f5486a10ad44f9617e4edd5d3c3fa102de32616ee5bd1ef67494"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "1f638744cc940013d650d528968f1dc9a08b8337fe488f64049ae99e2c80070b",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        58.98,
+        14.0
+      ],
+      "key": "abd61e1d27d9478c2915beda",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 2 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "0399b45d9ab4adef0db1d7bce53ce2673a3d328a8fc5cb2f1f98eb332b82a362"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "eb156f02dc1ee758ba21369dab23a97c438a6f88280842f16786aabccb7083dd",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_2_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        58.98,
+        14.0
+      ],
+      "key": "e2ec7805f72e71471a39315e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 2 - M6 bolt \u2014 Print layout",
+      "image_sha256": "65cfa3f1d6295ea21902ab8f0cc94fafd9b2ca6455736e03929d80e5548f1eed"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "97dc51fcd2a6772621899cda4ae2a9f471ee9c285e64dcf85e526dc1deccbb6f",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        73.98,
+        14.0
+      ],
+      "key": "e5855390e690fe1ded7e276b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 3 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "df0386e15bd3480cd36a262890bbfd31c236fb5fa89a0278b0cde8d3957223cc"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "550b9f2d3a93695896ebfe49c50f95c6fca633b5dc7400dda845e3bebe6ad71c",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        73.98,
+        14.0
+      ],
+      "key": "325be694ff1544da5090ab87",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 3 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "4573ef5ce76d5d90c76b4ba6114066c40718fc345cdbad55e375f421ac8fd71f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "fbb8a655077ec29cf274a7b0ce02d94576338fc97e7e9b015012dcd7be0cbb0a",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        73.98,
+        14.0
+      ],
+      "key": "308a63d3fc09495752a1b508",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 3 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "04b7168ebe292879b78d0047c3b34199d29f95a7f9c212710a84e5b6794ad858"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "51897efd5928f72e808b7224aa0db075c2072267cac0a0aa5b9ec38961f62ce4",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_3_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        73.98,
+        14.0
+      ],
+      "key": "86cdd01e9eed0240b45b33ec",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 3 - M6 bolt \u2014 Print layout",
+      "image_sha256": "46f3f74fa55cec2c12676ec9d803ba5e2744e45782f520f4eca9b076739f9ea8"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "87dea322af47dc19feb86416ae09b51aa3b1356a57fd98f65b14ab25a7a93021",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        88.98,
+        14.0
+      ],
+      "key": "fa96fec4750144d85c7f0d1e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 4 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "214e53684e279d81c8c00683f798207055b44c25525fc537e1c5c8b2534e8e97"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "2e38a35c85b61e14c6f623a6c7b56efc241851a0e6cb7d850a7bcca2882246a0",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        88.98,
+        14.0
+      ],
+      "key": "b76cf0d8bd4653b59a1c44f3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 4 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "7936ec0c2399e0061b223dc6ee002694f731afdda3eeda744394b32e96e30efa"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "e3ee4a522fe8c16395af881a0453327a74f4977ed96cda7660dfb942ae7c1766",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        88.98,
+        14.0
+      ],
+      "key": "f3c2221e6f377a29a8677584",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 4 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "40f25f1f72e224cdf81093287d19fdb4d27b19f4c847e59eaaa4e22fc35ba600"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "291999eb120a1d541f77d2268a78c3463ff74107d089599fb8d70dbfd69717f9",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_4_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        88.98,
+        14.0
+      ],
+      "key": "8cc274a9281a0de2d2543f4a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 4 - M6 bolt \u2014 Print layout",
+      "image_sha256": "51cb7183d84beb5f06a37403a205eb29b43f742226176c2af09c3c3ffa198a9b"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "5bafd15c8b091eba78a636c1c849213e3e025ccb90542f1f023c759168f660d1",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        103.98,
+        14.0
+      ],
+      "key": "9c1f9e1d4bd0c892c51e6309",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 5 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "79b02129ec14eac294e18c7a405cb87a5e648d2d5d3b4eb040f8c2c7b759dfd5"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "e16cca11c79bb68db883c8a02830bc2f1fc5a3ff6678bef743c55af780c688c5",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        103.98,
+        14.0
+      ],
+      "key": "bace67feb65a6dcba2619d70",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 5 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "968dcb7861ea5b60cf221c7155f8970d7f7915de4534a7183f612910b5287c89"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "289edfc6f9361976a8b349ee623b2287552aded269befbf3d70ab1206f8a6585",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        103.98,
+        14.0
+      ],
+      "key": "d038df1e5029f521733c3d39",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 5 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "e9cdb01510f985d45549897de5a490de94b9b32d297cccd9c51b714bdd31154f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "bdad0db8d8fe3d95ca7fd71adca7e7f082c4fa7eaf368c851d9424deefb19b54",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_5_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        103.98,
+        14.0
+      ],
+      "key": "568c8017a74bd4318cbbf7a3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 5 - M6 bolt \u2014 Print layout",
+      "image_sha256": "885d50072ec202d018fa7729698cec3b012d91e2e936dc6e01c61966cc6f0952"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "b4c7741baf21971f36e8b9396348cc549a9b1a3414d10a5e97292bbd781c08fd",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        118.98,
+        14.0
+      ],
+      "key": "738a06264de269e3e7461993",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 6 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "d3db567ebcace3d7c93e1a7652a329c431af32bc748aed7e55dc0d88801782cc"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "21cd89e3ac1094476fc31752bcfe11ae22e050f1155a63a03bc1f9126a8c0254",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        118.98,
+        14.0
+      ],
+      "key": "df4dfd726fbb8a0e130547b3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 6 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "2ac0f896477029143fa6e534dcc324a29696f82122529c2ccca1cfff0d4ec252"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "566f2382eaba1e4087c82fb482bedddad687575d95985165956ac864c7de69b0",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        118.98,
+        14.0
+      ],
+      "key": "599df31e5b6530e84660fcde",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 6 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "4197b48259ad38b18661d3647d89d6dfd14548f7ee34bd43f26fbc382422f352"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "4d9f71b2ff42cdf4a320a8449eadf5c5a9c663c17f11b4e20280deed59d2a993",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_6_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        118.98,
+        14.0
+      ],
+      "key": "f803b8252ea8280f081ff260",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 6 - M6 bolt \u2014 Print layout",
+      "image_sha256": "3944d875649536e3775f8a20f83bcf7010f591cd4e526873e8fd06af79cf2d48"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "03fc8952112ec2df4cbb4344cfc40113d26ee49c01f96224d0aeeb4d0e0d1f13",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        133.98,
+        14.0
+      ],
+      "key": "96f5eb1fcd5ca21b5eb91eca",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 7 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "5fa60a03fe7319c2e580b49dfe99983b192e0b938e847673ed4fcbf50dc3e0c7"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4e9a9a522fba57fb3a001ecf96c1f3e9957c4eb34d526660b8a381cc1525d0f1",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        133.98,
+        14.0
+      ],
+      "key": "4a2e9be4105ed32fbe8d0950",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 7 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "358b38fc66458010b6c7809503853042b2e3d8e203b27a6914f60c0c049a246e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "a30503a2b5bfb3d88d4a02af0da144f8be46e04897c787fd29fc6de5e224dd0d",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        133.98,
+        14.0
+      ],
+      "key": "e5c2437f2dfbc970c3df8c0b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 7 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "6c7f53ef7c60ba33ee1c1062b486df6b1245fc2801d355bfdd0879f065c0dde6"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "dba3e762f58263985151e5390f3db8ddc03a38cbcf5966df97773c70fdc5325e",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_7_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        133.98,
+        14.0
+      ],
+      "key": "f697942265d220a2046dae5d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 7 - M6 bolt \u2014 Print layout",
+      "image_sha256": "41be810c93040745256ca641deb952c1433815318f0ef285f9dfdb937949e36f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "9848f5d618ffddef4882009b9f003c07046d5f399d4ee5aeb7f2b94213c55ca7",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        148.98,
+        14.0
+      ],
+      "key": "59649753a4ec952027642370",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 8 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "937e8ac74df7e1b4174407e99d1613930ee49a4a1e39ba14fc3f1990c0e22e81"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "a43af6be9b6e62f77326369e8f5cbd58fab8d677b3168dd04c5214b55b5c65ab",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        148.98,
+        14.0
+      ],
+      "key": "945703361f1f77f88c7c6e98",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 8 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "7e9ec8881c5e1c1a4a99cf43c40981273d7a2bc03350d4581ac679ecefedccb1"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f5afb8a1cac1086633b44d037e97f44456d64cd7002f84ae0ec6c702cc8e57d1",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        148.98,
+        14.0
+      ],
+      "key": "d45c4378c2cc7378521d3a93",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 8 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "9fd55d06d70b95ee1099ed11ac3f7292b06cd36cfc89b8c1f1b0bdad398ef917"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "6076b5a9d3f710785b06b473e936be2a279b3c8c5cd22e1ce504915eee4c88d0",
+      "image": "parts/oobb_part_plate_screw_down_u_2_width_8_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        29.0,
+        148.98,
+        14.0
+      ],
+      "key": "fe8d28f9c0438add7f070fb7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 2 x 8 - M6 bolt \u2014 Print layout",
+      "image_sha256": "6540af13f8605481c649993030815c9e66b48abaf385c0653a3c1cfe1e539e7e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "be6f4aada977d7b4826a13fd5a8c77fa8a7b5912bc72107f30e0ff1328c12c11",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        58.98,
+        14.0
+      ],
+      "key": "c88773cee4a5415177a54de7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 2 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "b40508ee39bc579c439b3314cd63fed1d6eb0fffab4ee28a375d84946b5debb8"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "68f78d31499d1f473d00aac336afa45f69328b25c615f385a138bab029aae60d",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        58.98,
+        14.0
+      ],
+      "key": "91c7b7510ca6b673ccbc77c2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 2 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "cb4eb30d329605ca84de46351e9f013b4e4a62be4d6d645b7bf71e5045f13157"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "bd0d1c7f70b7479893c31d1eb68e97b906c99c38f63c976088c208c1dafd613b",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        58.98,
+        14.0
+      ],
+      "key": "9f3a00550b90fc43fb3ce0b6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 2 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "da29a1dea07c6b27a3f984c03674affdea2b3fd6937c183788e6ade3158f4c87"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "3c7292b487dc3db1e7a0d5e84c9c91bf63fb4c9063c9599608661444da7381d8",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_2_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        58.98,
+        14.0
+      ],
+      "key": "50068d52e456be4668369420",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 2 - M6 bolt \u2014 Print layout",
+      "image_sha256": "f1a6ef39527530f556c61da56e1482b916342ba43b6808102027ccb668b73351"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "914730c32a679b775e3f6a80b2812980167389a44db9a9cd2678de82110f6f2b",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        73.98,
+        14.0
+      ],
+      "key": "1a15a385d69f5271e93e1813",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 3 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "9833b7a4d13e6df82983804f5c3911b9af46ba620e605c511b7f8ee58290d910"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "19a661c122c0b9e608ba73fb3423fc5c595a17168682e7b312cb4c710e51f23f",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        73.98,
+        14.0
+      ],
+      "key": "b62b288c6e46a3506cbe0522",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 3 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "7aae89fbbc5094bf5379868899f2bccea717a44e20ffca8e6b89c5c2ffd56880"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "7918bee546529fe1e1ac7f9a236a8b1f076e80fc51bca02d01d82d7232e67509",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        73.98,
+        14.0
+      ],
+      "key": "3799a38150c3d5b5c0bcc9b9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 3 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "2b713296aaf56a619fee1b23dc4e1bd0290da9cc30d55bd7e68c59019016975a"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "4cfa1a91db7e1f3b22ecca829769e232b066aa51c15e094b95287246a438d183",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_3_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        73.98,
+        14.0
+      ],
+      "key": "a4cd28b54cb0dbda5e5e309e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 3 - M6 bolt \u2014 Print layout",
+      "image_sha256": "6c7d62654d0a6efb030bec511ed575e4813a3b86b04e5a4fabe11f8821ace2af"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "953fd2bb2cdc2729612e3c376003b504da604fcea3f190c9aa39455c5c0b85f2",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        88.98,
+        14.0
+      ],
+      "key": "3281d44af8ae5cbe4d418652",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 4 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "3231c087114c2277f50e64b65a0b732a37b126b06b3f9232e4f7e4f6064e9ceb"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "b559fc387783f0c992cdc2c7a449f89234ccdd4fd86160857cfe19d45df81600",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        88.98,
+        14.0
+      ],
+      "key": "b7f5fc895ab49aac8450cbfc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 4 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "ce3b209ffe92db680218e2afc0e4148691a677eca14c02e0a2b33af3740d4403"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "8de56c46219bb1def2412b6f338364672c83c88f3d19de4572996347ac91491f",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        88.98,
+        14.0
+      ],
+      "key": "664c5a730c3e7896b1080536",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 4 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "932ececaf8bd5121a6ae4ecc5e5613ded8b7c956c90fe037a3938fcfbfc75404"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "a2e233822fbd9381ef711ce8843ec010a023925dd6052934d579df53f4a39d9e",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_4_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        88.98,
+        14.0
+      ],
+      "key": "1779ee4b230b0cd989d7e20b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 4 - M6 bolt \u2014 Print layout",
+      "image_sha256": "3373764b262c1a38abedf99fc9904fa6b9873d5b53f827ec679dec0c59f9e02d"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "a546844ff2402c341602324d12fb5fc5b0d3f462f05a024a0be7b1b5b585caf2",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        103.98,
+        14.0
+      ],
+      "key": "150142aece75cbbf7c03e6f0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 5 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "6373be80f430309a11c9c050622ea918d95ed69aebbe57491b3e7526c7dac9a7"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "a9446b7b42d8b8aa82f3c69a5246757a59650a50776b7fcc47ae827199d1f417",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        103.98,
+        14.0
+      ],
+      "key": "a10513a86b427dbbf7cb2cb9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 5 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "360faa9f66f704ed24b4205daa290c92eda83b4aeb41f1cee9ebc049e9e60e4a"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "38eb60b54088a0c0f4aad7e2a97503ec9efbfb15d009f068f38893a81ea64ba6",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        103.98,
+        14.0
+      ],
+      "key": "204f9785ccd52c6bdae68243",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 5 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "926fa270d726f8442c0d76c960df393885447e80707c399cffaf7bb4630e5f1e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "6ecb5131ad68924deedbd0926c4f623c0ad807bf98f52553ff2eabdc0ea34664",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_5_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        103.98,
+        14.0
+      ],
+      "key": "646063d415c04134ca06905e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 5 - M6 bolt \u2014 Print layout",
+      "image_sha256": "927558d27ac241fd1daaba875d4e3a0719725cc81101d3147d3d72b0cb5be10c"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "cbd29917ec4c9d8207a120493436907a563d3128b9b1b9fcddcc9e948733eb21",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        118.98,
+        14.0
+      ],
+      "key": "e472011f0603ab6bb0ba88e1",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 6 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "33c393696ff693a0bfe2f64215c56ae4e0bf9f9912711d6f67f3ebd87f8d5fa1"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "70b94c6dfedc99532ef7cba79419359d66645845e5b60500caa7a5f9867b4133",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        118.98,
+        14.0
+      ],
+      "key": "330405ee9be8b5a3ac76ada6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 6 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "b7a1da61314c2f9baacfbbd6528f2de54b4748141c576b1d5418f73ed0dc3f0c"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "e60fef8f0ae253aa484218e8a0bd451651b7a4a317d347d16f8521ce123807d6",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        118.98,
+        14.0
+      ],
+      "key": "77b9e522f1d426d00c4b4d8a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 6 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "15013db9db706a2b8072804694b4078ef90ff5f468aec8796272360dc529ee45"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "15355ed9e7113c27976a84269d5c1d2c3287a5d52f0cd000dc51f880f186408f",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        118.98,
+        14.0
+      ],
+      "key": "72b4ea2168a80317c4e61796",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 6 - M6 bolt \u2014 Print layout",
+      "image_sha256": "4a9bc392a57ed19e5aad9e018fcc8cc705a315a71383f41e8a67631edba349dc"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "0505c4934d1295896cd6dcbf24e00a9600fb04b395e3a9c9b3d7fe5348c9cd7e",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        133.98,
+        14.0
+      ],
+      "key": "2de868da9330012c61c86de8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 7 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "66be08b39ae08064719abf01f665c13f0b15bc3fa53538ff82c5e1ef0328d606"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f03eb3d10154a983b3bd909107afa4ca079a5c520cd5c92db366b3ab48e613c6",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        133.98,
+        14.0
+      ],
+      "key": "12c653a57b0c1570b4511e8a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 7 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "49523c17254925a8d59e8766e88bbf870eb9a82efbc2cb395485e21f86d80cde"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "a181a58b7ffb1714cc751a0a4ca8792ae1712922b9841a07b5b05a9b04336d7c",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        133.98,
+        14.0
+      ],
+      "key": "35f72b3f45977ff983411fd0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 7 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "e572f6fac22e21d3221b1eb0f712724222d05606694ecf58fa1affbbc6e68326"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "0ffccedc52185b452eb5c9eca06faab96f3860039504413f74ee8ce93110eb4a",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        133.98,
+        14.0
+      ],
+      "key": "86e70423349e56a0134a26af",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 7 - M6 bolt \u2014 Print layout",
+      "image_sha256": "8379e6f269bfe40b68015885e880e95982e9a333586d055d7b9a25ce1522721f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "59482eb48bbd7a758deb7039a6a01343083e11f036bf3630a8a947def10f8036",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        148.98,
+        14.0
+      ],
+      "key": "0b0dc1e03cea9ee993b15dbe",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 8 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "85adcf78a7928ebfe538cd5c2dacdf70866653d6c619440517df7a58254c9566"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "3c1b56e58fe42bcbe4d30c33b3786cc5e2490b2c46c5631f7af9d25592490aab",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        148.98,
+        14.0
+      ],
+      "key": "a1a9474176a93b7834b19a9d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 8 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "8c915aa3e89c0bcf97a585a734f63eda68a833bcd6e681b9b501d88fb5e7087f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "bc0444220de232c6f00ff70bc303f29663c38a865dee601b4f1092ed9ca81b6b",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        148.98,
+        14.0
+      ],
+      "key": "e3b78d75b85b5bdaa043fada",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 8 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "e849523659c277624c22d3d4837a58a12f338d13d9868065509c97b703aa41c6"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "76fdb3db0a128a94d43aa2b844678656a54898ffe9ac67f76508bd0ff8dadb9b",
+      "image": "parts/oobb_part_plate_screw_down_u_3_width_8_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        148.98,
+        14.0
+      ],
+      "key": "8cb0eb4783aed97424489258",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 3 x 8 - M6 bolt \u2014 Print layout",
+      "image_sha256": "605ddaa1d307b3f382e51ae2f4e85502e9a06c6c5e1c4e5d71ec4459a05811ff"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "b87113afca37941e33e43e3afaefc5c9711f554776e85e03b4e5a6ea49279cac",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        58.98,
+        14.0
+      ],
+      "key": "e6acb542cdd0daf08a34aded",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 2 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "336d56f4da5f9f28d7dc79ddbfc916dddd0085625a15747607266e0cc74e5127"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "891a66ec64d0940e1c0c6df2c0b2f42f8ad7de728c0554e672482f6a06aa300d",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        58.98,
+        14.0
+      ],
+      "key": "2371cd8912b1df18eeb01aaa",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 2 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "a99d2afc339bce521f039b3dd8ff574aaf5f1ece490b493b171ca016405e5e14"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f5ccdf705633ea73419099cb289653dafc831c9ff808a3e7f3425073bdf445b6",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        58.98,
+        14.0
+      ],
+      "key": "252c12c171d24768859d4096",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 2 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "a9d10c1f1533c4ac8801b03a5f4fa2987c78d419cccd6a592699a07687a981bf"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "4667c7de1fa01269b95606674b0b33e91837ff96b03560c371cfd869f320ce50",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_2_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        58.98,
+        14.0
+      ],
+      "key": "8283d08bc76e2e60d9fce928",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 2 - M6 bolt \u2014 Print layout",
+      "image_sha256": "dc3ab3032d27d1ac8ac409a7f9d9f1b709cd6280135822fb04254835b3462731"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "744c0003ff7511a4ad7c904d4ea3579d7acb26f76be937c6d6b69c699c8680ed",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        73.98,
+        14.0
+      ],
+      "key": "462412359dd4eb611865d5fc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 3 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "c739964d8023bb499e92bb2f690f851eea8178b072ebe339d83100a28df8ee56"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "82f60b2866f2c6995091866c9b3664a8e84c1c78e93ce2bda1e634e859627198",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        73.98,
+        14.0
+      ],
+      "key": "4f19f1a960a88d36e7c8b5a8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 3 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "b8a942b0b046a89104a0f683414694492a31e98dafc91b53c0c9be0f668d270a"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4cbd015637c3c038bfefa5132faf0f4ce177e260314b919d429e0ce97c887cb8",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        73.98,
+        14.0
+      ],
+      "key": "6d4b688e4b9f4ae79c1c5248",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 3 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "ca75e4d6a0f36c9ccbbc28c5d277d1622814824a16085142ffb383c93e28d50d"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "962c4d8c9800ccd67a14352767801edfe87b84d5a8b2080759b7261359c27f16",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_3_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        73.98,
+        14.0
+      ],
+      "key": "b8096f4e35c02ad59786257d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 3 - M6 bolt \u2014 Print layout",
+      "image_sha256": "ce084fb997dde526a4358a4f65a386a7a3dca85a043ee83f51ad3facd5b66821"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "8ba7f2b88f95b988fac96189274fff14aeb3c3c8b432786988cecfb95ccd5542",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        88.98,
+        14.0
+      ],
+      "key": "c6f407f5f5a022d79bf015cc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 4 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "7cea113e363cb3da0094b20ae80ed6e7f846cc89f58ed96be7b1057d1ff30ec7"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "9a4c493b6479c5dba68297379152fc6c05245da90827eb2b125aea396f850f41",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        88.98,
+        14.0
+      ],
+      "key": "af5b55749bc2c099ad7bd3ef",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 4 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "8af95d886487a34174f31d01260cca424686177d3945354d3467ad435c2b79d1"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "8b51584cd5ca5252f159a6f57359c11fd4eb9ccfba9ba1ff83f6f7d8436c4d5c",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        88.98,
+        14.0
+      ],
+      "key": "94ff2cf84a24a56753029656",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 4 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "366fd3fe4ab2069ec4ebad9b8c721e1e5db234ae1d5215be332507f0c8536d5e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "ea7b71e44daa25d9415826bf0daf7b8abf87867965ccca4c17f082a6b851d0c6",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_4_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        88.98,
+        14.0
+      ],
+      "key": "d6932ea4a31578c701b71916",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 4 - M6 bolt \u2014 Print layout",
+      "image_sha256": "c6f4db196714a8fab519051f36e75764d97f47604b689cde57a0f854b21b2e9f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "002fa980dc16519e5d69d3b7c509b9a2b5056f30b979b7c8f2b1197f1f324022",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        103.98,
+        14.0
+      ],
+      "key": "7e6c569bf7f2ddefc0a6862a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 5 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "915f1fa9916d697bbeb849b3f3619ab9fc299aa8301a949985450630d8be343e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "8147e1c2c1e65f91ae90194d0055c374160de486d0276b95504229a2be7ca0f0",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        103.98,
+        14.0
+      ],
+      "key": "6e9f8bb7e2040a3d06053b80",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 5 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "46ecec95e55f480cd4679ce1b9f2dbc3af5eab061acc30ed789c0d099a41bd95"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "d42b0265347eab5f4bea0c4c5f95e00e1e47d9d2377b619ff5a0e82989dad54b",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        103.98,
+        14.0
+      ],
+      "key": "d10b921255ca280c2d4bb283",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 5 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "fc046240400907c5eec0927651cb272d3a4f0a03abf1b6415efce9a228c48e5b"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "22186d6c6b09c5a198c7a694baaf9f1ac005c4fce1546d3e411b781478cb5731",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        103.98,
+        14.0
+      ],
+      "key": "f30322c949623d37ee9b03ab",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 5 - M6 bolt \u2014 Print layout",
+      "image_sha256": "ed47eb91a1b5c4986311ccc6cf302d42927da04ee2d4d840ce354e25c7d9c570"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "a98c2bf3723aedd9ff22b989d42f69974358b8bbfd096d9546ee5623926bdd37",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        118.98,
+        14.0
+      ],
+      "key": "c89fdb02f4510b11c68f1e49",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 6 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "f71e23d40b8c524ee7f8e9723ac98a4f19a8f6394d161eff8a57b71a62daaa29"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "037b8e3122129b71d4bd516436b583e4f78b615dd038ff0498e3acb936aa9ad2",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        118.98,
+        14.0
+      ],
+      "key": "9c246e4b5382439ee9cbde2f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 6 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "fb03e2f569b55037c537277d09a4f1c22746cb69e2eea426a5c56fba210566cb"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "8073aa057f6a481cc6b448a585931047faee12633a1827cba740829311e925d5",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        118.98,
+        14.0
+      ],
+      "key": "54f6764c3c58c4233a1fdf14",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 6 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "106057e6d51b37195f3992a52d10b02a5a9fdc836017282ba6247cdfc41dfc8c"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "65ed68edab44c6d535333dc4e8249809996c1da354e1bdd7db2eb5ac383e47f7",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_6_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        118.98,
+        14.0
+      ],
+      "key": "5eb3662e0804ced27ee8a093",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 6 - M6 bolt \u2014 Print layout",
+      "image_sha256": "d13318a904630e0c882a31008de33ad0760b05b6d2584781454fc15de68f0915"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4924dd7c301cf8bc417bda9dd76565de269c54d8c055c79aea8efc5a9566c0a6",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        133.98,
+        14.0
+      ],
+      "key": "55c85ea6023fdeb42eab6a9e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 7 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "ec7aad8c69e8ecc3c4262c1d991cd8839bae06bac2cd79c860ee18f86d1dbd31"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "8c142ca9c5631400170d991b5c3dd090e58312f8b13573a4419713dab012bf5f",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        133.98,
+        14.0
+      ],
+      "key": "a6f096da40e7d5ac3a51eccd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 7 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "acf9670faa83be6b1e398501389cf6873636a7b605c21f4c734a97fd286a1aa2"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "17322522650ebce99e79dfe43b543a098742ed4026eb8997972bdc8d87dbde7a",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        133.98,
+        14.0
+      ],
+      "key": "d6515233c6ccf97b12d22d93",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 7 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "90931dd50215fdab7e5000972aeaa7e6c8e7a73d3759da3fe7f55f089a67f5bd"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "abeda05ee8f6f315dffb9b8b90e1f23d88c9ed7eb35a54304fa3d4b83d6a4177",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_7_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        133.98,
+        14.0
+      ],
+      "key": "8a7fab5580bd30889d7180c7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 7 - M6 bolt \u2014 Print layout",
+      "image_sha256": "404959390e31a6501645a69909b9c490f6f78604acf0da2b85225412ca2dd7df"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "d66e52441ab8b4959b2a3e25b43cb0c8b788cb44fdc85172d00f5eb9b40f7352",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        148.98,
+        14.0
+      ],
+      "key": "14dfe95a5cc0e440ce015a5b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 8 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "81ca69d5d357ac75a5e1c9d695457ec8a449f0c350ba1e9f762f9dfba2922ca3"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "73941b70ef724faea6d647f198aaeb59133604d85a6af61ff3be27495d34bf8b",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        148.98,
+        14.0
+      ],
+      "key": "a0c3678c91e48052d3ddaa4e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 8 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "21c5fe6836afcc09b66a141ff32a161fe68f61e51129c149220a5c4b549a384c"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f9a35ef47b06918eb45e4570d64ad5189690ac21ca1f0038b80d8dcc76a6bcc6",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        148.98,
+        14.0
+      ],
+      "key": "30c9922adbd2100470bfd9f1",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 8 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "2bc1c2a1544b80030836bb4ae81b047137d5fe11063e340f1943c4958664771a"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "d2bcaf5e6adbfe82ff0e88fd32d8b1d5138b0a1fdd3411420021cfea47cd7513",
+      "image": "parts/oobb_part_plate_screw_down_u_4_width_8_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        148.98,
+        14.0
+      ],
+      "key": "dd94e6ddead86dd7dd59ee9e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 4 x 8 - M6 bolt \u2014 Print layout",
+      "image_sha256": "3b69a2d95beb294b993756fedb858c1496a8a1a9cd5338724cb5e28afc2d0f20"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "1c4669e32033361d6f6673d17e4de77970592fc221420527ae7ba1fa2e0ecf35",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        58.98,
+        14.0
+      ],
+      "key": "c32fb94d8a14b2b46d2777a4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 2 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "5aa76a7ef589007c66a49b9b978c91b51b64f0867ce6891dc66ce784ed5979f0"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "28fd47b450ac4013d931c8a4f1ea646decb19d7153f15f9cc5aaee65f57cb68f",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        58.98,
+        14.0
+      ],
+      "key": "ef03710d901517d37f37cbf1",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 2 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "c5feed27ba59e1bf9ce87a9f5ff17eb194b4765a1c2a972a02cdd0e2666a539f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "2e1c9c41d6bf69bdadfd0483922fb45b1ca91811222af6ac93ad89b369e8ed6a",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        58.98,
+        14.0
+      ],
+      "key": "85a4fe6488c5c101c466d498",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 2 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "8be4fcc8924e1aaece765f57465d4d222396530e52f6f892763ffee18312d77b"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "a8af80c51e234d53aeb2f3c7d987d383bc9acb72119fe6ee639e2663506cb4e8",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_2_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        58.98,
+        14.0
+      ],
+      "key": "eca939fd4fcff82ce34594cd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 2 - M6 bolt \u2014 Print layout",
+      "image_sha256": "b0eadde4a033b23a69130ba9c66c5e1798e778ed1e699e6c00d6707b7872e933"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "c56df88d972202b6e6ab8a2fd938a7a159d17d779ed2c275d41c7203c44f69dd",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        73.98,
+        14.0
+      ],
+      "key": "0b6159a069728d66de1a280d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 3 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "4f42e64919b6d313628acf59235e47762a64117edfe51a5268482438c3e08c72"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f971d52ad47e81e8d472cbe158bcc480bf72711f94eadf725a6f196f6faa4a40",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        73.98,
+        14.0
+      ],
+      "key": "7e9dbf03a0bc5e26eaf3b0b4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 3 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "8431fc1985fe0e313c99b751e10b043829153bd473fd516e083d153fa14a47e3"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "20f7756c78e49b08993b3c47486604311d18d8f09900b77e233984f9de0ca718",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        73.98,
+        14.0
+      ],
+      "key": "fa66301c45d219fb1dbe13c7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 3 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "22ef30c783d9371221701949714fb499525a9bfbc30a46fe287a25e84793da78"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "3eaf84fbd4f62af3aa8714869519b05f0f1ca09b477fd474c5ab8043fb9cca70",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_3_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        73.98,
+        14.0
+      ],
+      "key": "c27340d407fb01a0aa07fbe2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 3 - M6 bolt \u2014 Print layout",
+      "image_sha256": "ddc2a9997f0d9a4c3c6334ac071d6fc743456a0bcdc2818f80ed599fd240458f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "d863a51fff929da3c7f65c67bb0653aa3936e68a6ea91cc021ce1ccd2a471db3",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        88.98,
+        14.0
+      ],
+      "key": "ef2845c6f9ea9d1a5177ad26",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 4 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "d1ad1a67bfa35762aee5a23b9e64415d38bb7630cc3046dbca36a1b41360f95b"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "d6b0df9ae0702e9bde49a92bb5109bf01a374dfe093568126255a4be60798ad9",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        88.98,
+        14.0
+      ],
+      "key": "a203ffedd8d28c1eed3e8daf",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 4 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "dbf3444b513ba2389f675e6370ab223d6f668f326a102dc01ef919d3f65f30e7"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "1269003212f2c5b97fcb7e6882e8acd7b3b1b188be8e211045dbe1c24c57a0f4",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        88.98,
+        14.0
+      ],
+      "key": "da08828ee7009aa2eafa5a17",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 4 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "18378950724cdf7d8724ca22c1dc9f2afde165ceb43811b59b71a3016bd14d09"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "9220d353d995822fd965196cb04ad73921a9b0e015b97fd5dfb0351e12eb7d71",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_4_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        88.98,
+        14.0
+      ],
+      "key": "0ce31ed696102759fbe5b06d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 4 - M6 bolt \u2014 Print layout",
+      "image_sha256": "aadcb16aab2dc0ba915715876eb6c87b91b5b19012bea4f9a9b0b2e3148ecc72"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "5b27a07ea7543d290ca793bc2c691dec46dd594106b4b611aae6c8d9803d03aa",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        103.98,
+        14.0
+      ],
+      "key": "63702f14353488fdccf8f1be",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 5 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "7bf62df4ede9f1e2d21032193d31d2111c1da4bc3add834f48da18fef042e0a2"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "14a58e51572813de4ccf0b6a322631eaf14b230a1e9fcd807459d2ebe1e6e857",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        103.98,
+        14.0
+      ],
+      "key": "45d2f0576107bf1cbc855d02",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 5 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "998a94a8e4392ffaa0f3cc89c42eda8b0bdb642c7713f8f29ef460fb659a36bf"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "5ed7eb61752d9490b5a974c15ef5fa22035b3790dfbf327c46b28d472f789f84",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        103.98,
+        14.0
+      ],
+      "key": "f0a09f036c3a52487759093f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 5 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "22fcb6c1593f603c069982aa43430fce4644b2d52bc7e15a3998790aeef72427"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "420ea9b0f4e7aed4539ccf276583cfc35c7b13cc0e5e3b9c7aaa379300859069",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        103.98,
+        14.0
+      ],
+      "key": "f0cba260609a7fcd01ab78e6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 5 - M6 bolt \u2014 Print layout",
+      "image_sha256": "20417213356ad72d9b106f3f2a4fd95df98ac1525f334b6fa69186c9a146df3d"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "24b02e7575c8741c55c8e7a6e4fa96f42472510fa484fb722c6fe30ff0bbf792",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        118.98,
+        14.0
+      ],
+      "key": "7f2d0700f450e39c857d398b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 6 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "60f218b5409971edb15e8d50d6aaf1a62dc38b730a098c6a358bbf16ec1ae249"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "9960bba6aca2bbced33f7e2bc4e05cdb65ea5e9cc5d2c898d07730cf25a62906",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        118.98,
+        14.0
+      ],
+      "key": "433e10e87ef89907bddc0605",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 6 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "4c2d92386d1d4982a46ead8d76adceed9fa868a9e0055674f763f47e9f78098b"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "546eb82af63faa3112b23555f2dadc8afac77e45972fe45a014a1ca35bfbfb66",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        118.98,
+        14.0
+      ],
+      "key": "4769b36ca94ecf9f2f795754",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 6 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "d1a4d6c5f9cc12d895de655986738a31365743890d927fd46465582c840cd2c1"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "e7ee8cd469d4e2e7a8bcead779f2d646ae55c85cbcc0f4c0536f594c8560125c",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_6_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        118.98,
+        14.0
+      ],
+      "key": "6049251fcd22a8066e03a935",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 6 - M6 bolt \u2014 Print layout",
+      "image_sha256": "3664b6c978585d137d2ef302ca74e91bb71632f4ff676711e523d3a8f98ce681"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f37f012f8358eda700230711efb408e85aeb51a551398e6bfd3fd7ca5f975bae",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        133.98,
+        14.0
+      ],
+      "key": "9b045f6b6b661fb1a8dc055e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 7 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "b638665717efef356c3d51561f75b928c81f35788f8698300ca9bf74c46a6e22"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "b561821a91a6089ff3151c46e1aaac8cad0450075ec9c2510e66d92992487c73",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        133.98,
+        14.0
+      ],
+      "key": "5b652b077c9df2ae087523bc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 7 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "cd3e251574f1e29fa92105577d92b59447751bf571399e99e08b87198822a07f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "c1d500a712ab2e1275e5015eac6c4ac826461ae504400a49d8cf20e64bd07327",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        133.98,
+        14.0
+      ],
+      "key": "022cc6aa501706f122ad2ef7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 7 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "5a4f2589bc94656a122e009abff6b46efe4a1876f2d383615df1f094258c892f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "a929b20f3ac4af7f8459c670c2303fd6c81ac34c824ed98aaa2a723e61c675ad",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        133.98,
+        14.0
+      ],
+      "key": "40ea7a9a3608152752addc48",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 7 - M6 bolt \u2014 Print layout",
+      "image_sha256": "3780758503db683ef46ee3be7713ab61e24968ab069c2358b87eaf063dc47ede"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "79941c1212f8c26e77886aefe0250d9ad552cc674fa9ed3b4142ffac0638e55c",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        148.98,
+        14.0
+      ],
+      "key": "46dcebd876488fcd164acb25",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 8 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "30589c1ac56d475ca119faea16b1506c49b72986bb576a33be9f34bc3e6cd5c3"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "1462ac1c7f06bdd40b8d2047589dfcd6bab2a0a1abc42f7ff0d150fd6f667788",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        148.98,
+        14.0
+      ],
+      "key": "4472cc384e6c9e8f6f9b3d24",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 8 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "849e1b75884dd29c5cb33b0f2c5f86a797139a69c696bcae71484614a7468020"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "0c03c82fefc8539e202af2c1a60f67b387b2677a148529fbc4f310ebd19c9a08",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        148.98,
+        14.0
+      ],
+      "key": "f13ed6b06fec08d5eb6d36dd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 8 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "ce7ccdf740c01922359b4bc27a0b0299f48b475ddda7d685129d271c9bf24808"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "baa54703259ebd6d5283a8f84460e0a3d799fbf74c5101ad825d318b1c476ba1",
+      "image": "parts/oobb_part_plate_screw_down_u_5_width_8_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        148.98,
+        14.0
+      ],
+      "key": "faff818098e3bf075f177818",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 5 x 8 - M6 bolt \u2014 Print layout",
+      "image_sha256": "27522aa04bc85aef2c9d56ec216151e14591b1e2525fb0b4327bac1cb68454c4"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "fc91af0aa57176eaffc85a45b0d5b76d925e245c83ad867b6216228fdbf0e604",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        58.98,
+        14.0
+      ],
+      "key": "ac43e171bc0a03697ce1fd4e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 2 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "ddd2dfd2913b842fe7eb8e8a5b7a9b71c0b1299442ef79e15d781a4debd9f246"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f2d048540fc72a663840100f701dbe6585df5b7e2939742768cbe8f5b815f493",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        58.98,
+        14.0
+      ],
+      "key": "4c72e09a87487b7e22c2c953",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 2 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "39bcc64379b8921bd6ee92245e924dbeb423aef0345fc188a12f8a977490fda3"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "fd7ece3f11ac3ebb64f70f9c48cdbb6991ced8af058592b4b3cd931f24e7b7e5",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        58.98,
+        14.0
+      ],
+      "key": "546a3c298525d6b4074ae5cc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 2 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "ba2d6b182c5e960ad50c689fd7b86f06ee24ffad908fb1eb8d9857c81a0d33db"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "0d641415e6f9c0328c26454ade2228c8a267bb522916b9a231d6cf54300e935d",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_2_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        58.98,
+        14.0
+      ],
+      "key": "af5926bee702b731f61fabde",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 2 - M6 bolt \u2014 Print layout",
+      "image_sha256": "4ac5fc530a7ec95e9ee6356741125bcd0e7ca6d40024ca458f5397b73888a929"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "7347620c18f80f88a9ba4d8785081218053085985f278e4ae4caebf15bafc677",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        73.98,
+        14.0
+      ],
+      "key": "9e2248f7c3760ec74b37bd9e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 3 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "213bd3a43fb7e06249c5fad52d8abb333114cee403a6448337b150c1d9d41486"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "019caf80db7cfc8db2402e64065aa57370be888feb857284e09c4141f2aba3df",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        73.98,
+        14.0
+      ],
+      "key": "db7be7494422cae73901afb2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 3 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "f6a37689e09c89991a5a960bb9e9b3085b94fdb6ce1a9edeecbd22c2a1e30ae8"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "7223de8e8a0ed4dd2de27cc1dbb4e415688c8fe09245225147d8a8fa26196bcd",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        73.98,
+        14.0
+      ],
+      "key": "025054cb7388b5b747d5fc6e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 3 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "cc1af2d6d315516611a3754203f8462d41ec8043fc1f22eebf210671c0022f54"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "338cac495f20f811ad61b6da659704a5bebc9c25654e629fd85c48aceb690a52",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_3_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        73.98,
+        14.0
+      ],
+      "key": "8d235916ebe393a6958762a7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 3 - M6 bolt \u2014 Print layout",
+      "image_sha256": "cc0df3b91d3f791fd8fd93f1ebf5fa97143838b66516b0d0068047fddde325c0"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "37881e8cb4a370a82c1d628b483f9d747fb703e93530e6be0f4c3c3291cdc830",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        88.98,
+        14.0
+      ],
+      "key": "a7eebcacd877f3998ab72d52",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 4 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "aa7e6413dfeee6b57fcbc9af33dce763079d5dbc1de7af8670416986232c080e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4970ccc536dd316227fd3b1d37b76353289ccdef3644fc8a33403ecd641d8be2",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        88.98,
+        14.0
+      ],
+      "key": "378b074d55ec74a04a3e5225",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 4 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "3f1870a5c7bc396e6a1d9798d8c1e26db495d80a88206da61e9f449c893737df"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "199f40d05458b8b220ddd51a08187512acca599048d8899d169c1284d0fb628c",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        88.98,
+        14.0
+      ],
+      "key": "5bc966e162fb2f9794d08ba6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 4 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "0b28fbc87ed1dd3f5317bfd8098c67addc63fe6ea000f41c44eb3feef8008a23"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "b2ce3348aef65f2d477b5a38046f00e5842989e2f376aa59cb98fe3dc8d0625b",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        88.98,
+        14.0
+      ],
+      "key": "6afe5a3f4379c46fee7d3dd1",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 4 - M6 bolt \u2014 Print layout",
+      "image_sha256": "b376dcab8853e786f360bd53b7be041c483d73360539471fdd48c214a69bfc87"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "7f56b673bd3440f67da76b3ece06dd93601955501453ddad4a1751e68578af80",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        103.98,
+        14.0
+      ],
+      "key": "fc89a2833db53012cc28e179",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 5 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "a538ed85219e9257a57e0c058f32cac32f424e300ca9c473045529c67d105871"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "5ada8224976e52ecfb8bc3a67684a1a1971e50f24bd6b3d2df8a16d58d956df9",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        103.98,
+        14.0
+      ],
+      "key": "7d7459d042c904854c56a0c7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 5 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "f978ce5465cbbb2ef981e1d8f786942c76665df140c29465babf0379018f1842"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "fa9a3d85d14576754021da496c1cd9aaf7139fc32baa441bb4140767e5525290",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        103.98,
+        14.0
+      ],
+      "key": "514eb5cb84ac69741a0231f2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 5 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "8094af26dc9633b8c4b5008c8162e95b41a9d1e9d76eb083733a79d30480e130"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "5676e119168fc71b48711f6d97e0016f7e5a034cc4561fd830b11df750f54dca",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_5_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        103.98,
+        14.0
+      ],
+      "key": "c616465a020342b89cff7a19",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 5 - M6 bolt \u2014 Print layout",
+      "image_sha256": "24cdedbf0a857df6f553310694e4e00760c04870c6050c52256f90f66a272c7a"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "58d1d1a60a49cfc2dea05bbc8f6942c1980f93dca7ea86c06dd5582c38602dc6",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        118.98,
+        14.0
+      ],
+      "key": "725d902546e958a74a91ef44",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 6 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "a2ff13fb842820068359974aad42fbb9cf2bd5df471de4095e68989118c5bbfd"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "765c5f1714e3b987e3add72531af7fd11fe0c0459f01d4ae2740d0b0bdf03672",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        118.98,
+        14.0
+      ],
+      "key": "d83e3bffe2f041bce44c8dbd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 6 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "0a5707e4a90fa1e816e8494f07d9c4aab77f67cc45978c5fe699fb5b2e52e257"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "18c687ee681bc8259c3fd4af92de8de4d401e0eeadb02f442d1d8bbb9b85212a",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        118.98,
+        14.0
+      ],
+      "key": "7b604bd7c8a1f08f28782563",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 6 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "2e725228c45e173deb9dda9f37c3e77eed2b311872521d44fc83a2a7af6e9621"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "c3fd2f557bf73f44967b79ba655feb52071650352686d72940a33deeda7267b3",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_6_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        118.98,
+        14.0
+      ],
+      "key": "674470e7716b5466f05f7207",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 6 - M6 bolt \u2014 Print layout",
+      "image_sha256": "d2a281ec991c902d45d371a7d3f163213d11670961a74c20ce397f2099316759"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "447c8b840195affd1e27a99caae558598a442f6b3836e58c14df24cff6f965bb",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        133.98,
+        14.0
+      ],
+      "key": "69f33cf6926ab912d21cdce9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 7 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "321f8471a3f8acf67884a556f2296221fcff3ef13799587215b53f7660cc9073"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "d00b339f6e19ae6e9a5fed38ee03cffefbcbe8f8b7910f17a5acab2836589351",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        133.98,
+        14.0
+      ],
+      "key": "d45893f68cec694470f435d6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 7 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "99333419924ca37629a97430515b47d1a3839fd323da9b688f63e090864b8a39"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "aa4eac829271f9f43994633f86f8b8a387a0ec51087bf238ecaf9c8a050990a3",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        133.98,
+        14.0
+      ],
+      "key": "fc2c9104825f467d69ec4a14",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 7 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "dd9f0ef9eb819bf59105f7de7894dfec18b03c55d559c44c6d144b8d8788bb56"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "17f51de51bd092bfb10f7007e7bcd63e2d31217c8d3a7fe57b9f4b9c77a58da0",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        133.98,
+        14.0
+      ],
+      "key": "ab4e0e5384eda911254ff9cd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 7 - M6 bolt \u2014 Print layout",
+      "image_sha256": "2583faf2c7dac6038cacac096d291616b9889674c4afaaa58e3676d86517f8a9"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "d5d2cc10f3ee3d93e853a32dc1a198b1996d27b0b0f66345b5d65bff997eb691",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        148.98,
+        14.0
+      ],
+      "key": "3de08db591645ec7f1829f5f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 8 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "828d5b1f9f8bd539e9e2977544ecf9ad69ecca20cb72a4d367f9418e07672058"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "9bd614f0bcc03148cbfe56be9ff449b6dc4daedba5b456464673a6c27866316c",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        148.98,
+        14.0
+      ],
+      "key": "8f55fe4253c2c4ea7d476e02",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 8 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "ec56dbba222648ae6e2514a736fb835a418520e6025ff05056eec31ba0eec3e7"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "59e125270619d59ac2dfd1a6891575ae04081dd411d58cca0baeac8e033899bc",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        148.98,
+        14.0
+      ],
+      "key": "d7e00625da1971c485f40010",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 8 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "0c160fabf43a4ff46d226e6062a206d6450a6bb0673a27110733ceef5af7cc9e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "2f5fe65773fde874bcf7c4d1e03d0bce86c5e212efc4b6e138e563dc22924db7",
+      "image": "parts/oobb_part_plate_screw_down_u_6_width_8_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        148.98,
+        14.0
+      ],
+      "key": "1a3830a890a90969a7cd9625",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 6 x 8 - M6 bolt \u2014 Print layout",
+      "image_sha256": "4c3a46ac568330e2c356870ceb21e86b3536d49e780ee000464eec3ddc9e259b"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "a20d31addcca67d862e56b779b7a82f69465f1337ae8f4d6f679414dc0829921",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        58.98,
+        14.0
+      ],
+      "key": "351e28baa56a96c57b07dd73",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 2 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "d54921419f1535fa5913f4854fee6556a3541ae6aefae6f69135bf4e6c86c735"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "6cfb274c09b0a991d2a20f5029666c8ee4a855f2ac3163fbc0b59c13a9eed5e5",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        58.98,
+        14.0
+      ],
+      "key": "37d05b2115f07a366ed67df8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 2 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "72f34a892b11cc015dbb89a6f7972166eda4daf8f01db3e75248a40c939b5cbe"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f3d9c1fabf030ed0a70ca93ef95d3da6f85520f16807d2dc97a3e1b9e19ceaae",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        58.98,
+        14.0
+      ],
+      "key": "e4c1cd4be8d5314e1fa1bb6b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 2 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "678b6b89ea35802f257e807ce4d70ea0030c1dab270843afec41a51638228210"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "af34f623493e9630d43ad4044217f040ec55733307b02a2a4cbbc3186e37e6b6",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        58.98,
+        14.0
+      ],
+      "key": "4bf5297b3cc15d28ee449e41",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 2 - M6 bolt \u2014 Print layout",
+      "image_sha256": "ea9658747de23886ebbc73b24e0cdcc0be889e33bc790759663a21840d2eb7bd"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "dfd4ee0ea2258931f5a2dc4171d60397b34d1b9561f1ce6dddfafa2ebcfea700",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        73.98,
+        14.0
+      ],
+      "key": "7c73ec21c651245af36c8daa",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 3 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "95cb8198f3955cef5ed9be53c640e2a13e4cbaba81112f57df3aa6cbc953a422"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "b3c8de7fbdfd19cb066ca606c4c71f8ff0f41a23736b1d5ff074c2e45d90a346",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        73.98,
+        14.0
+      ],
+      "key": "6c482caaa10466902aff53c9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 3 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "1e8c6011c415b011954e00bd0adf114de7650cff12a031b1c0af0a003e09cb11"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "6b6dea5e94420ca0bcc6496a58a19fd74fa4004ceda6fb5a0fe9fe75e678773d",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        73.98,
+        14.0
+      ],
+      "key": "dbbb81fc2c42b1218ed8cab3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 3 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "cc2917dcd236ca7551f6f723edd7f8dcb3bf3d54c26d8ee430aeca1e88928fd5"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "545fade5be76b3b329c7bbc4e67379637cd90fbf9664a577fe3fecef256956b6",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        73.98,
+        14.0
+      ],
+      "key": "8307927cffe884f93c11b6fb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 3 - M6 bolt \u2014 Print layout",
+      "image_sha256": "d1a6e795c5682ed2096baf3f434f8177440508c49008d21462c402e75f575366"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "48b80ecdfa4a82f8ac82e340900eed522010e9f750139f95497d9beb49512b7c",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        88.98,
+        14.0
+      ],
+      "key": "6db99a998a48b159f816bfe6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 4 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "009ccb76df6ab6219d150841d14c252c63a3b0213f6597e101d84028a31cd263"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4936085fbbcbba993bf73d077e863fbf27147197fac709393fb34e674feef366",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        88.98,
+        14.0
+      ],
+      "key": "d53d1d28a3a5b8cd1725b2ee",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 4 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "16eb1e4ada2623f8263ceeaac87b05b11971d62e4271f83dff75f875813e5d18"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "bf782aa3417444274e04bb314a8f0c2a73a87e4ea29ceec424a0f2e70a9d5453",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        88.98,
+        14.0
+      ],
+      "key": "bcdd7e06517ac0f1c5153733",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 4 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "f8702d55372b69e2ddef4dd0e3dd12e9b6682d27c0e06900d796ecf7fa597548"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "3edcaea6608771abc8abf4351707cdfce7c1018549471a780880aa7fed3b1d49",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_4_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        88.98,
+        14.0
+      ],
+      "key": "e61939ec2895a054c909a52f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 4 - M6 bolt \u2014 Print layout",
+      "image_sha256": "c50708d68848efe27ba65305ffd86cb037a1cc3d4364d02c1ea8eaeda079809a"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f5aa178ddc694542690f91285d0c5a7ddade29dd924da51bfdd4ddf36a11eda5",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        103.98,
+        14.0
+      ],
+      "key": "b551624f7f35827b3303c62e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 5 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "123aade86d510d036e3a42d3efb74fe6dfede8d84a04292d0f924e9fccf9c223"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4e41a9cfdffd2f21464817f9e8692225f4dc5b31733dd3876de32e2453c42666",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        103.98,
+        14.0
+      ],
+      "key": "fb626a8c71248e2fdd507cb0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 5 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "b5c345011d5fe83872543e7320c6510647dacb8787c46f522bf1c1e8b1525295"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "d498ff31d0ef5febfdfa97423842d9479568a9b59a0816ec9b6b896c3a26c70d",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        103.98,
+        14.0
+      ],
+      "key": "05e9ae75a348811f3b44798e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 5 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "6487fd846cafa7d97d171101668935f08325289e2aeccf8383bb1b7dde01d319"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "2e35f64fd5ad0ac065c21d887b723f8d89db2d33b992acb750555bd96d6ffd4b",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_5_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        103.98,
+        14.0
+      ],
+      "key": "eb3bd59d19c417c364735085",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 5 - M6 bolt \u2014 Print layout",
+      "image_sha256": "e93681545624953a273608cfe1f039ea4d13a395495ae9087fccedbafb0fa0fb"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "fd1516c21d7157e8ad2577a9445a1a30ae27830103772790bc54b002c49d2791",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        118.98,
+        14.0
+      ],
+      "key": "680b6d829d91ac97590b7dad",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 6 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "da8b0a93abc56baacf1751540cf8154b053e24a7538986ccfca1737977598a4d"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "1cd2ea0b06ec42ac26bd04695e01135887fba90a9018897af704bc7347ab501d",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        118.98,
+        14.0
+      ],
+      "key": "95b54b73dc22283ce556734f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 6 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "411c47763f8683a8f3c5cdfc752ba6dad118f08e52b92df2545d60539d2337a9"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "2ed2b38276c5843b9e0b71401f2dc266f870b9ac437f9b9a2db1d572a0d6aa5c",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        118.98,
+        14.0
+      ],
+      "key": "f69e209dde6ec552355c1cf7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 6 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "701e3f87b7c79da9ff5f06cad8a7bbe20ab3a9fccd42ed237e7158515da245b4"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "6d1b9a641b9325dd4c1ce12a8f7fbdf4bfdbd13eb8b045031a4b4ed63d099e6b",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_6_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        118.98,
+        14.0
+      ],
+      "key": "3fd0be4106e574c66d5d366d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 6 - M6 bolt \u2014 Print layout",
+      "image_sha256": "49159cd75a7b73a744aaf759671e23a048b78b6b12917fad84d52c94b324dcb3"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "5a4cc4f679dfaaf558ec29d450d86704a8b45459f38082861c8f5f9a5168ad3a",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        133.98,
+        14.0
+      ],
+      "key": "32ba2deece80c36b645f12e7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 7 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "ecc8dae7fcedb6d337855e0d139894a79f0646a98ea93cb92cf260a8d922de21"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "158766e7a0e267ad5aaa177606cdfac69d3fbcb28dcb4a4420182fc48fa64fd2",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        133.98,
+        14.0
+      ],
+      "key": "89e0b02a9ca3f94117825a18",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 7 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "8a2eaef79c592d0042a34a2e86d1eab92961c26122f8627a2bf446ed69f18fdf"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "5c0fd3cb5930fc9e8368451dec34a73fd9e76b0120c69f8e5221de80e3aebcfa",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        133.98,
+        14.0
+      ],
+      "key": "81abcf0437d5c1cf9cdbf466",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 7 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "ae4521e3ed516603a7c9a2e95ca009dc858bf34f5784b2fc9e981a5571d70064"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "918d9fe2ee129e9c9863126350655fcaa98b0c6b7adef81d1f72b28cae163b20",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_7_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        133.98,
+        14.0
+      ],
+      "key": "cb199917a04e53b1152a86c3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 7 - M6 bolt \u2014 Print layout",
+      "image_sha256": "63542ed52049a517f1b3a9d9b8622eda39d64f8a235b0977de814c90a3ad18e6"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "07070e073e5f7d048f00debd754d8c2a82b97b770e4ae0650c1776eff6e76bb9",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        148.98,
+        14.0
+      ],
+      "key": "6226c789caf799af63d42e5a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 8 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "da604163e74f9b2ca2b3e1df9b872eb06f8c9b044426a72b24eab2917e3163d9"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "79d14e13df4fab07c2f95dbc6254749b44daf112e72d461173ea07d14973bdb2",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        148.98,
+        14.0
+      ],
+      "key": "6150b714524e3e50d756fedd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 8 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "086a02f9f60528241211f55813383bb9b909d70c9e6a6d8847fc1ad47caa9fce"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "40f16ca312d50ad19b128847b12f8791c2054ab9cd12a90a239ebc561d980d47",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        148.98,
+        14.0
+      ],
+      "key": "0fd71aa70a19071e59011170",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 8 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "c28d3aad98ab8bb2f6fc22e6a11ff2cdd418f77798f892e4e6851ce5f85d29b4"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "bd96bb28120069d769a039430236a7cfb56409a4369eeac26b234c167c9b8ad0",
+      "image": "parts/oobb_part_plate_screw_down_u_7_width_8_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        148.98,
+        14.0
+      ],
+      "key": "1a247ff2618c6671c0a2c85b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 7 x 8 - M6 bolt \u2014 Print layout",
+      "image_sha256": "da126604b540e2df05e5f13b75697ffef12d8ee08af3c55e763fad6da5cf5221"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4c77cd1e927118806a154c9efd34e42a14abb6e7b3f6777bcd44383ad6d7d078",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        58.98,
+        14.0
+      ],
+      "key": "d07eeca99556fd1c3569bcbf",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 2 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "35e82518383dd96556cf1eeba9fb40bafbef283c3b4d27f00ee218e7eed94aaa"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4046cd180d4dda031fc98efe6da2081331b1d3e744460d63fb46ba402f2d719f",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        58.98,
+        14.0
+      ],
+      "key": "5a4183296cdbbab82dd46606",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 2 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "6be837a2700695d8138cb491cfa4970faba050e0fc10bf59caad866ef8306745"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "00a043f5ac4c115e8bf847e3359a178e24adfc2ffefee385500a6616007acb3d",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        58.98,
+        14.0
+      ],
+      "key": "93464ee6ede99aedbffb143a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 2 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "a6cfc35173f6d275b2c7f112c43682f6e7da334e0c6ada84e75ea2bc9bb9027f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "96e047243ca9223ef039fb63cff8ffdaebbbe6eff315dbc2446a70eb49916ce1",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_2_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        58.98,
+        14.0
+      ],
+      "key": "f97c5292fe84e3b0a424e1d8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 2 - M6 bolt \u2014 Print layout",
+      "image_sha256": "0756a2ba9e2d103142604558226ada7287e16122e336a0a81b1b672b075f0805"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "cf2f60fbe19b214c622ea17893298fa93186c1de270b2ed4f80a827cee9f3fa1",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        73.98,
+        14.0
+      ],
+      "key": "6385c01d2d9bd28a76894b73",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 3 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "72a719711c8831acaf5e4b94e888e22e08adbdbae580424aa9bfdd0b615424e1"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "d0f0f5d4c325b6e893a1aff7de531537d31a77386734d609a5f9b5153b928d94",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        73.98,
+        14.0
+      ],
+      "key": "102a99345c2f8cd76e5b4090",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 3 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "11208eb3130beaf225af08eb860524d3b10321f5c40f6b9a09408089c57ab749"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "feaa4b5e3cabfe152c6a0b6bdf2709d4734cf0d97ee602a1ad01dc7fc4bce05a",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        73.98,
+        14.0
+      ],
+      "key": "1c48c18e5b7cf2cdbfac56d2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 3 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "a8909235117b387db55f935b9eb6382345d670e94cabf72b4a93e0617ac2194d"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "7aee97a28fbd59b1e113d83ce055b820548a136dab7cbeeae9c14e439f78ab31",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_3_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        73.98,
+        14.0
+      ],
+      "key": "0fa238fd931b65681c5cb529",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 3 - M6 bolt \u2014 Print layout",
+      "image_sha256": "f7321a3d27ae11dc9bd797c7ff3cffb5c08c6233fed86904ed71ac4ad6e8d086"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "c49342ca5e7862de7329da4eec7de7f2ad0653f6dd4ccd89b6315a7c5b26548e",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        88.98,
+        14.0
+      ],
+      "key": "07b29cf01ba447860a057e4a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 4 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "3c6c0b1ec3ae9af1a5b31c31efe1672943aeaa071bf168b694f0d2cac7de36c0"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4447d9f12045900f42f12d5e15ead5ea4e84adb3c8c5d7b5083a06e68c7e8b0b",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        88.98,
+        14.0
+      ],
+      "key": "f0690cc6617b814eea23852a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 4 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "4e49feb1fa0b839d4c420fad45af5376a6764e78f810e529ac0f64d423300c5c"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "a15d1d31adfff46c8005c9276b7b496e8f0f0df19cfabd220a093d5cb05ce29c",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        88.98,
+        14.0
+      ],
+      "key": "7fc49200499cdab4f3bca9f0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 4 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "c82fa582c4707d8802d481ee9759e442ce7f35068334ba4e353833f3783e881a"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "9a38908668b89f4602c8c16ad31c579c31c9c454b39931aa186931b2488214e7",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_4_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        88.98,
+        14.0
+      ],
+      "key": "0d7bb57c44284ea8982ae748",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 4 - M6 bolt \u2014 Print layout",
+      "image_sha256": "2e35873566888b335d14ab20eb4495fc29f2b684973512617f546747332cef79"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "bcb57e7ad69bf8e7040a4870f50128d9d8ade1c8d53732b06b2ef8f1e1cf43e2",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        103.98,
+        14.0
+      ],
+      "key": "ac1ba4912a83dff0d75b79ac",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 5 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "b3f36f6daff3d25c1e2d9fe4f4b541ece75da46276970abd27a62725b6b5c109"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "ed1b32f8686b01ad9ea4119c7ebe041e91be2cb52780a74a5305419e95531f65",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        103.98,
+        14.0
+      ],
+      "key": "0dca1f72b36fe2054bbd7f6a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 5 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "41a6a9854b03371741e03adad921a206669de121f34d90180d103e28716d40dc"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "4aaa9eaf3fcfc75df1a9752bd5cce8a2b653232ce0d0bd7e519f994adb1b9c5f",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        103.98,
+        14.0
+      ],
+      "key": "8a72087728e47ab4aac56166",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 5 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "59e5d4d6cc79cabdfbb37bb9bb17ca5b3373086721648afb1186cfe8074c241f"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "f3fd92a41a6a0e2455664381fa097385f7f3d835df08b87bf38d6a90f75b17e8",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_5_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        103.98,
+        14.0
+      ],
+      "key": "8edbf562586ee3031c969ac7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 5 - M6 bolt \u2014 Print layout",
+      "image_sha256": "1d7bcce31bc9d81eab9406cf7c0e6cc87b36108973447d0e15babb1ed1ae9e9b"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "231115ff9971d553837d2df7777bb9153689b29df8cefad762688d77830e801b",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        118.98,
+        14.0
+      ],
+      "key": "ef9aa40af1b6aeef67c607ea",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 6 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "bfcf75f17492cde9e56910380bab132249e43b3b51325ff0b3c7735708dac337"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "e466f27fc5b52b18d46494f23e5001d4f581d23c1fc243796e061b8bd891f351",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        118.98,
+        14.0
+      ],
+      "key": "2822471595045f95ecb908d4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 6 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "973cad48e7c4cbc96b6771252d74d6dbdb8d1ca7d46c8ccfe513be744ca4235e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "53988f79520c24df43a54aeb929d6773e74db2c7bd1e91a6e56f838241bdc5a0",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        118.98,
+        14.0
+      ],
+      "key": "8cac5d5fee527e6bbe138eb8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 6 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "bb60397a71c0f4e79a37ed0d3efecb5d3a65b4afc000c6d7d467ffe72edce3a8"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "49d7b4b543cabecdd577483aba02a48cc1ed3022adf912e6632e710a6fbca934",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        118.98,
+        14.0
+      ],
+      "key": "4eafa77d3b9a176318e409e3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 6 - M6 bolt \u2014 Print layout",
+      "image_sha256": "fa12169ee9ca24af5e8aad294b5ca4d0f33186018d9823538c56844c871953d2"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "539a078a10bb980d0a671db890ffd6548afd5f4644f92fd53491824005b92bec",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        133.98,
+        14.0
+      ],
+      "key": "d52d28f3f27fa65d3bcf43c5",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 7 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "3003526054b4e5dac7fa7a7fcc2d3f552197d66066f54856079d21cd0b75e65a"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "2b8272f9c580530ccf97e46e2420d67ecd1e142176e414ba20e91bb9d7e350b0",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        133.98,
+        14.0
+      ],
+      "key": "70e44fafd8fe27f0cd6386ae",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 7 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "a4a1683059d8202e7a23d5bfba85774028d248f9b0b677b13d7699736ce1081e"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "8970779ec4925c7eba5415dd35b5cf0a4d4e4b62eb0370c29d97b98ee0199792",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        133.98,
+        14.0
+      ],
+      "key": "a7c0298306c4fc3c5ea6e2ea",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 7 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "88ac6dcdf541e31e3652756357e7b824e8d30fec0ccfcdd21ced19409af90c92"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "23307e502d757ff594fe4ccea77a691200c729324dfac43472e3847b3bbc8295",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        133.98,
+        14.0
+      ],
+      "key": "b52df864772a54ad6f5d40d5",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 7 - M6 bolt \u2014 Print layout",
+      "image_sha256": "2985e05b23c9708379950b6b956c61ac37eb1629c8e7becedc404967011397d0"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m3_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr.stl",
+      "source_sha256": "f8dd6203ab4b6987e16fa44ad73648e5c47e0368a6974e5b532ba8a29e605a6a",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m3_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        148.98,
+        14.0
+      ],
+      "key": "a6f80ddef6f0752796706d87",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 8 - M3 wood screw \u2014 Print layout",
+      "image_sha256": "8555a7bd2e736a1d6c9ffa90c0290892d962df2486fa618b55b54c46f9473d70"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m4_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "source_sha256": "ec3566aa77efbf5c9c70f7faf5d78ced3d4fac4bdd70de989213e69cd3ba2dc2",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m4_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        148.98,
+        14.0
+      ],
+      "key": "c6f3970c2c662e8170f33b2d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 8 - M4 wood screw \u2014 Print layout",
+      "image_sha256": "a3c40b5786a03b187fecf651767183fa4f187f642bb0111e76a417966d892c79"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m5_screw_wood_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl",
+      "source_sha256": "1d5ee9b1abb2ac1a0d24f2ecd167e6a93e1ba662f7a1a01a2b988204cf9279e8",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m5_screw_wood_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        148.98,
+        14.0
+      ],
+      "key": "873cbf5355ef9f0fcab9b459",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 8 - M5 wood screw \u2014 Print layout",
+      "image_sha256": "92680266f45ca02df20b83cab6b8f8a714ee6008ebd2394e4e32d4b3cd81d6a2"
+    },
+    {
+      "id": "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m6_bolt_extra",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m6_bolt_extra/3dpr.stl",
+      "source_sha256": "9dedb05c53c70adba8a73af26911a878cddcec4d8c801f05d949447fc7804e5c",
+      "image": "parts/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m6_bolt_extra/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        148.98,
+        14.0
+      ],
+      "key": "018a54bd680f2caf2d8f7f4f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Screw-down U 8 x 8 - M6 bolt \u2014 Print layout",
+      "image_sha256": "66da6e1384d0385a3cd1f3d9f21e4101533e8fa607858f47ed62375c09e1f1f9"
+    }
+  ]
+}

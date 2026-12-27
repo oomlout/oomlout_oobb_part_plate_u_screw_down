@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m3_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 6 x 7 - M3 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/23svyt_1
+  bip: https://oom.lt/bip/curious_retire_milk_tone_1
+  md5: https://oom.lt/md5/35f6fe_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_6_width_7_height_14_mm_depth__m3_screw_wood_extra_1
+stl_sha256: 447c8b840195affd1e27a99caae558598a442f6b3836e58c14df24cff6f965bb
+scad_sha256: 9ef112635eb356c3d1a18aae3c31913f54e896469b2713a98d7a1f6d2154a6e9
+filament: 1
+quantity: 1
+png_sha256: 09799ebb3536038be56a208596c516f13368e834cb400eacbc040de4c5109690

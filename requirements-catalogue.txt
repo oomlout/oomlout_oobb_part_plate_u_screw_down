@@ -1,0 +1,7 @@
+PyYAML
+Pillow
+numpy
+trimesh
+
+Jinja2
+-r components/print_profiles/requirements.txt

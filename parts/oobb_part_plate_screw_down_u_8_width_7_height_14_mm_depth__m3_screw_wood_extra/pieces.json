@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m3_screw_wood_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 8 x 7 - M3 wood screw",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7g61vl_1",
+      "bip": "https://oom.lt/bip/same_escape_squirrel_manual_1",
+      "md5": "https://oom.lt/md5/bee9a3_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m3_screw_wood_extra_1"
+    },
+    "stl_sha256": "539a078a10bb980d0a671db890ffd6548afd5f4644f92fd53491824005b92bec",
+    "scad_sha256": "26f895fc1347cd648082cc22f6632972a498859da53fce5361480eb84738a1b4",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "b1a457d8fa6ee02a73d44a19aa72cc05a10166fd51bcde0d1682dc191c19a0ac"
+  }
+]

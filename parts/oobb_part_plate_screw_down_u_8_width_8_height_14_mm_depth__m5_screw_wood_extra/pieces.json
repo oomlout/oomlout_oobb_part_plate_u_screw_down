@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m5_screw_wood_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 8 x 8 - M5 wood screw",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/564ybx_1",
+      "bip": "https://oom.lt/bip/loyal_broken_tube_swift_1",
+      "md5": "https://oom.lt/md5/848393_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_8_width_8_height_14_mm_depth__m5_screw_wood_extra_1"
+    },
+    "stl_sha256": "1d5ee9b1abb2ac1a0d24f2ecd167e6a93e1ba662f7a1a01a2b988204cf9279e8",
+    "scad_sha256": "0c2d91126b4e779c79aaf1340432e3ec4b3ed762e8195b586181aad691ca5ae4",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e45e60fa085d51d7fe3817013517f8f8cd31e75ac4cda5d0823428e3e8567aa0"
+  }
+]

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m6_bolt_extra
+index: 1
+role: plate
+name: Screw-down U 8 x 6 - M6 bolt
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8t4wot_1
+  bip: https://oom.lt/bip/tide_cotton_armed_divert_1
+  md5: https://oom.lt/md5/e1c618_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_8_width_6_height_14_mm_depth__m6_bolt_extra_1
+stl_sha256: 49d7b4b543cabecdd577483aba02a48cc1ed3022adf912e6632e710a6fbca934
+scad_sha256: 7889b5eb5b43f85a895007c6c93988ed76476e1e8170c3c7cc1e4fc53829e2be
+filament: 1
+quantity: 1
+png_sha256: 956d254d48908bbdf97f948e8c9135dba8702011c0e7bbe21112f351274221ed

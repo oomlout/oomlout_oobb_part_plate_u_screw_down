@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m6_bolt_extra
+index: 1
+role: plate
+name: Screw-down U 7 x 2 - M6 bolt
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/63rm3l_1
+  bip: https://oom.lt/bip/organ_picture_slow_metal_1
+  md5: https://oom.lt/md5/9c748b_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_7_width_2_height_14_mm_depth__m6_bolt_extra_1
+stl_sha256: af34f623493e9630d43ad4044217f040ec55733307b02a2a4cbbc3186e37e6b6
+scad_sha256: dad90cdde42032ab576b62fba35fe6e41b4e49de67dc799cf0741a91c5c31b48
+filament: 1
+quantity: 1
+png_sha256: 8720ec1e8f2b1a16fe900521c166786fc19f186becd5d2ca2a429ee6eb776975

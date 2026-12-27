@@ -1,0 +1,51 @@
+classification: oobb
+color: ''
+depth: 14
+description_extra: _m5_screw_wood_extra
+description_main: 6_width_8_height_14_mm_depth
+fastener: m5_screw_wood
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 8
+manufacturer: ''
+name: plate_screw_down_u
+oobb_details:
+  depth: 14
+  height: 8
+  oobb_name: plate_screw_down_u
+  printed_pieces:
+  - index: 1
+    name: Screw-down U 6 x 8 - M5 wood screw
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
+  screw_radius: m5_screw_wood
+  width: 6
+part_number: ''
+size: plate_screw_down_u
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: plate_screw_down_u
+taxonomy_4: 6_width
+taxonomy_5: 8_height
+taxonomy_6: 14_mm_depth
+taxonomy_7: _m5_screw_wood_extra
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 14
+type: part
+width: 6

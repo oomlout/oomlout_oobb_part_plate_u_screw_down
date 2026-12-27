@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m4_screw_wood_extra
+index: 1
+role: plate
+name: Screw-down U 6 x 4 - M4 wood screw
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9k0lww_1
+  bip: https://oom.lt/bip/visual_emerge_clever_clump_1
+  md5: https://oom.lt/md5/f4e914_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_6_width_4_height_14_mm_depth__m4_screw_wood_extra_1
+stl_sha256: 4970ccc536dd316227fd3b1d37b76353289ccdef3644fc8a33403ecd641d8be2
+scad_sha256: f6fee2c43b730044be70838a273cc4d0a3174365dfd45b64830465f3d8f22139
+filament: 1
+quantity: 1
+png_sha256: 972b55bc6fadee39cd151f1a05ff0efb5306c67a52581cb9e13569869e151f8c

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m5_screw_wood_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 8 x 7 - M5 wood screw",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/tzstie_1",
+      "bip": "https://oom.lt/bip/best_stadium_frost_repair_1",
+      "md5": "https://oom.lt/md5/155a7d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_8_width_7_height_14_mm_depth__m5_screw_wood_extra_1"
+    },
+    "stl_sha256": "8970779ec4925c7eba5415dd35b5cf0a4d4e4b62eb0370c29d97b98ee0199792",
+    "scad_sha256": "eb15a08847fed0cb62781c602967e9dabbc24b0a73f5d4a32b5d2c1e7d083c21",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "17a503298c132faf031dd1011450d715e961e73c0d8d26860aac1de3697b532b"
+  }
+]

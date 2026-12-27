@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m5_screw_wood_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 7 x 3 - M5 wood screw",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3b4dld_1",
+      "bip": "https://oom.lt/bip/feel_hungry_found_sock_1",
+      "md5": "https://oom.lt/md5/54cde9_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_7_width_3_height_14_mm_depth__m5_screw_wood_extra_1"
+    },
+    "stl_sha256": "6b6dea5e94420ca0bcc6496a58a19fd74fa4004ceda6fb5a0fe9fe75e678773d",
+    "scad_sha256": "ab9dbb739cf0b22efd047da7a37b5060ac480a6d6440a4fee7d19979baec3a39",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "1a1f95ea3db7c3fdee23f5853c20abc464ace84218ebbc7e5a9db15ed2a385db"
+  }
+]

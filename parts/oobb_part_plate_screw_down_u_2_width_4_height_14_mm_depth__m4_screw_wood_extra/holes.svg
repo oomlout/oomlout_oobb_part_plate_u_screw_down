@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 540" width="940" height="540">
+<title>Face grid and side mounting holes. Dimensions in mm.</title>
+<rect width="940" height="540" fill="#f6f4ef"/>
+<g fill="#243a3b" font-family="Arial,sans-serif" font-size="19">
+<text x="235" y="38" font-size="22" text-anchor="middle">Top view   /   +Y up, +X right</text>
+<text x="685" y="38" font-size="22" text-anchor="middle">Long rail   /   looking from +X</text>
+<g transform="translate(235 265) scale(4.224719101123595)">
+<rect x="-14.5" y="-44.5" width="14" height="89" rx="5" fill="#407c78"/>
+<rect x="0.5" y="-29.5" width="14" height="59" rx="5" fill="#407c78"/>
+<rect x="-14.5" y="15.5" width="29.0" height="14" rx="5" fill="#407c78"/>
+<circle cx="-7.5" cy="-22.5" r="3.25" fill="white"/>
+<circle cx="-7.5" cy="-15.0" r="1.8" fill="#edaf4d"/>
+<circle cx="-7.5" cy="-7.5" r="3.25" fill="white"/>
+<circle cx="-7.5" cy="-0.0" r="1.8" fill="#edaf4d"/>
+<circle cx="-7.5" cy="7.5" r="3.25" fill="white"/>
+<circle cx="-7.5" cy="15.0" r="1.8" fill="#edaf4d"/>
+<circle cx="-7.5" cy="22.5" r="3.25" fill="white"/>
+<circle cx="0.0" cy="22.5" r="1.8" fill="#edaf4d"/>
+<circle cx="7.5" cy="22.5" r="3.25" fill="white"/>
+<circle cx="7.5" cy="15.0" r="1.8" fill="#edaf4d"/>
+<circle cx="7.5" cy="7.5" r="3.25" fill="white"/>
+<circle cx="7.5" cy="-0.0" r="1.8" fill="#edaf4d"/>
+<circle cx="7.5" cy="-7.5" r="3.25" fill="white"/>
+<circle cx="7.5" cy="-15.0" r="1.8" fill="#edaf4d"/>
+<circle cx="7.5" cy="-22.5" r="3.25" fill="white"/>
+<path d="M -20.5 -37.5 h 26" stroke="#243a3b" stroke-dasharray="2 1" stroke-width=".8"/>
+<path d="M -20.5 37.5 h 26" stroke="#243a3b" stroke-dasharray="2 1" stroke-width=".8"/>
+</g>
+<text x="235" y="489" font-size="19" text-anchor="middle">1 mm clear between rails</text>
+<text x="235" y="517" font-size="19" text-anchor="middle">White  6.5 mm     /     Gold  3.6 mm</text>
+<g transform="translate(665 265) scale(4.224719101123595)">
+<rect x="-7" y="-44.5" width="14" height="89" rx="5" fill="#407c78"/>
+<circle cx="0" cy="-37.5" r="5.4" fill="#edaf4d"/>
+<circle cx="0" cy="-37.5" r="2.875" fill="white"/>
+<path d="M 9 -37.5 H 21.776595744680854" stroke="#243a3b" stroke-width="0.3787234042553192"/>
+<circle cx="0" cy="37.5" r="5.4" fill="#edaf4d"/>
+<circle cx="0" cy="37.5" r="2.875" fill="white"/>
+<path d="M 9 37.5 H 21.776595744680854" stroke="#243a3b" stroke-width="0.3787234042553192"/>
+</g>
+<path d="M757 106.57303370786519 v 316.8539325842696" stroke="#243a3b" stroke-width="1.6"/>
+<text x="820" y="272" font-size="19" text-anchor="middle">75 mm</text>
+<text x="685" y="489" font-size="19" text-anchor="middle">Bore  5.75 mm</text>
+<text x="685" y="517" font-size="19" text-anchor="middle">Seat  10.8 mm wide, 3.9 mm deep</text>
+</g>
+</svg>

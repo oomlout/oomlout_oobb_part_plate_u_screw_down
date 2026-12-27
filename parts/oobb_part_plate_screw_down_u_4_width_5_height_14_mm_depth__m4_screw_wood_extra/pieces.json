@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m4_screw_wood_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 4 x 5 - M4 wood screw",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4ww7mh_1",
+      "bip": "https://oom.lt/bip/law_joy_play_pink_1",
+      "md5": "https://oom.lt/md5/7def12_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_4_width_5_height_14_mm_depth__m4_screw_wood_extra_1"
+    },
+    "stl_sha256": "8147e1c2c1e65f91ae90194d0055c374160de486d0276b95504229a2be7ca0f0",
+    "scad_sha256": "be5bec2badaf750f35068337ba0b05204e344aa2fb6a00178d35aa9b1e357cb5",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "c108994508c9652c4512603772025168fa2e0515914a7d974f5b5356a1322c5a"
+  }
+]

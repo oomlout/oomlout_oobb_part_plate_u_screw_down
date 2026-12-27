@@ -1,0 +1,16 @@
+parent: oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m6_bolt_extra
+index: 1
+role: plate
+name: Screw-down U 3 x 6 - M6 bolt
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5dzb1k_1
+  bip: https://oom.lt/bip/meat_side_impulse_kind_1
+  md5: https://oom.lt/md5/8a18fd_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_screw_down_u_3_width_6_height_14_mm_depth__m6_bolt_extra_1
+stl_sha256: 15355ed9e7113c27976a84269d5c1d2c3287a5d52f0cd000dc51f880f186408f
+scad_sha256: 6d87f9cd6c9d9cc02846c140eccfc8a9d41409602fff3f61278d120b3b351a3d
+filament: 1
+quantity: 1
+png_sha256: d115cd2f0b1d156aa4d8da3603c31ef34b3ff7291e7f41c0bf2fb6efbf736649

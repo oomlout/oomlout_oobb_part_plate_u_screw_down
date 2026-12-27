@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m6_bolt_extra",
+    "index": 1,
+    "role": "plate",
+    "name": "Screw-down U 3 x 7 - M6 bolt",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/86igyp_1",
+      "bip": "https://oom.lt/bip/spider_fix_release_hole_1",
+      "md5": "https://oom.lt/md5/d1ab02_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_screw_down_u_3_width_7_height_14_mm_depth__m6_bolt_extra_1"
+    },
+    "stl_sha256": "0ffccedc52185b452eb5c9eca06faab96f3860039504413f74ee8ce93110eb4a",
+    "scad_sha256": "1a881eab6d4712690d4db7fe7b7608d9ead631ad2a3f3ababa1c3be45adaa286",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "6093bf00c1293a5cc95c97221d6d8f4583711d34f5e5bcfa3cb9a1a7b321aff0"
+  }
+]
