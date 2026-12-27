@@ -1,10 +1,16 @@
 """Arrange this project in millimetres. The studio supplies the Blender primitives."""
-PART = ROOT / "parts" / "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra"
+PART = ROOT / "parts" / "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra"
+
+
+ASSETS = ROOT / "showcase/models"
 
 
 def arrange(**kwargs):
-    bench(206)
+    bench(210)
     mesh(PART/"3dpr.stl")
-    box("Stock","oak",(0,32,7),(40,104,14),.8)
-    box("Mounting face","white",(-43,0,14),(12,126,28),.8)
-    camera(203,(0,4,7),(.86,-1.15,1.6))
+    mesh(ASSETS/"slider.stl","yellow",(0,34,0))
+    mesh(ASSETS/"upright.stl","dark",(-37,0,7),(0,-90,0))
+    for y in (-45,45):
+        hardware("bolt30",(-23,y,7),(0,90,0))
+        hardware("nut6",(-43,y,7),(0,-90,0))
+    camera(214,(0,10,7),(.73,-1.17,1.55))

@@ -3,6 +3,8 @@
 <!-- workshop:start -->
 [Print project](working.3mf) · [Print layout](3dpr.stl)
 
+**Before you print** — In the M6 version the 29 mm slider sits in a 46 mm opening. Each 4 mm bolt head leaves 4.5 mm to the centred slider. Check driver access before inserting the plate.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 

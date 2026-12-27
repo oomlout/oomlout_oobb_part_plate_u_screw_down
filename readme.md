@@ -3,15 +3,15 @@
 <!-- workshop:start -->
 Use the longer arm to mount a U plate against a side face. The shorter arm leaves an opening for the stock.
 
-[Example design](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/) · [Print project](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/working.3mf) · [Print layout](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/) · [Print project](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/working.3mf) · [Print layout](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl) · [Browse sizes](navigation_oobb/)
 
-[![a screw-down rail guide](showcase/in-use.jpg)](showcase/workshop.blend)
+[![a side-mounted U with a sliding OOBB plate](showcase/in-use.jpg)](showcase/workshop.blend)
 
-*A 5 × 5 guide locates a timber strip against a side support. The two extra mounting positions are on the long rail.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+*A yellow 2 × 7 plate runs inside the 5 × 5 U. The extended arm bolts to a 1 × 7 side plate. The narrower slider leaves space for both hex heads.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
 
-**Before you print** — The pictured M4 version has a 46 mm gap. Check that the screw heads sit below the inside face and leave room to insert the driver.
+**Before you print** — In the M6 version the 29 mm slider sits in a 46 mm opening. Each 4 mm bolt head leaves 4.5 mm to the centred slider. Check driver access before inserting the plate.
 
-[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Scene models and hardware](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
 <!-- workshop:end -->
 
 Use the two ends of the long rail to fasten a U plate to a support. The broad face carries a 15 mm OOBB grid. Each design prints in one piece, 14 mm thick.

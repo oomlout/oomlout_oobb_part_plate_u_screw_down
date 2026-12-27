@@ -3,16 +3,16 @@
 <!-- workshop:start -->
 ## Recreate the featured design
 
-[Design](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/README.md) · [Part notes](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/README_AI.md) · [Edit inputs](config/part_details/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/working.yaml) · [Resolved record](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/working.yaml) · [Populated record](parts_source/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/working.yaml)
+[Design](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/README.md) · [Part notes](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/README_AI.md) · [Edit inputs](config/part_details/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/working.yaml) · [Resolved record](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/working.yaml) · [Populated record](parts_source/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/working.yaml)
 
-Full ID `oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra`
+Full ID `oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra`
 
 Input | Value
 ---|---
 `width` | `5`
 `height` | `5`
 `depth` | `14`
-`fastener` | `m4_screw_wood`
+`fastener` | `m6_bolt`
 
 Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
 
@@ -21,7 +21,7 @@ from pathlib import Path
 import subprocess
 import shutil
 
-part = Path("parts") / "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra"
+part = Path("parts") / "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra"
 output = Path("build") / "recreate" / part.name
 output.mkdir(parents=True, exist_ok=True)
 cad = shutil.which("openscad")
@@ -35,11 +35,11 @@ for name in files:
     assert dst.stat().st_size > 84, dst
 ```
 
-To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra` from the repository root. This updates published files and can also refresh shared indexes.
+To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the horizontal seat diameter and screw entry side in the hole map. Confirm that the screw length suits the actual stock. The pictured M4 version has a 46 mm gap. Check that the screw heads sit below the inside face and leave room to insert the driver.
+**Check the result** — Check the horizontal seat diameter and screw entry side in the hole map. Confirm that the screw length suits the actual stock. In the M6 version the 29 mm slider sits in a 46 mm opening. Each 4 mm bolt head leaves 4.5 mm to the centred slider. Check driver access before inserting the plate.
 
-[Layout SCAD](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.scad) · [Layout STL](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl) · [Printer project](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/working.3mf) · [Plate assignments](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/plates.yaml) · [First of 1 indexed pieces](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/part_1/)
+[Layout SCAD](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.scad) · [Layout STL](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/3dpr.stl) · [Printer project](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/working.3mf) · [Plate assignments](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/plates.yaml) · [First of 1 indexed pieces](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra/part_1/)
 
 ## Rebuild the documentation
 

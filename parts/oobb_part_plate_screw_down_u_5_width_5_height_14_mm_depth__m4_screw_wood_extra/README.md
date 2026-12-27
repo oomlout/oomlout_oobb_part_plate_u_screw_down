@@ -3,8 +3,6 @@
 <!-- workshop:start -->
 [Print project](working.3mf) · [Print layout](3dpr.stl)
 
-**Before you print** — The pictured M4 version has a 46 mm gap. Check that the screw heads sit below the inside face and leave room to insert the driver.
-
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 

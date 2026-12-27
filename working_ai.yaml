@@ -2,18 +2,18 @@
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
   title: OOBB screw-down U plates
-  featured: oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra
+  featured: oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra
   purpose: Use the longer arm to mount a U plate against a side face. The shorter arm leaves an opening for the
     stock.
   photo: null
   scene:
-    alt: a screw-down rail guide
+    alt: a side-mounted U with a sliding OOBB plate
     image: showcase/in-use.jpg
     file: showcase/workshop.blend
-    caption: A 5 × 5 guide locates a timber strip against a side support. The two extra mounting positions are on
-      the long rail.
-  check: The pictured M4 version has a 46 mm gap. Check that the screw heads sit below the inside face and leave
-    room to insert the driver.
+    caption: A yellow 2 × 7 plate runs inside the 5 × 5 U. The extended arm bolts to a 1 × 7 side plate. The narrower
+      slider leaves space for both hex heads.
+  check: In the M6 version the 29 mm slider sits in a 46 mm opening. Each 4 mm bolt head leaves 4.5 mm to the centred
+    slider. Check driver access before inserting the plate.
   links:
     - label: Example design
       path: parts/{id}/
@@ -26,6 +26,8 @@ project:
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
+    - label: Scene models and hardware
+      path: showcase/SOURCES.md
   notice: AI-generated CAD illustration. Check physical fit before use.
 
 part:
@@ -96,6 +98,6 @@ ai:
 
 # Optional full-ID fields include use, check, verify, source, links and ai_links.
 overrides:
-  oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra:
-    check: The pictured M4 version has a 46 mm gap. Check that the screw heads sit below the inside face and leave
-      room to insert the driver.
+  oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m6_bolt_extra:
+    check: In the M6 version the 29 mm slider sits in a 46 mm opening. Each 4 mm bolt head leaves 4.5 mm to the
+      centred slider. Check driver access before inserting the plate.
