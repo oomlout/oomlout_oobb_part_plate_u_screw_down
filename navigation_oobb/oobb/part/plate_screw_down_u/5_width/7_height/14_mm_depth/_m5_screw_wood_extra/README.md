@@ -1,3 +1,3 @@
 # Screw-down U 5 x 7 - M5 wood screw
 
-[Guide and print project](../../../../../../../../parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra/) | [STL](3dpr.stl)
+[Guide and print project](../../../../../../../../parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra/) | [STL](../../../../../../../../parts/oobb_part_plate_screw_down_u_5_width_7_height_14_mm_depth__m5_screw_wood_extra/3dpr.stl)
