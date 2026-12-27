@@ -37,13 +37,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the horizontal seat diameter and screw entry side in the hole map. Confirm that the screw length suits the actual stock.
+**Check the result** — Check the horizontal seat diameter and screw entry side in the hole map. Confirm that the screw length suits the actual stock. The pictured M4 version has a 46 mm gap. Check that the screw heads sit below the inside face and leave room to insert the driver.
 
 [Layout SCAD](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.scad) · [Layout STL](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl) · [Printer project](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/working.3mf) · [Plate assignments](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/plates.yaml) · [First of 1 indexed pieces](parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 The [catalogue build](CATALOGUE_BUILD.md) reads [part definitions](config/part_details/) and produces one full taxonomy record per design. The double underscore separates the depth and fastener in each original ID. The M4 and M5 bore sizes differ from their nominal screw diameters.

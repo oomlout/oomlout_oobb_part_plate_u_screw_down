@@ -37,7 +37,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the horizontal seat diameter and screw entry side in the hole map. Confirm that the screw length suits the actual stock.
+**Check the result** — Check the horizontal seat diameter and screw entry side in the hole map. Confirm that the screw length suits the actual stock. The pictured M4 version has a 46 mm gap. Check that the screw heads sit below the inside face and leave room to insert the driver.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [First of 1 indexed pieces](part_1/)
 <!-- workshop:end -->
