@@ -1,0 +1,49 @@
+{
+  "home": "readme.md",
+  "id": "oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra",
+  "example": "a screw-down rail guide",
+  "purpose": "Use the longer arm to mount a U plate against a side face. The shorter arm leaves an opening for the stock.",
+  "caption": "A 5 × 5 guide locates a timber strip against a side support. The two extra mounting positions are on the long rail.",
+  "check": "The pictured M4 version has a 46 mm gap. Check that the screw heads sit below the inside face and leave room to insert the driver.",
+  "verify": "Check the horizontal seat diameter and screw entry side in the hole map. Confirm that the screw length suits the actual stock.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_part_plate_screw_down_u_5_width_5_height_14_mm_depth__m4_screw_wood_extra/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

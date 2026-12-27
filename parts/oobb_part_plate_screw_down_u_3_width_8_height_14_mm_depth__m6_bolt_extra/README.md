@@ -1,5 +1,9 @@
 # Screw-down U 3 x 8 - M6 bolt
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [All sizes](https://github.com/oomlout/oomlout_oobb_part_plate_u_screw_down#choose-a-size) | [STL](3dpr.stl) | [Bambu P1S](working.3mf) | [OpenSCAD](3dpr.scad) | [Piece 1](part_1/) | [Label](label_oomp.svg)
 
 ![Angled and top views of Screw-down U 3 x 8 - M6 bolt](3dpr_presentation.png)
